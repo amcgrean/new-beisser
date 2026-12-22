@@ -1,10 +1,9 @@
 ---
-heroImage: /images/resources-article.png
 name: Cedar Siding
+kind: material
 website: ""
 categories:
   - lumber-panels
-logo: weekes-logo.jpg
 summary: Cedar siding options for exterior applications.
 completeness: 50
 bullets:

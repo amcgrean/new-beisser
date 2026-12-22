@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getCategoryEntries } from "@/app/lib/content";
+import { getBrandsBySlugs, getBrandsForCategory } from "@/app/lib/brands";
+import { featuredBrandSlugs } from "@/app/data/brandLists";
+import { BrandSection } from "@/app/ui/BrandTiles";
 import { PageHeader, CtaBand } from "@/app/ui/PageHeader";
 import { ArrowRight } from "@/app/ui/icons";
 
@@ -11,6 +14,9 @@ export const metadata: Metadata = {
 
 export default function ProductsPage() {
   const categories = getCategoryEntries();
+  const brandsByCategory = categories
+    .map((category) => ({ category, brands: getBrandsForCategory(category.slug) }))
+    .filter((c) => c.brands.length > 0);
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -46,6 +52,34 @@ export default function ProductsPage() {
           </li>
         ))}
       </ul>
+
+      <div className="mt-16 space-y-12">
+        <BrandSection
+          title="Brands we carry"
+          lead="Open a brand for the lines we carry, spec and install documents, and quotes."
+          brands={getBrandsBySlugs(featuredBrandSlugs)}
+        />
+
+        <section aria-labelledby="brands-by-category">
+          <h2 id="brands-by-category" className="section-title">Brands by category</h2>
+          <dl className="mt-5 divide-y divide-line border-y border-line">
+            {brandsByCategory.map(({ category, brands }) => (
+              <div key={category.slug} className="grid gap-2 py-4 md:grid-cols-[16rem_1fr] md:gap-6">
+                <dt>
+                  <Link href={`/products/${category.slug}`} className="font-semibold text-ink-1 hover:text-brand-500">{category.name}</Link>
+                </dt>
+                <dd>
+                  <ul className="flex flex-wrap gap-2">
+                    {brands.map((brand) => (
+                      <li key={brand.slug}><Link href={`/brands/${brand.slug}`} className="chip">{brand.name}</Link></li>
+                    ))}
+                  </ul>
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      </div>
 
       <CtaBand />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />

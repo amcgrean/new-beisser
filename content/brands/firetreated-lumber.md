@@ -1,10 +1,9 @@
 ---
 name: Firetreated Lumber
+kind: material
 summary: Fire-treated wood products for code-driven applications.
 description: "Fire-treated lumber for applications where code calls for it. We stock fire-treated lumber for those projects."
 website: ''
-heroImage: /images/resources-article.png
-logo: /images/resources-article.png
 categories:
   - lumber-panels
 bullets:

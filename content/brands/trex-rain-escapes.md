@@ -1,6 +1,8 @@
 ---
 heroImage: /images/resources-article.png
-name: Trex Rain Escapes
+name: Trex RainEscape
+aliases:
+  - 'Trex Rain Escapes'
 website: https://trexrainescape.com/
 categories:
   - decking-railing

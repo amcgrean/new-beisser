@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import { PageHeader, CtaBand } from "@/app/ui/PageHeader";
+import { BrandSection } from "@/app/ui/BrandTiles";
+import { getBrandsBySlugs } from "@/app/lib/brands";
+import { doorHardwareBrandSlugs } from "@/app/data/brandLists";
 
 export const metadata: Metadata = {
   title: "Door Hardware for Iowa Contractors & Homeowners | Beisser Lumber",
@@ -7,6 +10,7 @@ export const metadata: Metadata = {
 };
 
 export default function DoorHardwarePage() {
+  const brands = getBrandsBySlugs(doorHardwareBrandSlugs);
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -22,7 +26,7 @@ export default function DoorHardwarePage() {
     "@context": "https://schema.org",
     "@type": "Product",
     name: "Door Hardware",
-    brand: ["Schlage", "Kwikset", "Emtek", "Trilennium", "Andersen Hardware"],
+    brand: brands.map((b) => b.name),
     category: "Doors",
     description: "Door hardware and locksets from Beisser Lumber with keying support and package coordination.",
     url: "https://beisserlumber.com/products/doors/door-hardware",
@@ -42,9 +46,10 @@ export default function DoorHardwarePage() {
         <ul className="bullets">
           <li>Preferred Schlage dealer support with residential and commercial lockset options.</li>
           <li>We key locks before the order leaves the shop.</li>
-          <li>Additional options include Kwikset, Emtek, Trilennium multi-point, and Andersen hardware packages.</li>
+          <li>Additional options include Kwikset, Dexter, Emtek, Trilennium multi-point, and Andersen hardware packages.</li>
         </ul>
       </section>
+      <BrandSection title="Door hardware brands we carry" lead="Open a brand for the lines we carry, spec and install documents, and quotes." brands={brands} />
       </div>
       <CtaBand primary={{ href: "/quote?category=doors", label: "Request Door Hardware Pricing" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />

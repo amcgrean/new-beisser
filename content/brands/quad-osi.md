@@ -1,10 +1,14 @@
 ---
 heroImage: /images/resources-article.png
-name: Quad OSI
+name: OSI QUAD
+aliases:
+  - 'Quad OSI'
+  - 'OSI'
 website: https://www.ositough.com/en.html
 categories:
-  - hardware-screws
+  - building-envelope-accessories
   - siding
+  - hardware-screws
 logo: quad-osi-logo.png
 summary: Professional sealants and adhesives for siding and exterior work.
 completeness: 67

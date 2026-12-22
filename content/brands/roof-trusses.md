@@ -1,10 +1,9 @@
 ---
 name: Roof Trusses
+kind: material
 summary: Engineered roof truss systems for efficient roof framing.
 description: "Engineered roof trusses for efficient roof framing. We design and supply roof trusses and work directly with builders, designers, and crews."
 website: ''
-heroImage: /images/resources-article.png
-logo: /images/resources-article.png
 categories:
   - engineered-wood-products
 bullets:

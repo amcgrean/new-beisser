@@ -1,10 +1,9 @@
 ---
-heroImage: /images/resources-article.png
 name: Cedar
+kind: material
 website: ""
 categories:
   - lumber-panels
-logo: bluelinx-logo.jpg
 summary: Natural wood known for its durability and resistance to decay.
 completeness: 50
 bullets:

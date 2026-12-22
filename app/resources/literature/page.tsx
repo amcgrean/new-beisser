@@ -3,6 +3,7 @@ import Link from "next/link";
 import { PageHeader } from "@/app/ui/PageHeader";
 import { ChevronDown } from "@/app/ui/icons";
 import literature from "@/app/data/pip/literature.json";
+import { TYPE_LABELS, docTypeLabel, isPdf, literatureAnchor as anchor } from "@/app/lib/literature";
 import requests from "@/app/data/literature-requests.json";
 
 export const metadata: Metadata = {
@@ -19,20 +20,6 @@ type Doc = { title: string; type: string; url: string; appliesTo: string | null 
 type Brand = { brand: string; docs: Doc[] };
 type Section = { category: string; brands: Brand[] };
 
-const TYPE_LABELS: Record<string, string> = {
-  catalog: "Catalog",
-  brochure: "Brochure",
-  spec_sheet: "Spec sheet",
-  install_guide: "Install guide",
-  cad_drawing: "CAD / line drawing",
-  csi_spec: "CSI spec",
-  tech_manual: "Technical manual",
-  tech_bulletin: "Technical bulletin",
-  test_report: "Test report",
-  care_guide: "Care guide",
-  sds: "Safety data sheet",
-  warranty: "Warranty",
-};
 const TYPE_ORDER = Object.keys(TYPE_LABELS);
 const SECTION_ORDER = ["Windows & Patio Doors", "Doors", "Door Hardware", "Decking & Railing", "Siding", "Lumber & Panels", "Engineered Wood Products", "Building Envelope & Accessories", "Hardware & Screws", "Millwork", "Stair Parts"];
 const COLLAPSE_OVER = 8;
@@ -71,19 +58,11 @@ function buildSections(): Section[] {
 
 const sections = buildSections();
 
-function anchor(category: string) {
-  return category.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-}
-
-function isPdf(url: string) {
-  return /\.pdf(\?|$)/i.test(url) || url.includes("/is/content/") || url.includes("cloudinary") || url.includes("widen.net/view/pdf");
-}
-
 function DocRow({ doc }: { doc: Doc }) {
   return (
     <li className="flex flex-wrap items-baseline gap-x-3 gap-y-1 border-b border-line-soft py-2 last:border-b-0">
       <span className="inline-flex shrink-0 rounded-sm bg-surface-2 px-2 py-0.5 text-xs font-semibold uppercase tracking-wide text-ink-3">
-        {TYPE_LABELS[doc.type] ?? doc.type.replace(/_/g, " ")}
+        {docTypeLabel(doc.type)}
       </span>
       {doc.url ? (
         <a href={doc.url} target="_blank" rel="noopener noreferrer" className="text-link font-medium">
