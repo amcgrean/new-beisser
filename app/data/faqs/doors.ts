@@ -23,7 +23,7 @@ export const doorsFAQs: FAQItem[] = [
   },
   {
     question: "Does Beisser carry hardware and locksets?",
-    answer: "Yes. We stock Kwikset, Schlage, Dexter, and Trilennium locksets and door hardware, and we can special order Emtek, Montana Forge, and Copper Creek.",
+    answer: "Yes. We stock Kwikset, Schlage, and Trilennium locksets and door hardware, and we can special order Emtek, Montana Forge, and Copper Creek.",
   },
   {
     question: "Can I view door options at the Birchwood/Johnston showroom?",

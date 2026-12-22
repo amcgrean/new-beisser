@@ -46,7 +46,7 @@ export default function DoorHardwarePage() {
         <ul className="bullets">
           <li>Preferred Schlage dealer support with residential and commercial lockset options.</li>
           <li>We key locks before the order leaves the shop.</li>
-          <li>Additional options include Kwikset, Dexter, Emtek, Trilennium multi-point, and Andersen hardware packages.</li>
+          <li>Additional options include Kwikset, Emtek, Trilennium multi-point, and Andersen hardware packages.</li>
         </ul>
       </section>
       <BrandSection title="Door hardware brands we carry" lead="Open a brand for the lines we carry, catalogs, install and spec documents, and quotes." brands={brands} />
