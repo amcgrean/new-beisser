@@ -159,7 +159,7 @@ export default function ProductCategoryPage({ params }: { params: { slug: string
 
         <BrandSection
           title={`${category.name} brands we carry`}
-          lead="Open a brand for the lines we carry, spec and install documents, and quotes."
+          lead="Open a brand for the lines we carry, catalogs, install and spec documents, and quotes."
           brands={categoryBrands}
         />
 

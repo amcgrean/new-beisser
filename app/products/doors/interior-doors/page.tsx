@@ -49,7 +49,7 @@ export default function InteriorDoorsPage() {
           <li>Custom machining and pre-hung package coordination through the Johnston door shop.</li>
         </ul>
       </section>
-      <BrandSection title="Interior door brands we carry" lead="Open a brand for the lines we carry, spec and install documents, and quotes." brands={brands} />
+      <BrandSection title="Interior door brands we carry" lead="Open a brand for the lines we carry, catalogs, install and spec documents, and quotes." brands={brands} />
       </div>
       <CtaBand primary={{ href: "/quote?category=doors", label: "Request an Interior Door Quote" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />

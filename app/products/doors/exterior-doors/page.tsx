@@ -50,7 +50,7 @@ export default function ExteriorDoorsPage() {
           <li>Decorative doorglass options for custom projects.</li>
         </ul>
       </section>
-      <BrandSection title="Exterior door brands we carry" lead="Open a brand for the lines we carry, spec and install documents, and quotes." brands={brands} />
+      <BrandSection title="Exterior door brands we carry" lead="Open a brand for the lines we carry, catalogs, install and spec documents, and quotes." brands={brands} />
       </div>
       <CtaBand primary={{ href: "/quote?category=doors", label: "Request an Exterior Door Quote" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
