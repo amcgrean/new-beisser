@@ -75,7 +75,7 @@ The deck visualizer link throughout the site points to `/tools/deck-visualizer` 
 
 ## 7. Literature Page PDF Links
 
-Any PDF links confirmed with Aaron should replace placeholder text in `app/resources/literature/page.tsx`.
+Done. Documents come from `app/data/pip/literature.json` and `app/data/literature-links.json`; see `docs/launch-checklist.md` section 3b.
 
 ---
 

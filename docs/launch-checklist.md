@@ -111,11 +111,11 @@ Owner: **Sales / Aaron**. Referenced in `content/pages/showroom.mdx` but not del
 
 ### 3b. Literature PDFs: DONE (public vendor docs)
 
-`/resources/literature` renders `app/data/pip/literature.json`, synced nightly from PIP through LiveEdge (`scripts/sync-pip.mjs`, see `docs/agility-sync-plan.md`): public vendor documents for Fiberon, Lynden, Endura, ODL, Front Line, Schlage, Dexter, Kwikset, Safe Lock, Emtek, Hager, National Hardware, Metrie, Ferche, and L.J. Smith, plus the "request from your branch" rows in `app/data/literature-requests.json` for brands with no public document yet.
+`/resources/literature` renders `app/data/pip/literature.json`, synced nightly from PIP through LiveEdge (`scripts/sync-pip.mjs`, see `docs/agility-sync-plan.md`): plus `app/data/literature-links.json`, official manufacturer documents PIP does not carry. The same documents show on each brand page. Every row is a link. `app/data/hiddenBrands.ts` lists brands we no longer show, one per line; the nightly sync cannot bring them back.
 
 - [x] Real links for every brand PIP has documents for.
 - [ ] `WEBSITE_EXPORT_TOKEN` set in LiveEdge (Vercel) and in this repo's GitHub Actions secrets, so the nightly sync runs (Aaron).
-- [~] Brands still request-only: Gerkin, Andersen, Sierra Pacific, Therma-Tru, Trex, TimberTech, Deckorators, James Hardie, Rollex, Weyerhaeuser, Tyvek, ZIP, Dow, Simpson, FastenMaster, Empire, Coffman. Load their documents into PIP and give the vendor a website category in LiveEdge; the sync picks them up and the row can then leave `literature-requests.json`.
+- [x] No request-only rows left. `npm run check:literature` checks the data; add `-- --live` to open every link in the links file (run it every few months, manufacturers move files). Three sites refuse scripts and need a look in a browser: Mirage Screens, TruStile, Solar Seal.
 
 ### 3c. WordPress URL audit + redirect confirmation
 
