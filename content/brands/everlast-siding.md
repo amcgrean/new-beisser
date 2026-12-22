@@ -1,5 +1,7 @@
 ---
 name: Everlast Siding
+aliases:
+  - 'Everlast'
 summary: Composite siding for long-term performance and low upkeep.
 description: "Composite siding built for long life and low upkeep. We stock Everlast as a low-maintenance siding option."
 website: 'https://www.everlastsiding.com/'

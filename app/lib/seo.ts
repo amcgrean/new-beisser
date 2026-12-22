@@ -1,8 +1,9 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { getBrandBySlug } from "@/app/lib/brands";
 import { getCategoryBySlug } from "@/app/lib/content";
 import { locations } from "@/app/data/locations";
 
+const DEALER_SLUGS = ["andersen", "gerkin", "sierra-pacific", "james-hardie", "lp-smartside", "schlage"];
 const defaultOgImage = "/og-default.svg";
 
 export function generateBrandMetadata(slug: string): Metadata {
@@ -11,12 +12,14 @@ export function generateBrandMetadata(slug: string): Metadata {
   if (!brand) return {};
 
   const description = brand.description || brand.summary;
+  // "Dealer" only where we already say so on the page.
+  const title = DEALER_SLUGS.includes(slug) ? `${brand.name} Dealer in Iowa | Beisser Lumber` : `${brand.name} in Iowa | Beisser Lumber`;
 
   return {
-    title: `${brand.name} Dealer in Iowa | Beisser Lumber`,
+    title,
     description,
     openGraph: {
-      title: `${brand.name} Dealer in Iowa | Beisser Lumber`,
+      title,
       description,
       images: [{ url: brand.logo || defaultOgImage, width: 800, height: 600 }],
     },

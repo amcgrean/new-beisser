@@ -6,7 +6,6 @@ website: 'https://www.marvin.com/'
 heroImage: /images/resources-article.png
 categories:
   - windows-patio-doors
-logo: /images/resources-article.png
 bullets:
   - Full Marvin product line available by special order
   - Custom sizes and configurations to fit any project

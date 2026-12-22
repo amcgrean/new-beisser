@@ -1,5 +1,7 @@
 ---
 name: Westbury Railing
+aliases:
+  - 'Westbury'
 summary: Aluminum railing systems for low-maintenance exteriors.
 description: "Aluminum railing systems for low-maintenance decks. We stock Westbury railing, which installs quickly and holds its finish."
 website: 'https://www.diggerspecialties.com/products/railing/westbury-aluminum-railing/'

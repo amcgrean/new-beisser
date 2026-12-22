@@ -1,8 +1,10 @@
 ---
 name: Wild Hog Railing
+aliases:
+  - 'Wild Hog'
 summary: Mesh railing panels that create an open view with a modern aesthetic.
 description: "Mesh railing panels with an open, modern look. We stock Wild Hog panels for railings that keep the view open."
-website: 'https://wildhograiling.com/'
+website: 'https://wildhogproducts.com/'
 heroImage: /images/resources-article.png
 categories:
   - decking-railing

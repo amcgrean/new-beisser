@@ -1,10 +1,12 @@
 ---
-name: True Stile
+name: TruStile
+aliases:
+  - 'True Stile'
 summary: Architectural interior and entry doors with deep customization options.
 description: "Architectural interior and entry doors with deep customization. We can order TruStile for higher-end and custom projects."
 website: 'https://www.trustile.com/'
 heroImage: /images/resources-article.png
-logo: /Logos/Doors/Trustile Logo.jfif
+logo: '/Logos/Doors/Trustile Logo.jpg'
 categories:
   - doors
 bullets:

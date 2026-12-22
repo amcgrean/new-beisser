@@ -1,5 +1,5 @@
 ---
-name: Plygem
+name: Ply Gem
 summary: Vinyl window and patio door products for many home styles.
 description: "Vinyl windows and patio doors for many home styles. We carry Ply Gem as a practical, value-priced vinyl option."
 website: 'https://www.plygem.com/'

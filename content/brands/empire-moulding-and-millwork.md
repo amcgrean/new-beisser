@@ -1,5 +1,7 @@
 ---
 name: Empire Moulding and Millwork
+aliases:
+  - 'Empire'
 summary: 'Mouldings, casings, and interior trim products.'
 description: "Mouldings, casings, and interior trim. We stock Empire products for complete trim packages."
 website: 'https://www.empireco.com/'

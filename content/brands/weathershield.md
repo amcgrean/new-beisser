@@ -1,5 +1,5 @@
 ---
-name: WeatherShield
+name: Weather Shield
 summary: Windows and doors with a range of material and design choices.
 description: "Windows and doors in a range of materials and designs. We carry WeatherShield for projects with specific architectural requirements."
 website: 'https://weathershield.com/'

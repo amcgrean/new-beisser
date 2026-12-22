@@ -2,9 +2,10 @@
 name: Coffman
 summary: 'Stair parts, newels, and rail systems.'
 description: "Stair parts, newels, and rail systems. We stock Coffman components for complete stair systems."
-website: 'https://www.wm-coffman.com/'
+website: 'https://wmcoffman.com/'
 heroImage: /images/resources-article.png
 categories:
+  - stair-parts
   - millwork
 logo: /uploads/coffman.png
 bullets:

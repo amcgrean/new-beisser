@@ -1,5 +1,5 @@
 ---
-name: Velux
+name: VELUX
 summary: 'Skylights, sun tunnels, and roof windows for natural light.'
 description: "Skylights, sun tunnels, and roof windows. We carry Velux with the right flashing kits for each roof."
 website: 'https://www.veluxusa.com/'

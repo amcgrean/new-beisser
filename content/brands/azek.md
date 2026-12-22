@@ -1,11 +1,12 @@
 ---
-name: Azek
+name: AZEK
 summary: 'PVC decking, trim, and exterior products.'
 description: "PVC decking, trim, and exterior products. We stock Azek for low-maintenance decks and exterior trim."
-website: 'https://azekco.com/'
+website: 'https://www.azekexteriors.com/'
 heroImage: /images/resources-article.png
 categories:
   - decking-railing
+  - siding
 logo: /uploads/azek-exteriors.png
 bullets:
   - Capped PVC decking resistant to moisture and staining
