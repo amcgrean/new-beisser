@@ -1,10 +1,9 @@
 ---
 name: House Panels (Prefab Walls)
+kind: material
 summary: Prefabricated wall panels designed to speed up framing on site.
 description: "Prefabricated wall panels that speed up framing on site. We supply wall panels that help crews frame faster with less job site waste."
 website: ''
-heroImage: /images/resources-article.png
-logo: /images/resources-article.png
 categories:
   - engineered-wood-products
 bullets:

@@ -1,9 +1,12 @@
 ---
 heroImage: /images/resources-article.png
 name: Kwikset
+aliases:
+  - 'Kwikset Safe Lock'
 website: https://www.kwikset.com/
 categories:
   - hardware-screws
+  - doors
 logo: kwikset.jpg
 summary: Residential locksets and door hardware.
 completeness: 67

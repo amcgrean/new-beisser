@@ -7,6 +7,7 @@ heroImage: /images/resources-article.png
 logo: /Logos/Door Hardware/National Hardware Logo.png
 categories:
   - hardware-screws
+  - doors
 bullets:
   - General hardware for many applications
   - 'Gate, barn door, and specialty items'

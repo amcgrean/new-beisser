@@ -1,9 +1,12 @@
 ---
 heroImage: /images/resources-article.png
 name: Bronze Star Screws
-website: https://www.westernbuildingsupply.com
+aliases:
+  - 'Bronze Star'
+website: 'https://www.marmonfasteners.com/big-timber-us/'
 categories:
   - hardware-screws
+  - decking-railing
 logo: btcf_logo.png
 summary: Exterior screws and fasteners designed for decking and outdoor projects.
 completeness: 67
