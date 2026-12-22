@@ -21,12 +21,50 @@ const branchLabels: Record<string, string> = {
   "birchwood-johnston": "Birchwood / Johnston (Showroom)",
 };
 
+// Hidden field on the form. People never see it; form-filling bots usually do.
+const HONEYPOT_FIELD = "website";
+
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+/** Trim a submitted value to a string of at most `max` characters. */
+function clean(value: unknown, max: number): string {
+  if (typeof value !== "string") return "";
+  return value.trim().slice(0, max);
+}
+
+async function sendEmail(apiKey: string, payload: Record<string, unknown>): Promise<boolean> {
+  const res = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${apiKey}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(payload),
+  });
+  return res.ok;
+}
+
 export async function POST(req: Request) {
   try {
-    const body = await req.json();
-    const branch = String(body.branch || "grimes").toLowerCase();
-    const to = branchEmails[branch];
+    const body = (await req.json()) as Record<string, unknown>;
+    const branch = clean(body.branch, 40).toLowerCase() || "grimes";
+    const phoneForBranch = branchPhones[branch] ?? branchPhones.grimes;
 
+    // Bot filled the hidden field: answer like a success and send nothing.
+    if (clean(body[HONEYPOT_FIELD], 200)) {
+      return NextResponse.json({ ok: true, branchPhone: phoneForBranch });
+    }
+
+    const name = clean(body.name, 200);
+    const email = clean(body.email, 254);
+    if (!name || !EMAIL_RE.test(email)) {
+      return NextResponse.json({ error: "Name and a valid email are required." }, { status: 400 });
+    }
+    if (!(branch in branchLabels)) {
+      return NextResponse.json({ error: "Unknown branch." }, { status: 400 });
+    }
+
+    const to = branchEmails[branch];
     if (!to) {
       return NextResponse.json({ error: "Missing branch email routing config." }, { status: 500 });
     }
@@ -39,57 +77,49 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: "Missing email provider environment config." }, { status: 500 });
     }
 
-    const branchName = branchLabels[branch] ?? branchLabels.grimes;
+    const branchName = branchLabels[branch];
     const summary = `
 Quote request received.
 
-Name: ${body.name}
-Company: ${body.company || ""}
-Email: ${body.email}
-Phone: ${body.phone || ""}
+Name: ${name}
+Company: ${clean(body.company, 200)}
+Email: ${email}
+Phone: ${clean(body.phone, 50)}
 Branch: ${branchName}
-Project type: ${body.project_type || ""}
-Product category: ${body.product_category || ""}
-Project description: ${body.project_description || ""}
-UTM source: ${body.utm_source || ""}
-UTM medium: ${body.utm_medium || ""}
-Referrer: ${body.referrer || ""}
-Landing page: ${body.landing_page || ""}
-Source page: ${body.source_page || ""}
+Project type: ${clean(body.project_type, 100)}
+Product category: ${clean(body.product_category, 100)}
+Project description: ${clean(body.project_description, 5000)}
+UTM source: ${clean(body.utm_source, 200)}
+UTM medium: ${clean(body.utm_medium, 200)}
+Referrer: ${clean(body.referrer, 500)}
+Landing page: ${clean(body.landing_page, 500)}
+Source page: ${clean(body.source_page, 500)}
 `;
 
-    await fetch("https://api.resend.com/emails", {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${resendApiKey}`,
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({
-        from: fromEmail,
-        to: [to],
-        cc: centralCc ? [centralCc] : undefined,
-        reply_to: body.email,
-        subject: `New quote request: ${branchName}`,
-        text: summary,
-      }),
+    const delivered = await sendEmail(resendApiKey, {
+      from: fromEmail,
+      to: [to],
+      cc: centralCc ? [centralCc] : undefined,
+      reply_to: email,
+      subject: `New quote request: ${branchName}`,
+      text: summary,
     });
 
-    await fetch("https://api.resend.com/emails", {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${resendApiKey}`,
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({
-        from: fromEmail,
-        to: [body.email],
-        reply_to: to,
-        subject: `Your quote request has been received: ${branchName}`,
-        text: `Thanks for contacting Beisser Lumber.\n\nWe received your quote request and will be in touch within 1 business day.\n\nBranch: ${branchName}\nBranch phone: ${branchPhones[branch] ?? branchPhones.grimes}\n\nSummary:\n${summary}`,
-      }),
-    });
+    if (!delivered) {
+      return NextResponse.json({ error: "Unable to submit quote request." }, { status: 502 });
+    }
 
-    return NextResponse.json({ ok: true, branchPhone: branchPhones[branch] ?? branchPhones.grimes });
+    // Confirmation to the submitter. It carries no text they typed, so the form
+    // can't be used to send someone else an email with arbitrary content.
+    await sendEmail(resendApiKey, {
+      from: fromEmail,
+      to: [email],
+      reply_to: to,
+      subject: `Your quote request has been received: ${branchName}`,
+      text: `Thanks for contacting Beisser Lumber.\n\nWe received your quote request and will be in touch within 1 business day.\n\nBranch: ${branchName}\nBranch phone: ${phoneForBranch}\n`,
+    }).catch(() => false);
+
+    return NextResponse.json({ ok: true, branchPhone: phoneForBranch });
   } catch {
     return NextResponse.json({ error: "Unable to submit quote request." }, { status: 500 });
   }
