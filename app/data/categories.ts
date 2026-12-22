@@ -76,10 +76,10 @@ export const productCategories: ProductCategory[] = [
   {
     slug: "windows-patio-doors",
     name: "Windows & Patio Doors",
-    summary: "Gerkin, Andersen, and Sierra Pacific window and patio door systems.",
-    description: "Beisser is an official retailer for Gerkin, Andersen, and Sierra Pacific windows and patio doors, helping Iowa customers compare vinyl, composite, wood, and clad options.",
+    summary: "Marvin, Gerkin, Andersen, and Sierra Pacific window and patio door systems.",
+    description: "Beisser supplies Marvin, Gerkin, Andersen, and Sierra Pacific windows and patio doors, and is an official retailer for Gerkin, Andersen, and Sierra Pacific, helping Iowa customers compare vinyl, composite, wood, and clad options.",
     heroImage: "https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=1600&q=80",
-    bullets: ["Iowa-based Gerkin vinyl options", "Andersen 100, A, and E Series", "Sierra Pacific wood, clad, vinyl, and H3 composite"],
+    bullets: ["Iowa-based Gerkin vinyl options", "Andersen 100, A, and E Series", "Sierra Pacific wood, clad, vinyl, and H3 composite", "Marvin wood, clad, and fiberglass"],
   },
   {
     slug: "hardware-screws",

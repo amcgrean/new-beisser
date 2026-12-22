@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getCategoryEntries, getBlogEntries } from "@/app/lib/content";
-import { getBrandEntries } from "@/app/lib/brands";
+import { getBrands } from "@/app/lib/brands";
 import { locations } from "@/app/data/locations";
 
 const baseUrl = "https://beisserlumber.com";
@@ -30,10 +30,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/products/doors/interior-doors",
     "/products/doors/exterior-doors",
     "/products/doors/door-hardware",
+    "/products",
+    "/brands",
   ];
 
   const productRoutes = getCategoryEntries().map((category) => `/products/${category.slug}`);
-  const brandRoutes = getBrandEntries().map((brand) => `/brands/${brand.slug}`);
+  const brandRoutes = getBrands().map((brand) => `/brands/${brand.slug}`);
   const locationRoutes = locations.map((location) => `/locations/${location.slug}`);
   const blogRoutes = getBlogEntries().map((entry) => `/blog/${entry.slug}`);
 

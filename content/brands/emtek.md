@@ -6,6 +6,7 @@ website: 'https://www.emtek.com/'
 heroImage: /images/resources-article.png
 categories:
   - hardware-screws
+  - doors
 logo: emtek.png
 bullets:
   - Decorative hardware for interior and exterior doors

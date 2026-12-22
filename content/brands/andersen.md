@@ -1,11 +1,14 @@
 ---
 heroImage: /images/resources-article.png
 name: Andersen
+aliases:
+  - 'Andersen Windows'
+  - 'Andersen Windows & Doors'
 website: 'https://www.andersenwindows.com/'
 categories:
   - windows-patio-doors
   - doors
-logo: /uploads/andersen-windows-doors.jpg
+logo: /images/partners/andersen.png
 summary: Official Andersen retailer with access to 100 Series, A Series, E Series, and select entry door solutions.
 bullets:
   - Official Andersen retailer

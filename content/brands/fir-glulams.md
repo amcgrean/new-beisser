@@ -1,10 +1,9 @@
 ---
-heroImage: /images/resources-article.png
 name: Fir Glulams
+kind: material
 website: ""
 categories:
   - engineered-wood-products
-logo: bpi-logo.png
 summary: Glued laminated timber beams for structural applications.
 completeness: 50
 bullets:

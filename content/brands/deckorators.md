@@ -6,7 +6,7 @@ summary: >-
 description: "Composite decking, railing, and accessories. We stock Deckorators for decks that need more design options."
 website: 'https://www.deckorators.com/'
 heroImage: /images/resources-article.png
-logo: /Logos/Decking & Railing/Deckorators Logo.jfif
+logo: '/Logos/Decking & Railing/Deckorators Logo.jpg'
 categories:
   - decking-railing
 bullets:

@@ -1,6 +1,8 @@
 ---
 heroImage: /images/resources-article.png
 name: DekPro Balusters
+aliases:
+  - 'DekPro'
 website: http://www.dekpromfg.com/aluminum-balusters.html?utm_source=BeisserLumber
 categories:
   - decking-railing

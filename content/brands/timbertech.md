@@ -6,7 +6,7 @@ summary: >-
 description: "Composite and PVC decking. We stock TimberTech and can help you match color families and board types to each job."
 website: 'https://www.timbertech.com/'
 heroImage: /images/resources-article.png
-logo: /Logos/Decking & Railing/TimberTech Logo.png
+logo: /images/partners/timbertech.png
 categories:
   - decking-railing
 bullets:

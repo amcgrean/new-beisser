@@ -1,10 +1,9 @@
 ---
 name: LSL
+kind: material
 summary: Laminated strand lumber used as a structural component.
 description: "Laminated strand lumber for structural members. We stock LSL where a project needs consistent, predictable strength."
 website: ''
-heroImage: /images/resources-article.png
-logo: /images/resources-article.png
 categories:
   - engineered-wood-products
 bullets:

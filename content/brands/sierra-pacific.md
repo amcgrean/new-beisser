@@ -4,7 +4,7 @@ summary: Official Sierra Pacific retailer with all-wood, aluminum-covered wood, 
 description: Beisser Lumber is an official Sierra Pacific retailer with access to Sierra Pacific's full product lineup, parts, and custom design support. Product lines include aluminum-covered wood, all-wood, vinyl, H3 composite systems, and premium entry-door coordination for higher-end residential projects.
 website: 'https://www.sierrapacificwindows.com/'
 heroImage: /images/resources-article.png
-logo: /Logos/Windows/Sierra Pacific Logo.png
+logo: /images/partners/sierra-pacific.png
 categories:
   - windows-patio-doors
   - doors

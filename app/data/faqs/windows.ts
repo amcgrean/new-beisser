@@ -3,7 +3,7 @@ import type { FAQItem } from "./types";
 export const windowsFAQs: FAQItem[] = [
   {
     question: "What window brands does Beisser carry?",
-    answer: "We carry Marvin, Gerkin, Andersen, Sierra Pacific, ViWinTech, Ply Gem, Quaker, and Hayfield windows and patio doors, by special order through all four Iowa locations. Every line is on display at our Johnston showroom, so you can compare them in person before you spec or order.",
+    answer: "We carry Marvin, Gerkin, Andersen, Sierra Pacific, Quaker, ViWinTech, and Hayfield windows and patio doors, by special order through all four Iowa locations. Every line is on display at our Johnston showroom, so you can compare them in person before you spec or order.",
   },
   {
     question: "Is Beisser an official Andersen retailer?",

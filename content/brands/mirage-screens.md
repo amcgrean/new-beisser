@@ -1,5 +1,7 @@
 ---
 name: Mirage Screens
+aliases:
+  - 'Mirage'
 summary: Retractable screen systems for doors and large openings.
 description: "Retractable screens for doors and large openings. We carry Mirage screens for keeping bugs out without blocking the view."
 website: 'https://miragescreensystems.com/'

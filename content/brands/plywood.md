@@ -1,10 +1,9 @@
 ---
 name: Plywood
+kind: material
 summary: 'Panel products used for sheathing, subfloors, and more.'
 description: "Panels for sheathing, subfloors, and more. We stock plywood in a range of grades and thicknesses."
 website: ''
-heroImage: /images/resources-article.png
-logo: /images/resources-article.png
 categories:
   - lumber-panels
 bullets:

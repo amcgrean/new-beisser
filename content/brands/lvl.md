@@ -1,10 +1,9 @@
 ---
 name: LVL
+kind: material
 summary: Laminated veneer lumber used for beams and headers.
 description: "Laminated veneer lumber for beams and headers. We stock LVL for headers, beams, and long spans."
 website: ''
-heroImage: /images/resources-article.png
-logo: /images/resources-article.png
 categories:
   - engineered-wood-products
 bullets:

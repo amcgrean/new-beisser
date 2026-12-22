@@ -155,9 +155,12 @@ export function Header() {
                         </Link>
                       </li>
                     ))}
-                    <li className="col-span-2 mt-2 border-t border-line-soft pt-2">
+                    <li className="col-span-2 mt-2 flex gap-2 border-t border-line-soft pt-2">
                       <Link href="/products" className="inline-flex items-center gap-1.5 rounded-md px-3 py-2 text-sm font-semibold text-brand-500 hover:bg-surface-1">
                         All products <ArrowRight size={16} />
+                      </Link>
+                      <Link href="/brands" className="inline-flex items-center gap-1.5 rounded-md px-3 py-2 text-sm font-semibold text-brand-500 hover:bg-surface-1">
+                        Brands we carry <ArrowRight size={16} />
                       </Link>
                     </li>
                   </ul>
@@ -208,7 +211,7 @@ export function Header() {
               <div>
                 <p className="eyebrow mb-2 px-3">Products</p>
                 <ul>
-                  {productLinks.map((link) => (
+                  {[...productLinks, { href: "/brands", label: "Brands we carry" }].map((link) => (
                     <li key={link.href}>
                       <Link href={link.href} onClick={close} className="block rounded-md px-3 py-2 text-base text-ink-2 hover:bg-surface-1">
                         {link.label}

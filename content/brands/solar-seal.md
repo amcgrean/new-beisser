@@ -1,8 +1,10 @@
 ---
 heroImage: /images/resources-article.png
 name: Solar Seal
-website: http://www.npcsealants.com/
+website: 'https://www.npcsealants.com/'
 categories:
+  - building-envelope-accessories
+  - siding
   - hardware-screws
 logo: npc-sealant-logo.png
 summary: Sealants used for roofing, siding, and other exterior applications.

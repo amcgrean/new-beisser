@@ -1,10 +1,9 @@
 ---
 name: Poplar
+kind: material
 summary: Paint-grade hardwood commonly used for interior trim.
 description: "A paint-grade hardwood for interior trim. We stock poplar trim and boards for painted finishes."
 website: ''
-heroImage: /images/resources-article.png
-logo: /images/resources-article.png
 categories:
   - millwork
 bullets:

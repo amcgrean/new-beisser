@@ -1,5 +1,7 @@
 ---
 name: Dow BlueBoard
+aliases:
+  - 'Dow'
 summary: Closed-cell foam insulation for below-grade, wall, and roof applications.
 description: Dow BlueBoard insulation is a closed-cell foam insulation used in residential and commercial applications where energy efficiency, moisture resistance, and durability matter.
 website: 'https://www.dupont.com/'
