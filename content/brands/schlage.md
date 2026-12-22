@@ -10,22 +10,13 @@ categories:
   - doors
 updated: '2026-03-20T00:00:00.000Z'
 stocked:
-  - name: "Latitude levers"
-    detail: "Passage, privacy, keyed, and dummy; other finishes are special order"
-  - name: "Accent levers"
-    detail: "Passage, privacy, keyed, and dummy; other finishes are special order"
-  - name: "Bowery knobs"
-    detail: "Other finishes are special order"
-  - name: "Georgian knobs"
-    detail: "Other finishes are special order"
-  - name: "B60 single-cylinder deadbolts"
-    detail: "Other finishes are special order"
-  - name: "BE469 touchscreen deadbolts"
-    detail: "Camelot and Century trim; other finishes are special order"
-  - name: "Century handlesets"
-    detail: "Other finishes are special order"
+  - name: "Latitude and Accent levers"
+    detail: "Common finishes; others are special order"
+  - name: "Bowery and Georgian knobs"
+    detail: "Common finishes; others are special order"
+  - name: "Deadbolts"
+    detail: "B60 single-cylinder and BE469 touchscreen; other finishes are special order"
 specialOrder:
-  - name: "Merano and Broadway styles"
-  - name: "Encode Wi-Fi deadbolts"
-  - name: "B62 double-cylinder deadbolts"
+  - name: "Other Schlage styles and finishes"
+    detail: "Including Merano, Broadway, and Encode Wi-Fi"
 ---
