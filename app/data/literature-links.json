@@ -1,0 +1,373 @@
+{
+  "note": "Official manufacturer documents that PIP does not carry. Each url was opened and matched to its title when added. format is what the link opens: pdf, or link for a web page or online viewer. Recheck with: npm run check:literature -- --live",
+  "brands": [
+    { "category": "Windows & Patio Doors", "brand": "Gerkin", "docs": [
+        {"title": "Comfort Series vinyl windows and doors brochure", "type": "brochure", "format": "pdf", "url": "https://gerkin.com/wp-content/uploads/2025/07/GER-BROCHURE-VINYL-CORP-4-29-2026.pdf"},
+        {"title": "Rhino Series aluminum windows and doors brochure", "type": "brochure", "format": "pdf", "url": "https://gerkin.com/wp-content/uploads/2025/07/GER-BROCHURE-ALUMINUM-CORP-7-21-2026.pdf"},
+        {"title": "Storm doors brochure", "type": "brochure", "format": "pdf", "url": "https://gerkin.com/wp-content/uploads/2026/01/Gerkin-Storm-Doors-Brochure-8-2026.pdf"},
+        {"title": "4400 Series vinyl sliding patio door brochure", "type": "brochure", "format": "pdf", "url": "https://gerkin.com/wp-content/uploads/2025/07/GER-BROCHURE-4400-SLIDING-GLASS-4-27-2026.pdf"},
+        {"title": "6400 Series Multi-Glide patio door brochure", "type": "brochure", "format": "pdf", "url": "https://gerkin.com/wp-content/uploads/2025/07/GER-BROCHURE-MULTI-GLIDE-4-27-2026.pdf"},
+        {"title": "Rhino 5400 aluminum patio door brochure", "type": "brochure", "format": "pdf", "url": "https://gerkin.com/wp-content/uploads/2026/01/GER-BROCHURE-5400-PATIO-DOOR-4-27-2026.pdf"},
+        {"title": "Comfort Series test results", "type": "test_report", "format": "pdf", "url": "https://gerkin.com/wp-content/uploads/2025/07/GER-BROCHURE-VINYL-TESTING-9-29-2026.pdf"},
+        {"title": "Comfort Series vinyl limited lifetime warranty", "type": "warranty", "format": "pdf", "url": "https://gerkin.com/wp-content/uploads/2025/08/Gerkin-Vinyl-Warranty.pdf"},
+        {"title": "Rhino Series aluminum limited warranty", "type": "warranty", "format": "pdf", "url": "https://gerkin.com/wp-content/uploads/2025/08/Gerkin-Aluminum-Warranty.pdf"},
+        {"title": "Storm door limited warranty", "type": "warranty", "format": "pdf", "url": "https://gerkin.com/wp-content/uploads/2026/01/Gerkin-Limited-Warranty-Storm-Door.pdf"}
+      ] },
+    { "category": "Windows & Patio Doors", "brand": "Andersen", "docs": [
+        {"title": "100 Series product guide", "type": "catalog", "format": "pdf", "url": "https://edge.sitecorecloud.io/andersencor0d3d-andersencorae0f-prod102c-dc69/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/brochures/2020-to-current-literature/100-series-product-guide.pdf"},
+        {"title": "200 Series product guide", "type": "catalog", "format": "pdf", "url": "https://edge.sitecorecloud.io/andersencor0d3d-andersencorae0f-prod102c-dc69/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/brochures/2020-to-current-literature/200-series-product-guide.pdf"},
+        {"title": "400 Series product guide", "type": "catalog", "format": "pdf", "url": "https://edge.sitecorecloud.io/andersencor0d3d-andersencorae0f-prod102c-dc69/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/brochures/2020-to-current-literature/400-series-product-guide.pdf"},
+        {"title": "A-Series product guide", "type": "catalog", "format": "pdf", "url": "https://edge.sitecorecloud.io/andersencor0d3d-andersencorae0f-prod102c-dc69/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/brochures/2020-to-current-literature/a-series-product-guide.pdf"},
+        {"title": "Entry doors brochure", "type": "brochure", "format": "pdf", "url": "https://edge.sitecorecloud.io/andersencor0d3d-andersencorae0f-prod102c-dc69/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/brochures/2020-to-current-literature/2204_entrydoors_brochure.pdf"},
+        {"title": "Storm doors brochure", "type": "brochure", "format": "pdf", "url": "https://edge.sitecorecloud.io/andersencor0d3d-andersencorae0f-prod102c-dc69/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/brochures/2020-to-current-literature/2409_StormDoors_ConsumerBrochure_lr.pdf"},
+        {"title": "Window and door installation guides by product", "type": "install_guide", "format": "link", "url": "https://www.andersenwindows.com/support/window-door-installation"},
+        {"title": "100 Series limited warranty", "type": "warranty", "format": "pdf", "url": "https://edge.sitecorecloud.io/andersencor0d3d-andersencorae0f-prod102c-dc69/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/technical-docs/warranty/warranty-windows-patiodoors-100series-9070811-june2019.pdf"},
+        {"title": "200 and 400 Series limited warranty", "type": "warranty", "format": "pdf", "url": "https://edge.sitecorecloud.io/andersencor0d3d-andersencorae0f-prod102c-dc69/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/technical-docs/warranty/warranty-windows-patiodoors--400-200series-4780500-october2023.pdf"},
+        {"title": "A-Series limited warranty", "type": "warranty", "format": "pdf", "url": "https://edge.sitecorecloud.io/andersencor0d3d-andersencorae0f-prod102c-dc69/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/technical-docs/warranty/warranty-windows-patiodoors--a-series-9055291-october2023.pdf"}
+      ] },
+    { "category": "Windows & Patio Doors", "brand": "Andersen Hardware", "docs": [
+        {"title": "Patio door hardware styles and finishes", "type": "brochure", "format": "link", "url": "https://www.andersenwindows.com/windows-and-doors/options-and-accessories/patio-door-hardware"}
+      ] },
+    { "category": "Windows & Patio Doors", "brand": "Marvin", "docs": [
+        {"title": "Ultimate collection catalog", "type": "catalog", "format": "pdf", "url": "https://a-us.storyblok.com/f/1019562/x/367fad297f/marvin_ultimate_catalog.pdf"},
+        {"title": "Elevate collection catalog", "type": "catalog", "format": "pdf", "url": "https://a-us.storyblok.com/f/1019562/x/058cfb6ddb/marvin_elevate_catalog.pdf"},
+        {"title": "Essential collection catalog", "type": "catalog", "format": "pdf", "url": "https://a-us.storyblok.com/f/1019562/x/4a7d02def4/marvin_essential_catalog_19981901.pdf"},
+        {"title": "Modern collection catalog", "type": "catalog", "format": "pdf", "url": "https://a-us.storyblok.com/f/1019562/x/779f047d8f/marvin_modern_catalog_2025.pdf"},
+        {"title": "Elevate window installation instructions", "type": "install_guide", "format": "pdf", "url": "https://www.marvin.com/f/1019562/x/2e1feb0350/elevate-window-installation_19970163.pdf"},
+        {"title": "Elevate door installation instructions", "type": "install_guide", "format": "pdf", "url": "https://www.marvin.com/f/1019562/x/91514012b5/elevate-and-infinity-doors-general-installation-instruction-19915634.pdf"},
+        {"title": "Ultimate technical specifications", "type": "spec_sheet", "format": "pdf", "url": "https://a-us.storyblok.com/f/1019562/x/eb00408d00/marvin_ultimate_technical_specifications_catalog.pdf"},
+        {"title": "Elevate technical specifications", "type": "spec_sheet", "format": "pdf", "url": "https://a-us.storyblok.com/f/1019562/x/826eda5d2a/marvin-elevate-technical-specifications-catalog_19981916.pdf"},
+        {"title": "Essential technical specifications", "type": "spec_sheet", "format": "pdf", "url": "https://a-us.storyblok.com/f/1019562/x/ae8e52dc81/marvin-essential-technical-specifications.pdf"},
+        {"title": "Limited warranty, all collections", "type": "warranty", "format": "pdf", "url": "https://www.marvin.com/f/1019562/x/0d48b28447/23393_19980996_cross_collection_warranty_8n5x11_v10.pdf"}
+      ] },
+    { "category": "Windows & Patio Doors", "brand": "Sierra Pacific", "docs": [
+        {"title": "Full line brochure", "type": "brochure", "format": "pdf", "url": "https://www.sierrapacificwindows.com/pdf/2025_SPW%20FULL%20LINE%2012_10_25.pdf"},
+        {"title": "New products catalog", "type": "catalog", "format": "pdf", "url": "https://www.sierrapacificwindows.com/pdf/SPW%20New%20Product%20Catalog%202025-Single%20Pages.pdf"},
+        {"title": "H3 windows and doors brochure", "type": "brochure", "format": "pdf", "url": "https://www.sierrapacificwindows.com/pdf/H3brochure_2026_Web.pdf"},
+        {"title": "8000 Series vinyl brochure", "type": "brochure", "format": "pdf", "url": "https://www.sierrapacificwindows.com/pdf/SPW%20Vinyl%20NC%20Brochure_2024_%20Web%20copy.pdf"},
+        {"title": "Doors brochure", "type": "brochure", "format": "pdf", "url": "https://www.sierrapacificwindows.com/pdf/New%20Door%20Brochure_Single%20Pages.pdf"},
+        {"title": "Installation instructions by product", "type": "install_guide", "format": "link", "url": "https://www.sierrapacificwindows.com/ProfessionalResources/InstallationTabs"},
+        {"title": "Wood and clad limited warranty", "type": "warranty", "format": "pdf", "url": "https://www.sierrapacificwindows.com/pdf/warranties/spwLimitedWarranty_8.5x11FinishedTrifold_woodCladResidentialweb_small.pdf"},
+        {"title": "Vinyl limited warranty", "type": "warranty", "format": "pdf", "url": "https://www.sierrapacificwindows.com/pdf/warranties/spwLimitedWarranty_Vinyl_08.2020.pdf"}
+      ] },
+    { "category": "Windows & Patio Doors", "brand": "Quaker", "docs": [
+        {"title": "Manchester Series brochure", "type": "brochure", "format": "pdf", "url": "https://www.quakerresidentialwindows.com/wp-content/uploads/2022/06/Manchester-Series-brochure_nc_7-2021.pdf"},
+        {"title": "CityVu brochure", "type": "brochure", "format": "pdf", "url": "https://pub.quakerwindows.net/2826/CityVu-Brochure-0925.pdf"},
+        {"title": "Brighton windows and doors sales sheet", "type": "brochure", "format": "pdf", "url": "https://pub.quakerwindows.net/Residential-product-files/2823/Brighton-Windows-and-Doors-Sale-Sheet-0925.pdf"},
+        {"title": "TimberVu brochure", "type": "brochure", "format": "pdf", "url": "https://pub.quakerwindows.net/Residential-product-files/2832/TimberVu-Brochure-0925.pdf"},
+        {"title": "AdvantEdge windows and doors sales sheet", "type": "brochure", "format": "pdf", "url": "https://pub.quakerwindows.net/Residential-product-files/2822/AdvantEdge-Window-and-Door-Sales-Sheet-0925.pdf"},
+        {"title": "Nail fin installation into ZIP System sheathing", "type": "install_guide", "format": "pdf", "url": "https://www.quakerresidentialwindows.com/wp-content/uploads/2023/09/IG-003-All-Products_Nail-Fin-Installation-into-Zip-Sheathing-Wall-System-v1.2.pdf"},
+        {"title": "Manchester standard sizes", "type": "spec_sheet", "format": "pdf", "url": "https://www.quakerresidentialwindows.com/wp-content/uploads/2021/02/Manchester-Standard-size-booklet-2020-nc.pdf"},
+        {"title": "Brighton standard sizes", "type": "spec_sheet", "format": "pdf", "url": "https://www.quakerresidentialwindows.com/wp-content/uploads/2021/02/Brighton-Standard-size-booklet.2.pdf"},
+        {"title": "Residential limited warranty", "type": "warranty", "format": "pdf", "url": "https://www.quakerwindows.com/wp-content/uploads/2024/05/QWP-RES-Warranty-6-2024.pdf"}
+      ] },
+    { "category": "Windows & Patio Doors", "brand": "Hayfield", "docs": [
+        {"title": "Heritage windows and doors brochure", "type": "brochure", "format": "pdf", "url": "https://hayfieldwindows.com/storage/media/1167/Heritage-Literature.pdf"},
+        {"title": "Casement, awning, double hung, and double slider details", "type": "spec_sheet", "format": "pdf", "url": "https://hayfieldwindows.com/storage/media/8172/Casement---Awning---Double-Hung---Double-Slider.pdf"},
+        {"title": "Single hung and single slider details", "type": "spec_sheet", "format": "pdf", "url": "https://hayfieldwindows.com/storage/media/8173/Single-Hung---Single-Slider.pdf"},
+        {"title": "Patio door details", "type": "spec_sheet", "format": "pdf", "url": "https://hayfieldwindows.com/storage/media/8174/Patio-Door.pdf"},
+        {"title": "Window performance sheet", "type": "spec_sheet", "format": "pdf", "url": "https://hayfieldwindows.com/storage/media/8175/Window-Performance-Sheet.pdf"},
+        {"title": "Nailing flange installation", "type": "install_guide", "format": "pdf", "url": "https://hayfieldwindows.com/storage/media/1212/Nailing-Flange-Installation.pdf"},
+        {"title": "Limited lifetime warranty", "type": "warranty", "format": "pdf", "url": "https://hayfieldwindows.com/storage/media/1169/Hayfield-Limited-Lifetime-Warranty.pdf"}
+      ] },
+    { "category": "Windows & Patio Doors", "brand": "ViWinTech", "docs": [
+        {"title": "2026 product guide", "type": "catalog", "format": "pdf", "url": "https://www.viwintech.com/wp-content/uploads/2019/05/2026-ALL-Product-WEB-1.pdf"},
+        {"title": "Replacement windows brochure", "type": "brochure", "format": "pdf", "url": "https://www.viwintech.com/wp-content/uploads/2019/05/VWT-Replacement-2025.pdf"},
+        {"title": "New construction window installation guide", "type": "install_guide", "format": "pdf", "url": "https://www.viwintech.com/wp-content/uploads/2019/05/New-Construction-Installation-Guide.pdf"},
+        {"title": "Replacement window installation guide", "type": "install_guide", "format": "pdf", "url": "https://www.viwintech.com/wp-content/uploads/2019/05/Replacement-Installation-Guide-1.pdf"},
+        {"title": "Warranty information", "type": "warranty", "format": "link", "url": "https://www.viwintech.com/warranty/"}
+      ] },
+    { "category": "Windows & Patio Doors", "brand": "VELUX", "docs": [
+        {"title": "2026 residential catalog", "type": "catalog", "format": "pdf", "url": "https://www.veluxusa.com/uploads/about-images/2026-Velux-Residential-Catalog.pdf"},
+        {"title": "Limited warranty", "type": "warranty", "format": "pdf", "url": "https://www.veluxusa.com/uploads/resources/Flyer-velux-limited-warranty-xus-20194-0526.pdf"}
+      ] },
+    { "category": "Doors", "brand": "Mirage Screens", "docs": [
+        {"title": "Mirage 1750 retractable screen doors brochure", "type": "brochure", "format": "pdf", "url": "https://www.miragescreensystems.com/wp-content/uploads/2026/05/Mirage1750_May26.pdf"},
+        {"title": "Mirage 3500 large opening screen doors brochure", "type": "brochure", "format": "pdf", "url": "https://www.miragescreensystems.com/wp-content/uploads/2026/05/Mirage3500_May26.pdf"},
+        {"title": "Mirage H4500 motorized screens brochure", "type": "brochure", "format": "pdf", "url": "https://www.miragescreensystems.com/wp-content/uploads/2026/05/MirageH4500_May26.pdf"},
+        {"title": "Retractable screen dimensions", "type": "cad_drawing", "format": "pdf", "url": "https://www.miragescreensystems.com/wp-content/uploads/2023/09/64c171061cf7ef97c0f63a59_Screen-Dimensions-Drawing2023.pdf"},
+        {"title": "All brochures and detail drawings", "type": "cad_drawing", "format": "link", "url": "https://www.miragescreensystems.com/resources/"}
+      ] },
+    { "category": "Doors", "brand": "Therma-Tru", "docs": [
+        {"title": "2026 fiberglass and steel entry door catalog", "type": "catalog", "format": "pdf", "url": "https://outdoorsandsecurity.widen.net/s/7hmpfqnj2m/26_tt_fiberglasssteel_catalog_mafl2026_pages"},
+        {"title": "Entry door installation instructions", "type": "install_guide", "format": "pdf", "url": "https://p.widencdn.net/zyjf00/D1009L"},
+        {"title": "Unit and rough opening sizes", "type": "spec_sheet", "format": "pdf", "url": "https://outdoorsandsecurity.widen.net/content/lpxemo2dti/original/2026-Arch-Comp-BOOK---ARCH-1-Dimensional-Data.pdf"},
+        {"title": "ENERGY STAR and NFRC ratings", "type": "spec_sheet", "format": "pdf", "url": "https://outdoorsandsecurity.widen.net/view/pdf/6c5bzy4oao/22_EnergyStar_Charts_0324.pdf"},
+        {"title": "Three-part guide specification", "type": "csi_spec", "format": "pdf", "url": "https://www.thermatru.com/globalassets/technical/tt-3-part-specifications.pdf"},
+        {"title": "Lifetime limited warranty", "type": "warranty", "format": "pdf", "url": "https://outdoorsandsecurity.widen.net/s/tdxqg5hrvq/2022-therma-tru-lifetime-limited-warranty"}
+      ] },
+    { "category": "Doors", "brand": "TruStile", "docs": [
+        {"title": "Architectural products catalog", "type": "catalog", "format": "pdf", "url": "https://www.trustile.com/sites/default/files/literature/2026-02-18_TruStile_architectural_products_catalog.pdf"},
+        {"title": "Tru&Modern collection catalog", "type": "catalog", "format": "pdf", "url": "https://www.trustile.com/sites/default/files/literature/2025-07-25_TS_Tru%26Modern_Catalog.pdf"},
+        {"title": "Wood entry systems catalog", "type": "catalog", "format": "pdf", "url": "https://www.trustile.com/sites/default/files/literature/2025-07-03_entry_catalog_web.pdf"},
+        {"title": "Wood entry system installation instructions", "type": "install_guide", "format": "pdf", "url": "https://www.trustile.com/sites/default/files/literature/19916256_TSW_installation.pdf"},
+        {"title": "Interior jambs and accessories specification guide", "type": "spec_sheet", "format": "pdf", "url": "https://www.trustile.com/sites/default/files/literature/2025-10-17_TruStile_Jamb_guide.pdf"},
+        {"title": "Interior and entry door warranties", "type": "warranty", "format": "link", "url": "https://www.trustile.com/warranties"}
+      ] },
+    { "category": "Doors", "brand": "Bayer Built", "docs": [
+        {"title": "Interior doors catalog", "type": "catalog", "format": "link", "url": "https://online.fliphtml5.com/xebkt/ccyk/"},
+        {"title": "Acclimated fiberglass doors catalog", "type": "catalog", "format": "link", "url": "https://online.fliphtml5.com/xebkt/jvzm/"},
+        {"title": "Select Series steel doors catalog", "type": "catalog", "format": "link", "url": "https://literature.bayerbuilt.com/books/bhnc/"},
+        {"title": "Mouldings catalog", "type": "catalog", "format": "link", "url": "https://online.fliphtml5.com/xebkt/ufat/"},
+        {"title": "Stair parts catalog", "type": "catalog", "format": "link", "url": "https://online.fliphtml5.com/xebkt/ifkh/"},
+        {"title": "Installation and maintenance instructions", "type": "install_guide", "format": "link", "url": "https://www.bayerbuilt.com/resources/installation-and-maintenance"},
+        {"title": "Elite Series fiberglass door warranty", "type": "warranty", "format": "pdf", "url": "https://cdn.prod.website-files.com/68f29b443924ba1f4b9e33a4/692ce99dad76330329b38ff5_Elite_Series_Warranty_09012023.pdf"},
+        {"title": "Select Series steel door warranty", "type": "warranty", "format": "pdf", "url": "https://cdn.prod.website-files.com/68f29b443924ba1f4b9e33a4/692cea2e285c68c222cfe192_Select_Steel_Series_09012023.pdf"}
+      ] },
+    { "category": "Doors", "brand": "Woodport", "docs": [
+        {"title": "Woodport doors catalog", "type": "catalog", "format": "pdf", "url": "https://woodportdoors.com/wp-content/uploads/2020/12/WoodportDoors_2018Catalog.pdf"},
+        {"title": "Handling and finishing instructions", "type": "install_guide", "format": "link", "url": "https://woodportdoors.com/warranty/handling-and-finishing-instructions/"},
+        {"title": "Warranty", "type": "warranty", "format": "link", "url": "https://woodportdoors.com/warranty/"}
+      ] },
+    { "category": "Doors", "brand": "Endura", "docs": [
+        {"title": "Z-Series adjustable sills brochure", "type": "brochure", "format": "pdf", "url": "https://marketing.poweredbyendura.com/hubfs/EnduraLiterature_Website/ZSeriesAdjustableFamilyBrochure.pdf"},
+        {"title": "Ultimate Astragal family brochure", "type": "brochure", "format": "pdf", "url": "https://www.enduraproducts.com/wp-content/uploads/2018/11/Astragal-Brochure-Spreads.pdf"},
+        {"title": "FrameSaver door frames brochure and warranty", "type": "brochure", "format": "pdf", "url": "https://marketing.poweredbyendura.com/hubfs/EnduraLiterature_Website/FrameSaverSummaryBrochure.pdf"}
+      ] },
+    { "category": "Doors", "brand": "ODL", "docs": [
+        {"title": "Entry door catalog", "type": "catalog", "format": "link", "url": "https://www.odl.com/entry-door-catalog"},
+        {"title": "Doorglass catalog", "type": "catalog", "format": "link", "url": "https://www.odl.com/doorglass-catalog"},
+        {"title": "Blinds + Glass brochure for patio doors and windows", "type": "brochure", "format": "pdf", "url": "https://www.odl.com/hubfs/ODL/ODL%20Images/Products/Blinds%20%2B%20Glass/Blinds%20%2B%20Glass%20Downloads/Blinds%20%2B%20Glass%20Product%20Brochure%202026%20Update.pdf"}
+      ] },
+    { "category": "Door Hardware", "brand": "Trilennium", "docs": [
+        {"title": "Multi-point locking system brochure", "type": "brochure", "format": "pdf", "url": "https://marketing.poweredbyendura.com/hubfs/EnduraLiterature_Website/TrilenniumDealer.pdf"},
+        {"title": "Astragal field installation, inswing", "type": "install_guide", "format": "pdf", "url": "https://www.enduraproducts.com/wp-content/uploads/2024/03/211159-TCN-I-FP-Astragal-Fld-Install-Inswing-3_15_24.pdf"},
+        {"title": "Astragal field installation, outswing", "type": "install_guide", "format": "pdf", "url": "https://www.enduraproducts.com/wp-content/uploads/2024/03/211159-TCN-O-FP-Astragal-Fld-Install-Outswng-3_15_24.pdf"},
+        {"title": "Limited warranty", "type": "warranty", "format": "pdf", "url": "https://www.enduraproducts.com/wp-content/uploads/2023/07/Trilennium-Warranty-7_7_23.pdf"}
+      ] },
+    { "category": "Door Hardware", "brand": "Schlage", "docs": [
+        {"title": "Residential product catalog", "type": "catalog", "format": "pdf", "url": "https://www.allegion.com/content/dam/us-res-mktg/PDF-thumbnails/PDF-low/MR-4081.pdf"}
+      ] },
+    { "category": "Door Hardware", "brand": "Dexter", "docs": [
+        {"title": "Full line catalog: locks, closers, and exits", "type": "catalog", "format": "pdf", "url": "https://us.allegion.com/content/dam/allegion-us-2/web-files/dexter/information-documents/Dexter_Full_Line_Catalog_110998.pdf"},
+        {"title": "JD Series residential deadbolts", "type": "spec_sheet", "format": "pdf", "url": "https://assets.schlage.com/content/dam/us-res-mktg/PDF-thumbnails/PDF-low/MF-0029.pdf"}
+      ] },
+    { "category": "Decking & Railing", "brand": "Trex", "docs": [
+        {"title": "2026 decking and railing catalog", "type": "catalog", "format": "link", "url": "https://online.flippingbook.com/view/67338745/"},
+        {"title": "Decking and railing brochure", "type": "brochure", "format": "link", "url": "https://online.flippingbook.com/view/738587368/"},
+        {"title": "2026 railing guide", "type": "catalog", "format": "link", "url": "https://online.flippingbook.com/view/1005094098/"},
+        {"title": "2026 decking installation guide", "type": "install_guide", "format": "link", "url": "https://online.flippingbook.com/view/63974767/"},
+        {"title": "2026 decking and railing product matrix", "type": "spec_sheet", "format": "link", "url": "https://online.flippingbook.com/view/481678842/"},
+        {"title": "Hideaway fastener system brochure", "type": "brochure", "format": "link", "url": "https://online.flippingbook.com/view/408937257/"},
+        {"title": "Decking, fascia, and cladding limited warranty", "type": "warranty", "format": "link", "url": "https://online.flippingbook.com/view/861215527/"},
+        {"title": "Railing limited warranty", "type": "warranty", "format": "link", "url": "https://online.flippingbook.com/view/861233977/"}
+      ] },
+    { "category": "Decking & Railing", "brand": "TimberTech", "docs": [
+        {"title": "2026 product guide", "type": "catalog", "format": "pdf", "url": "https://assets.timbertech.com/content/dam/wp-content/Timbertech-Product-Guide-2026-web.pdf"},
+        {"title": "Outdoor living source book", "type": "brochure", "format": "pdf", "url": "https://assets.timbertech.com/content/dam/wp-content/TimberTech-Outdoor-Living-Source-Book-2025-web.pdf"},
+        {"title": "Advanced PVC decking installation guide", "type": "install_guide", "format": "pdf", "url": "https://assets.timbertech.com/content/dam/wp-content/TimberTech-Advanced-PVC-Decking-Installation-Guide_ENG.pdf"},
+        {"title": "Composite decking installation guide", "type": "install_guide", "format": "pdf", "url": "https://assets.timbertech.com/content/dam/document-library/TimberTech/installation-guides/decking/TimberTech-Composite-Installation-Guide-ENG.pdf"},
+        {"title": "Advantage Rail installation guide, square balusters", "type": "install_guide", "format": "pdf", "url": "https://assets.timbertech.com/content/dam/wp-content/TimberTech-Advantage-Rail-Installation-Guide-Square-Balusters.pdf"},
+        {"title": "Care and cleaning guide", "type": "care_guide", "format": "pdf", "url": "https://assets.timbertech.com/content/dam/wp-content/TimberTech-Care-Cleaning-Guide.pdf"},
+        {"title": "Advanced PVC decking limited warranty", "type": "warranty", "format": "pdf", "url": "https://assets.timbertech.com/content/dam/wp-content/TimberTech-Advanced-PVC-Decking-Limited-Warranty-Vintage-Landmark-Harvest-plus-Harvest-Solstice-Collections.pdf"},
+        {"title": "Composite decking limited warranty", "type": "warranty", "format": "pdf", "url": "https://assets.timbertech.com/content/dam/wp-content/timbertech-composite-limited-warranty-FINAL-English.pdf"},
+        {"title": "Railing limited warranty", "type": "warranty", "format": "pdf", "url": "https://assets.timbertech.com/content/dam/wp-content/Timbertech-PVC-and-Composite-Railing-Warranty-ENG.pdf"}
+      ] },
+    { "category": "Decking & Railing", "brand": "Deckorators", "docs": [
+        {"title": "2027 product catalog", "type": "catalog", "format": "pdf", "url": "https://www.deckorators.com/cdn/shop/files/Deckorators_Product_Catalog.pdf"},
+        {"title": "2027 decking overview brochure", "type": "brochure", "format": "pdf", "url": "https://www.deckorators.com/cdn/shop/files/15963_2027DeckingOverviewBrochure_Final_LR_1.pdf"},
+        {"title": "2026 railing overview brochure", "type": "brochure", "format": "pdf", "url": "https://www.deckorators.com/cdn/shop/files/15798_2026RailingOverviewBrochure_LR.pdf"},
+        {"title": "Surestone decking installation instructions", "type": "install_guide", "format": "pdf", "url": "https://www.deckorators.com/cdn/shop/files/8529-deckorators-surestone-technology-decking-installation-en.pdf"},
+        {"title": "Venture decking installation instructions", "type": "install_guide", "format": "pdf", "url": "https://www.deckorators.com/cdn/shop/files/14764_VentureDeckingInstallationInstructions_EN_04.13.26.pdf"},
+        {"title": "Compatible fastener sheet", "type": "spec_sheet", "format": "pdf", "url": "https://www.deckorators.com/cdn/shop/files/10962_DeckoratorsCompatibleFastenerSheet_2026_LR.pdf"},
+        {"title": "Decking, porch flooring, and composite railing warranty", "type": "warranty", "format": "pdf", "url": "https://www.deckorators.com/cdn/shop/files/US_and_Canada_Decking_Porch_Flooring_and_Composite_Railing_Warranty_7971.pdf"},
+        {"title": "Aluminum railing and baluster warranty", "type": "warranty", "format": "pdf", "url": "https://www.deckorators.com/cdn/shop/files/deckorators-aluminum-railing-baluster-warranty-en.pdf"}
+      ] },
+    { "category": "Decking & Railing", "brand": "MoistureShield", "docs": [
+        {"title": "2026 catalog", "type": "catalog", "format": "pdf", "url": "https://www.moistureshield.com/wp-content/uploads/2019/12/MPN-7039-2026-MoistureShield-Catalog-02-26-MS25-D-497800.pdf"},
+        {"title": "Decking installation guide", "type": "install_guide", "format": "pdf", "url": "https://www.moistureshield.com/wp-content/uploads/2024/06/MoistureShield-Installation-Guide-March-2021-from-the-web-4.1.24-PFS-markup83-1.pdf"},
+        {"title": "Decking technical specifications", "type": "spec_sheet", "format": "pdf", "url": "https://www.moistureshield.com/wp-content/uploads/2021/07/MoistureShield-Decking-Technical-Specifications-2025_1017.pdf"},
+        {"title": "Approved fasteners", "type": "spec_sheet", "format": "pdf", "url": "https://www.moistureshield.com/wp-content/uploads/2020/07/MS26-D-612500-Approved-Fastener-Cut-Sheet.pdf"},
+        {"title": "Decking warranty", "type": "warranty", "format": "pdf", "url": "https://www.moistureshield.com/wp-content/uploads/2024/05/MS24-D-181100-MoistureShield-Decking-Warranty-04-24.pdf"}
+      ] },
+    { "category": "Decking & Railing", "brand": "Wolf", "docs": [
+        {"title": "Deck and porch brochure", "type": "brochure", "format": "pdf", "url": "https://www.wolfoutdoorliving.com/wp-content/uploads/2026/11/Wolf-Deck-and-Porch-Brochure_JULY2026.pdf"},
+        {"title": "Serenity decking installation guide", "type": "install_guide", "format": "pdf", "url": "https://www.wolfoutdoorliving.com/wolf/wp-content/uploads/2023/03/Wolf-Serenity-Decking-Installation-Guide-1-1.pdf"},
+        {"title": "Serenity decking care and maintenance", "type": "care_guide", "format": "pdf", "url": "https://www.wolfoutdoorliving.com/wolf/wp-content/uploads/2023/03/Wolf-Serenity-Decking-Care-and-Maintenance-1.pdf"},
+        {"title": "Serenity decking limited lifetime warranty", "type": "warranty", "format": "pdf", "url": "https://www.wolfoutdoorliving.com/wolf/wp-content/uploads/2023/03/Wolf-Serenity-Decking-Limited-Lifetime-Warranty-1.pdf"}
+      ] },
+    { "category": "Decking & Railing", "brand": "Armadillo", "docs": [
+        {"title": "Installation and care guide", "type": "install_guide", "format": "pdf", "url": "https://armadillodeck.com/wp-content/uploads/2026/08/Armadillo-Install-and-Care-Guide-081426.pdf"},
+        {"title": "Fastener quick reference guide", "type": "spec_sheet", "format": "pdf", "url": "https://armadillodeck.com/wp-content/uploads/2021/10/Armadillo-Fastener-Quick-Reference-Guide-062521.pdf"},
+        {"title": "Span calculations", "type": "spec_sheet", "format": "pdf", "url": "https://armadillodeck.com/wp-content/uploads/2017/03/Armadillo-SpanCalculations-032717.pdf"},
+        {"title": "ICC-ES report ESR-1461", "type": "test_report", "format": "pdf", "url": "https://armadillodeck.com/wp-content/uploads/2026/03/ESR-1461-March-2026.pdf"},
+        {"title": "Limited lifetime warranties", "type": "warranty", "format": "link", "url": "https://armadillodeck.com/golden-warranty/"}
+      ] },
+    { "category": "Decking & Railing", "brand": "Trex RainEscape", "docs": [
+        {"title": "Installation guide", "type": "install_guide", "format": "pdf", "url": "https://trexrainescape.com/wp-content/uploads/2025/02/TrexRainEscape-installation-guide-US-2-4-25.pdf"},
+        {"title": "Instructions for non-standard deck sizes", "type": "install_guide", "format": "pdf", "url": "https://trexrainescape.com/wp-content/uploads/2025/05/Trex-Rainescape-Instruction-Sheet-ENG-May-2025.pdf"},
+        {"title": "Soffit light installation guide", "type": "install_guide", "format": "pdf", "url": "https://trexrainescape.com/wp-content/uploads/2023/03/soffit-light-installation-guide-english-mar-2023.pdf"},
+        {"title": "Guide specification", "type": "csi_spec", "format": "pdf", "url": "https://trexrainescape.com/wp-content/uploads/2021/10/Trex-RainEscape-Specifications-10-2021.pdf"},
+        {"title": "Warranty information", "type": "warranty", "format": "link", "url": "https://trexrainescape.com/warranty/"}
+      ] },
+    { "category": "Decking & Railing", "brand": "Westbury Railing", "docs": [
+        {"title": "Westbury aluminum railing brochure", "type": "brochure", "format": "pdf", "url": "https://diggerspecialties.canto.com/direct/document/9pf6s3rv9p2vv7v3knggpd4q5s/x-4PeBLZCHHo6ad_Jggp-ebZTC8/original?content-type=application%2Fpdf&name=Westbury+Large+Brochure+99519.pdf"},
+        {"title": "Tuscany and Montego installation instructions", "type": "install_guide", "format": "pdf", "url": "https://diggerspecialties.canto.com/direct/document/73be8uhsq92rf2ko6t6rm6282v/UF3GqoiIG3o-b4dhs1Y_eV24MVk/original?content-type=application%2Fpdf&name=Westbury+Tuscany+and+Montego+Installation+Instructions.pdf"},
+        {"title": "Riviera installation instructions", "type": "install_guide", "format": "pdf", "url": "https://diggerspecialties.canto.com/direct/document/1a2nkdcah577l54qf62q4sg03i/EZfVK5lWmMyOXD18ha5cuhExsaY/original?content-type=application%2Fpdf&name=Westbury+Riviera+Installation+Instructions.pdf"},
+        {"title": "VertiCable installation instructions", "type": "install_guide", "format": "pdf", "url": "https://diggerspecialties.canto.com/direct/document/cobeks61bh0jvcnmeoqmvamf4e/80tyza7BzRY7kNTNdF_ej_aaQEg/original?content-type=application%2Fpdf&name=Westbury+VertiCable+Installation+Instructions.pdf"},
+        {"title": "Code compliance report CCRR-0530", "type": "test_report", "format": "pdf", "url": "https://diggerspecialties.canto.com/direct/document/228146ijml0lle01akd51urs5m/8Q9bPlYsiiGkxAEGnquF2Cz2i80/original?content-type=application%2Fpdf&name=2024-02-14+CCRR-0530.pdf"},
+        {"title": "Aluminum care and cleaning guidelines", "type": "care_guide", "format": "pdf", "url": "https://diggerspecialties.canto.com/direct/document/4nv5hj6l4106lf9v1dng8sg65h/dNwEsTOQkl90mvry81FHM3PGNCo/original?content-type=application%2Fpdf&name=DSI+Aluminum+Care+and+Cleaning+Guidelines+April2023.pdf"},
+        {"title": "Aluminum railing warranty", "type": "warranty", "format": "pdf", "url": "https://diggerspecialties.canto.com/direct/document/j49oet69ph47ld2tcikiqmk45a/OJs-MmbMh1izX-ZcHRCToUXJCTI/original?content-type=application%2Fpdf&name=DSI+Aluminum+Warranty.pdf"}
+      ] },
+    { "category": "Siding", "brand": "LP SmartSide", "docs": [
+        {"title": "2026 product guide and specifications", "type": "catalog", "format": "pdf", "url": "https://www.lpcorp.com/resources/product-literature/smartside/brochures-and-sales-sheets/lp-smartside-product-catalog"},
+        {"title": "Lap siding installation instructions", "type": "install_guide", "format": "pdf", "url": "https://www.lpcorp.com/resources/product-literature/smartside/installation-instructions/lp-smartside-lap-siding"},
+        {"title": "Panel siding installation instructions", "type": "install_guide", "format": "pdf", "url": "https://www.lpcorp.com/resources/product-literature/smartside/installation-instructions/lp-smartside-panel-siding"},
+        {"title": "Trim and fascia installation instructions", "type": "install_guide", "format": "pdf", "url": "https://www.lpcorp.com/resources/product-literature/smartside/installation-instructions/lp-smartside-trim-fascia"},
+        {"title": "Soffit installation instructions", "type": "install_guide", "format": "pdf", "url": "https://www.lpcorp.com/resources/product-literature/smartside/installation-instructions/lp-smartside-soffit"},
+        {"title": "Coverage chart", "type": "spec_sheet", "format": "pdf", "url": "https://www.lpcorp.com/resources/product-literature/smartside/installation-instructions/lp-smartside-coverage-chart"},
+        {"title": "SmartSide limited warranty", "type": "warranty", "format": "pdf", "url": "https://www.lpcorp.com/resources/product-literature/smartside/warranties/lp-smartside-limited-warranty"},
+        {"title": "ExpertFinish limited warranty", "type": "warranty", "format": "pdf", "url": "https://www.lpcorp.com/resources/product-literature/smartside/warranties/lp-smartside-expertfinish-limited-warranty"}
+      ] },
+    { "category": "Siding", "brand": "LP", "docs": [
+        {"title": "LP product literature library", "type": "catalog", "format": "link", "url": "https://www.lpcorp.com/product-literature"}
+      ] },
+    { "category": "Siding", "brand": "James Hardie", "docs": [
+        {"title": "Product catalog", "type": "catalog", "format": "link", "url": "https://www.jameshardie.com/product-catalog/"},
+        {"title": "HZ5 quick start installation guide", "type": "install_guide", "format": "pdf", "url": "https://assets.ctfassets.net/dzi2asncd44t/7hA8l1cEnpXgBLi5TPrZZx/6b4d13dff538e82b837c5ed08f8703dd/quick-start-hz5-us-en.pdf"},
+        {"title": "Hardie Plank HZ5 installation instructions", "type": "install_guide", "format": "pdf", "url": "https://downloads.ctfassets.net/dzi2asncd44t/4eRwZL6mpcvaP2eor4aB7L/48de279b2ae5b37fab43432d4801c080/hardieplank-hz5-us-en.pdf"},
+        {"title": "Hardie Trim HZ5 installation instructions", "type": "install_guide", "format": "pdf", "url": "https://assets.ctfassets.net/dzi2asncd44t/27maJkuCiiMQ7XyngU7wk8/0ef94ff8a8d882cfd874d3cc1a7b92eb/RS11287_TR1510_HardieTrim_HZ5_IG_091525.pdf"},
+        {"title": "Hardie Panel HZ5 installation guide", "type": "install_guide", "format": "pdf", "url": "https://assets.ctfassets.net/dzi2asncd44t/4xmwnFuGwtSP6lJFFXiLJx/da24aee4b9a8bce61efb2fd327ab22d9/hardiepanel-hz5-us-en.pdf"},
+        {"title": "Hardie Soffit HZ5 installation instructions", "type": "install_guide", "format": "pdf", "url": "https://assets.ctfassets.net/dzi2asncd44t/2qURif5igrUejjRe4ShF9N/8226e0718e1df82d4dc079dafa35bac6/HardieSoffit-HZ5-Installation-Instructions-English-US.pdf"},
+        {"title": "Hardie Shingle HZ5 installation instructions", "type": "install_guide", "format": "pdf", "url": "https://downloads.ctfassets.net/dzi2asncd44t/6hBLQMz6CJbzTma0Fme95P/2ee6792c472ba502930da6327dd94960/RS1434-HardieShingle-HZ5-Installation-Instructions.pdf"},
+        {"title": "All installation and technical documents", "type": "tech_manual", "format": "link", "url": "https://www.jameshardie.com/installation-instructions-technical-docs/"},
+        {"title": "HZ5 siding and trim limited warranty", "type": "warranty", "format": "pdf", "url": "https://assets.ctfassets.net/dzi2asncd44t/71nI4dDgNL4NzHDFWOWO1W/678a76d96686e9631630d8a5d264e0b4/HS2401_HZ5_Siding_Trim_Warranty-1026.pdf"},
+        {"title": "ColorPlus finish limited warranty", "type": "warranty", "format": "pdf", "url": "https://assets.ctfassets.net/dzi2asncd44t/5IykYzidIBAPrah2NIb4el/046ca5edfd618c45b31c451dbbe87f86/HS2403_ColorPlus_Finish_Warranty-1026.pdf"}
+      ] },
+    { "category": "Siding", "brand": "Rollex", "docs": [
+        {"title": "2025 product guide", "type": "catalog", "format": "pdf", "url": "https://d30bx4iobrbgcb.cloudfront.net/uploads/documents/2025-Rollex-Product-Guide.pdf"},
+        {"title": "Stealth soffit brochure", "type": "brochure", "format": "pdf", "url": "https://d30bx4iobrbgcb.cloudfront.net/uploads/documents/2024-Stealth-Soffit-Brochure_241025_151854.pdf"},
+        {"title": "System 3 soffit brochure", "type": "brochure", "format": "pdf", "url": "https://d30bx4iobrbgcb.cloudfront.net/uploads/documents/2021-System-3-Brochure.pdf"},
+        {"title": "System 3 installation instructions", "type": "install_guide", "format": "pdf", "url": "https://d30bx4iobrbgcb.cloudfront.net/uploads/documents/product-documents/System-3-installation-instructions.pdf"},
+        {"title": "Steel siding installation guide", "type": "install_guide", "format": "pdf", "url": "https://d30bx4iobrbgcb.cloudfront.net/uploads/documents/Steel-Siding-Installation-Guide-2020.pdf"},
+        {"title": "Aluminum products specifications", "type": "spec_sheet", "format": "pdf", "url": "https://d30bx4iobrbgcb.cloudfront.net/uploads/documents/Rollex-Aluminum-Specifications-no-HV16.pdf"},
+        {"title": "Aluminum building products warranty", "type": "warranty", "format": "pdf", "url": "https://d30bx4iobrbgcb.cloudfront.net/uploads/documents/product-documents/Warranties/Rollex-warranty-Aluminum-Building-Products-2016-updates.pdf"}
+      ] },
+    { "category": "Siding", "brand": "AZEK", "docs": [
+        {"title": "2026 AZEK Exteriors product catalog", "type": "catalog", "format": "pdf", "url": "https://assets.timbertech.com/content/dam/wp-content/AZEK-Exteriors-Catalog-2026.pdf"},
+        {"title": "Trim and moulding installation guide", "type": "install_guide", "format": "pdf", "url": "https://assets.azekexteriors.com/content/dam/azek/pdfs/install-guides/azek-trim-moulding-install-guide_08-25.pdf"},
+        {"title": "Lap siding installation guide", "type": "install_guide", "format": "pdf", "url": "https://assets.azekexteriors.com/content/dam/azek/pdfs/install-guides/azek-lap-siding-install-guide-6-2025.pdf"},
+        {"title": "One-piece column wrap installation guide", "type": "install_guide", "format": "pdf", "url": "https://assets.azekexteriors.com/content/dam/azek/pdfs/install-guides/azek-one-piece-column-wrap-install-062025.pdf"},
+        {"title": "Soffit system installation guide", "type": "install_guide", "format": "pdf", "url": "https://assets.azekexteriors.com/content/dam/azek/pdfs/install-guides/azek-soffit-system-install-guide-2024.pdf"},
+        {"title": "Trim and moulding lifetime limited warranty", "type": "warranty", "format": "pdf", "url": "https://assets.azekexteriors.com/content/dam/azek/resources/warranties/azek-trim-moulding-warranty-0424.pdf"},
+        {"title": "Lap siding limited warranty", "type": "warranty", "format": "pdf", "url": "https://assets.azekexteriors.com/content/dam/azek/resources/warranties/azek-lapsiding-limited-warranty-07-25.pdf"}
+      ] },
+    { "category": "Lumber & Panels", "brand": "AdvanTech", "docs": [
+        {"title": "Subflooring installation manual", "type": "install_guide", "format": "pdf", "url": "https://www.huberwood.com/uploads/documents/technical/AdvanTech-AdvanTech-X-Factor-Subflooring-Installation-Manual.pdf"},
+        {"title": "Subfloor adhesive installation guide", "type": "install_guide", "format": "pdf", "url": "https://www.huberwood.com/uploads/documents/technical/How-to-Install-AdvanTech-Subflooring-Adhesive-Installation-Manual-Subfloor-Adhesive-AdvanTech-1.pdf"},
+        {"title": "Construction details and best practices guidebook", "type": "tech_manual", "format": "pdf", "url": "https://www.huberwood.com/uploads/documents/technical/Guidebook-for-AdvanTech-and-AdvanTech-X-Factor-Subflooring-Optional-Construction-Details-and-Best-Practices.pdf"},
+        {"title": "Subflooring submittal form", "type": "spec_sheet", "format": "pdf", "url": "https://www.huberwood.com/uploads/documents/technical/Submittal-Form-for-AdvanTech-Subflooring-Subflooring-AdvanTech-Copy.pdf"},
+        {"title": "Residential limited lifetime warranty", "type": "warranty", "format": "pdf", "url": "https://www.huberwood.com/uploads/documents/technical/Advantech-Residential-Warranty-SEC.pdf"},
+        {"title": "10-year squeak-free limited warranty", "type": "warranty", "format": "pdf", "url": "https://www.huberwood.com/uploads/documents/technical/Advantech-Subfloor-Assembly-10yr-Squeak-Free-Limited-Warranty-SEC.pdf"}
+      ] },
+    { "category": "Lumber & Panels", "brand": "Weyerhaeuser", "docs": [
+        {"title": "Edge and Edge Gold floor panels guide", "type": "tech_manual", "format": "pdf", "url": "https://www.weyerhaeuser.com/application/files/2817/6374/9893/OSB-4000.pdf"},
+        {"title": "Edge Gold floor panels flyer and warranty", "type": "brochure", "format": "pdf", "url": "https://www.weyerhaeuser.com/application/files/2716/0926/2627/OSB-4002.pdf"},
+        {"title": "Framer Series lumber", "type": "brochure", "format": "pdf", "url": "https://www.weyerhaeuser.com/application/files/4417/9642/4525/LB-4021_WEYERHAEUSER_FRAMER_SERIES_r_LUMBER.pdf"}
+      ] },
+    { "category": "Engineered Wood Products", "brand": "Weyerhaeuser", "docs": [
+        {"title": "Trus Joist TJI joists specifier's guide", "type": "catalog", "format": "pdf", "url": "https://www.weyerhaeuser.com/application/files/5617/5451/8519/TJ-4000.pdf"},
+        {"title": "Trus Joist beams, headers, and columns specifier's guide", "type": "catalog", "format": "pdf", "url": "https://www.weyerhaeuser.com/application/files/7917/8525/8572/TJ-9000_Specifiers_Guide_for_Trus_Joist_Beams_Headers_and_Columns.pdf"},
+        {"title": "TJI joist installation guide", "type": "install_guide", "format": "pdf", "url": "https://www.weyerhaeuser.com/application/files/7317/8101/8014/TJ-9001_TJI-Installation-Guide.pdf"},
+        {"title": "Specifier's guide for walls", "type": "tech_manual", "format": "pdf", "url": "https://www.weyerhaeuser.com/application/files/1417/8232/2232/TJ-9003_Specifier_Guide_for_Walls.pdf"},
+        {"title": "Roof system design guide", "type": "tech_manual", "format": "pdf", "url": "https://www.weyerhaeuser.com/application/files/8317/7524/9272/TJ-9005_Master_March_2026.pdf"},
+        {"title": "Rim board specifier's guide", "type": "tech_manual", "format": "pdf", "url": "https://www.weyerhaeuser.com/application/files/2617/4300/6453/TJ-8000.pdf"},
+        {"title": "Allowable holes poster", "type": "tech_bulletin", "format": "pdf", "url": "https://www.weyerhaeuser.com/application/files/1417/3317/9946/TJ-9015.pdf"}
+      ] },
+    { "category": "Building Envelope & Accessories", "brand": "DuPont Tyvek", "docs": [
+        {"title": "Installation guidelines: windows installed after the wrap", "type": "install_guide", "format": "pdf", "url": "https://s7d4.scene7.com/is/content/Dupont/Production/dupont/amer/us/en/performance-building-solutions/public/documents/en/install-guide-single-family-wrb-and-flashing-after-wrb-43-d101048-enus.pdf"},
+        {"title": "Installation guidelines: windows installed before the wrap", "type": "install_guide", "format": "pdf", "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/performance-building-solutions/public/documents/en/install-guide-single-family-wrb-and-flashing-before-wrb-43-d101049-enus.pdf"},
+        {"title": "Residing installation guidelines", "type": "install_guide", "format": "pdf", "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/performance-building-solutions/public/documents/en/K22331_Residential-WRB_Install_Reside.pdf"},
+        {"title": "Single-family user's bulletin", "type": "tech_bulletin", "format": "pdf", "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/performance-building-solutions/public/documents/en/K-29431_Residential_User_Bulletin.pdf"},
+        {"title": "15-year limited warranty, single-family buildings", "type": "warranty", "format": "pdf", "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/performance-building-solutions/public/documents/en/15-year-limited-warranty-single-family-residential-buildings-43-D100906-enna.pdf"}
+      ] },
+    { "category": "Building Envelope & Accessories", "brand": "ZIP System", "docs": [
+        {"title": "Wall and roof sheathing installation manual", "type": "install_guide", "format": "pdf", "url": "https://www.huberwood.com/uploads/documents/technical/Installation-Manual-ZIP-System-Sheathing-Wall-and-Roof.pdf"},
+        {"title": "Sheathing submittal form", "type": "spec_sheet", "format": "pdf", "url": "https://www.huberwood.com/uploads/documents/technical/Submittal-Form-for-ZIP-System-Products-ZIP-System.pdf"},
+        {"title": "R-Sheathing submittal form", "type": "spec_sheet", "format": "pdf", "url": "https://www.huberwood.com/uploads/documents/technical/Submittal-Form-R-Sheathing-ZIP-System.pdf"},
+        {"title": "Wall residential limited warranty", "type": "warranty", "format": "pdf", "url": "https://www.huberwood.com/uploads/documents/technical/ZIP-System-Wall-Residential-Warranty-SEC.pdf"},
+        {"title": "Roof residential limited warranty", "type": "warranty", "format": "pdf", "url": "https://www.huberwood.com/uploads/documents/technical/ZIP-System-Roof-Residential-Warranty-SEC.pdf"}
+      ] },
+    { "category": "Building Envelope & Accessories", "brand": "Dow BlueBoard", "docs": [
+        {"title": "Styrofoam Brand square edge insulation", "type": "spec_sheet", "format": "pdf", "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/performance-building-solutions/public/documents/en/styrofoam-brand-square-edge.pdf"},
+        {"title": "Styrofoam Brand Scoreboard insulation", "type": "spec_sheet", "format": "pdf", "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/performance-building-solutions/public/documents/en/styrofoam-brand-scoreboard-pis-43-D100088-enUS.pdf"},
+        {"title": "Styrofoam Brand tongue and groove insulation", "type": "spec_sheet", "format": "pdf", "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/performance-building-solutions/public/documents/en/styrofoam-brand-tongue-and-groove.pdf"},
+        {"title": "Styrofoam Brand 50-year limited thermal warranty", "type": "warranty", "format": "pdf", "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/performance-building-solutions/public/documents/en/50-year-styrofoam-insulation-thermal-warranty-43-d100829-enus.pdf"}
+      ] },
+    { "category": "Building Envelope & Accessories", "brand": "OSI QUAD", "docs": [
+        {"title": "QUAD Max sealant product sheet", "type": "brochure", "format": "pdf", "url": "https://dm.henkel-dam.com/is/content/henkel/sealants-osi-quad-max-Product_information_sheet-new"},
+        {"title": "QUAD sealant brochure", "type": "brochure", "format": "pdf", "url": "https://dm.henkel-dam.com/is/content/henkel/us-osi-brochure-46749-quad"},
+        {"title": "QUAD Max guide specification", "type": "csi_spec", "format": "pdf", "url": "https://dm.henkel-dam.com/is/content/henkel/us-osi-quad-max-specification"},
+        {"title": "QUAD window and door system warranty, new construction", "type": "warranty", "format": "pdf", "url": "https://dm.henkel-dam.com/is/content/henkel/osi-qwds-newconstruction-warranty"},
+        {"title": "QUAD window and door system warranty, replacement", "type": "warranty", "format": "pdf", "url": "https://dm.henkel-dam.com/is/content/henkel/osi-qwds-replacement-warranty"}
+      ] },
+    { "category": "Building Envelope & Accessories", "brand": "Tremco/Vulkem", "docs": [
+        {"title": "Construction sealants color card", "type": "brochure", "format": "pdf", "url": "https://www.tremcosealants.com/resource/download/Construction_Sealants_Color_Chart.pdf"},
+        {"title": "Urethane sealant application instructions", "type": "install_guide", "format": "pdf", "url": "https://www.tremcosealants.com/resource/download/Urethane_Sealant_AI.pdf"},
+        {"title": "Vulkem 116 data sheet", "type": "spec_sheet", "format": "pdf", "url": "https://www.tremcosealants.com/resource/download/Vulkem_116_DS.pdf"},
+        {"title": "Vulkem 45SSL data sheet", "type": "spec_sheet", "format": "pdf", "url": "https://www.tremcosealants.com/resource/download/Vulkem_45SSL_DS.pdf"}
+      ] },
+    { "category": "Building Envelope & Accessories", "brand": "Solar Seal", "docs": [
+        {"title": "Solar Seal 900 product data", "type": "spec_sheet", "format": "link", "url": "https://www.npcsealants.com/products.html"}
+      ] },
+    { "category": "Hardware & Screws", "brand": "Simpson Strong-Tie", "docs": [
+        {"title": "Wood construction connectors catalog 2026", "type": "catalog", "format": "pdf", "url": "https://ssttoolbox.widen.net/view/pdf/orplhjaqw1/C-C-2026.pdf?t.download=true"},
+        {"title": "Fastening systems catalog", "type": "catalog", "format": "pdf", "url": "https://ssttoolbox.widen.net/view/pdf/07il60awb7/C-F-2025.pdf?t.download=true"},
+        {"title": "Deck connection and fastening guide", "type": "install_guide", "format": "pdf", "url": "https://ssttoolbox.widen.net/view/pdf/pamrzgweat/F-DECKCODE25.pdf?t.download=true"},
+        {"title": "Fastening systems technical guide", "type": "tech_manual", "format": "pdf", "url": "https://ssttoolbox.widen.net/view/pdf/zpm9nibpvz/C-F-2025TECHSUP.pdf?t.download=true"}
+      ] },
+    { "category": "Hardware & Screws", "brand": "FastenMaster", "docs": [
+        {"title": "2026 product guide", "type": "catalog", "format": "pdf", "url": "https://www.fastenmaster.com/resources/download/fastenmaster-product-guide-2?asset=209103"},
+        {"title": "Structural specification guide", "type": "tech_manual", "format": "pdf", "url": "https://www.fastenmaster.com/resources/download/fastenmaster-structural-specification-guide?asset=197793"},
+        {"title": "Deck screw color selection guide", "type": "spec_sheet", "format": "pdf", "url": "https://www.fastenmaster.com/resources/download/deck-screw-color-selection-guide?asset=202016"},
+        {"title": "LedgerLOK deck ledger technical bulletin", "type": "tech_bulletin", "format": "pdf", "url": "https://www.fastenmaster.com/resources/download/ledgerlok-technical-bulletin"},
+        {"title": "ICC-ES report ESR-1078, LOK structural screws", "type": "test_report", "format": "pdf", "url": "https://www.fastenmaster.com/resources/download/icc-es-evaluation-report-esr-1078"},
+        {"title": "Limited warranty", "type": "warranty", "format": "pdf", "url": "https://www.fastenmaster.com/resources/download/limited-warranty?asset=9709"}
+      ] },
+    { "category": "Hardware & Screws", "brand": "CAMO", "docs": [
+        {"title": "2026 product catalog", "type": "catalog", "format": "pdf", "url": "https://www.camofasteners.com/wp-content/uploads/CAMO-2026-CATALOG.pdf"},
+        {"title": "Edge fastening system installation instructions", "type": "install_guide", "format": "pdf", "url": "https://www.camofasteners.com/wp-content/uploads/Edge-Fastening-System-Installation-Instructions.pdf"},
+        {"title": "Universal deck clips guide", "type": "install_guide", "format": "pdf", "url": "https://www.camofasteners.com/wp-content/uploads/CAMO-2026-Universal-Deck-Clips-Training-Guide.pdf"},
+        {"title": "5 inch deck ledger screw technical bulletin", "type": "tech_bulletin", "format": "pdf", "url": "https://www.camofasteners.com/wp-content/uploads/CAMO-5-inch-Deck-Ledger-Tech-Bulletin-1.pdf"},
+        {"title": "Deck clip limited warranty", "type": "warranty", "format": "pdf", "url": "https://www.camofasteners.com/wp-content/uploads/camo-clip-warranty-10172023.docx.pdf"},
+        {"title": "Edge screw limited warranty", "type": "warranty", "format": "pdf", "url": "https://www.camofasteners.com/wp-content/uploads/camo-edge-screw-warranty-07152020.pdf"}
+      ] },
+    { "category": "Hardware & Screws", "brand": "GRK", "docs": [
+        {"title": "2026 full line catalog", "type": "catalog", "format": "pdf", "url": "https://www.paslode.com/getmedia/c2010e70-b6a1-4823-aee0-49a47e500294/ITW-Construction-2026-Full-LIne-Catalog-January-2026.pdf"},
+        {"title": "R4 multi-purpose framing and decking screws", "type": "spec_sheet", "format": "pdf", "url": "https://www.grkfasteners.com/getmedia/361eb8ef-01c4-4fb7-979a-8809c80358c3/R4-Product-Information.pdf"},
+        {"title": "RSS rugged structural screws", "type": "spec_sheet", "format": "pdf", "url": "https://www.grkfasteners.com/getmedia/b5230d93-6d57-44e6-b340-3be839cc3ef0/RSS-product-information.pdf"},
+        {"title": "Technical bulletins and code reports", "type": "tech_bulletin", "format": "link", "url": "https://www.grkfasteners.com/technical-information/technical-documentation"},
+        {"title": "Warranty", "type": "warranty", "format": "link", "url": "https://www.grkfasteners.com/service-and-support/warranty"}
+      ] },
+    { "category": "Hardware & Screws", "brand": "Tapcon", "docs": [
+        {"title": "2026 full line catalog", "type": "catalog", "format": "pdf", "url": "https://www.tapcon.com/getmedia/0d7b9edf-4858-445d-9caa-e1b83cb775a0/ITW-Construction-2026-Full-LIne-Catalog-January-2026.pdf"},
+        {"title": "Evaluation report ER-994", "type": "test_report", "format": "pdf", "url": "https://www.tapcon.com/getattachment/c564162c-139b-4c5f-9ce3-242562e2139d/ESR-1671"},
+        {"title": "ICC-ES report ESR-2202, concrete anchors", "type": "test_report", "format": "pdf", "url": "https://www.tapcon.com/getdoc/da158129-c016-4b7f-a009-d80ceb386ba7/ESR-2202/"}
+      ] },
+    { "category": "Hardware & Screws", "brand": "Hilti", "docs": [
+        {"title": "Product technical guides", "type": "tech_manual", "format": "link", "url": "https://www.hilti.com/content/hilti/W1/US/en/business/business/engineering/product-technical-guides.html"},
+        {"title": "KWIK Bolt TZ2 anchor technical data", "type": "spec_sheet", "format": "pdf", "url": "https://productdata.hilti.com/APQ_HC_RAW/ASSET_DOC_LOC_21606451.pdf"}
+      ] },
+    { "category": "Hardware & Screws", "brand": "Bronze Star Screws", "docs": [
+        {"title": "Big Timber product catalog", "type": "catalog", "format": "pdf", "url": "https://www.marmonfasteners.com/wp-content/uploads/2026/01/2025-Catalog_Final_Web.pdf"}
+      ] },
+    { "category": "Millwork", "brand": "Empire Moulding and Millwork", "docs": [
+        {"title": "Moulding profile guides and catalogs by region", "type": "catalog", "format": "link", "url": "https://www.novobp.com/catalogs"}
+      ] },
+    { "category": "Millwork", "brand": "Fypon", "docs": [
+        {"title": "2026 full line catalog", "type": "catalog", "format": "link", "url": "https://outdoorsandsecurity.widencollective.com/assets/share/asset/dabudiegzd"},
+        {"title": "General installation instructions", "type": "install_guide", "format": "pdf", "url": "https://p.widencdn.net/crupon/InstallationInstructionsPURGeneralInfo"},
+        {"title": "Mouldings installation instructions", "type": "install_guide", "format": "pdf", "url": "https://thermatru.widen.net/view/pdf/yopxpcy7pl/22_Instructions_Mouldings.pdf"},
+        {"title": "Shutters installation instructions", "type": "install_guide", "format": "pdf", "url": "https://thermatru.widen.net/view/pdf/89lzcw3pfg/22_Instructions_Shutters.pdf"},
+        {"title": "Column wraps installation instructions", "type": "install_guide", "format": "pdf", "url": "https://outdoorsandsecurity.widen.net/view/pdf/1v5imvyoxu/23_Instructions_ProSelect-CW.pdf"},
+        {"title": "Lifetime limited warranty", "type": "warranty", "format": "link", "url": "https://fypon.com/pages/warranty"}
+      ] },
+    { "category": "Millwork", "brand": "Forever Barnwood", "docs": [
+        {"title": "Installation guide", "type": "install_guide", "format": "link", "url": "https://foreverbarnwood.com/installation/"},
+        {"title": "Limited warranty", "type": "warranty", "format": "link", "url": "https://foreverbarnwood.com/warranty/"}
+      ] },
+    { "category": "Stair Parts", "brand": "L.J. Smith", "docs": [
+        {"title": "Interior stair systems catalog, 2026", "type": "catalog", "format": "pdf", "url": "https://izhgqk.files.cmp.optimizely.com/download/assets/LJSmith-FullCat_2026.pdf/e80cfabca87611f197291ece5e267a85"}
+      ] }
+  ]
+}
