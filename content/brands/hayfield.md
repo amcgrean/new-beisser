@@ -4,7 +4,7 @@ summary: Regional window and door manufacturer with products suited to local nee
 description: "A regional window and door manufacturer. We carry Hayfield windows and patio doors for Iowa projects."
 website: 'https://hayfieldwindows.com/'
 heroImage: /images/resources-article.png
-logo: /Logos/Windows/Hayfield Logo.jfif
+logo: '/Logos/Windows/Hayfield Logo.jpg'
 categories:
   - windows-patio-doors
 bullets:

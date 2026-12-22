@@ -3,7 +3,7 @@ import type { FAQItem } from "./types";
 export const doorsFAQs: FAQItem[] = [
   {
     question: "What door brands does Beisser Lumber carry?",
-    answer: "We carry doors from Lynden, JELD-WEN, Masonite, Therma-Tru, Andersen, Sierra Pacific, Wood Port, and Stallion, plus specialty iron doors and more. Counting interior, exterior, architectural, and door glass lines, that's well over a dozen brands.",
+    answer: "We carry doors from Lynden, Masonite, ODL, Therma-Tru, Andersen, Sierra Pacific, Woodport, TruStile, and Bayer Built. That covers interior, exterior, and architectural doors, plus door glass.",
   },
   {
     question: "Does Beisser have a custom door shop?",
@@ -23,7 +23,7 @@ export const doorsFAQs: FAQItem[] = [
   },
   {
     question: "Does Beisser carry hardware and locksets?",
-    answer: "Yes. We stock Kwikset, Schlage, and Trilennium locksets and door hardware, and we can special order Emtek, Montana Forge, and Copper Creek.",
+    answer: "Yes. We stock Kwikset, Schlage, Dexter, and Trilennium locksets and door hardware, and we can special order Emtek, Montana Forge, and Copper Creek.",
   },
   {
     question: "Can I view door options at the Birchwood/Johnston showroom?",

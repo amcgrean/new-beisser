@@ -8,7 +8,8 @@ import { PageHeader, CtaBand } from "@/app/ui/PageHeader";
 import { MdxContent } from "@/app/ui/MdxContent";
 import { ProductCatalog } from "@/app/ui/ProductCatalog";
 import { getCategoryEntries, getCategoryMdx, getCategoryBySlug } from "@/app/lib/content";
-import { getBrandEntries } from "@/app/lib/brands";
+import { BrandSection } from "@/app/ui/BrandTiles";
+import { getBrandsForCategory } from "@/app/lib/brands";
 import { productFaqsBySlug } from "@/app/data/faqs";
 import { generateCategoryMetadata } from "@/app/lib/seo";
 import { mainPhone } from "@/app/data/navigation";
@@ -78,8 +79,7 @@ export default function ProductCategoryPage({ params }: { params: { slug: string
   if (!category) return notFound();
 
   const categoryMdx = getCategoryMdx(category.slug);
-  const allBrands = getBrandEntries();
-  const categoryBrands = allBrands.filter((b) => (b.categories ?? []).includes(category.slug));
+  const categoryBrands = getBrandsForCategory(category.slug);
   // Only our own photos go in the header: local images, or product shots from
   // Beisser's image host (shown whole on white). Placeholders and remote stock
   // images (several do not match their category) are skipped.
@@ -149,18 +149,6 @@ export default function ProductCategoryPage({ params }: { params: { slug: string
                 </ul>
               </div>
             )}
-            {categoryBrands.length > 0 ? (
-              <div className="card-muted p-6">
-                <h2 className="text-base font-semibold text-ink-1">Brands we carry</h2>
-                <div className="mt-3 flex flex-wrap gap-2">
-                  {categoryBrands.map((brand) => (
-                    <Link key={brand.slug} href={`/brands/${brand.slug}`} className="chip">
-                      {brand.name}
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ) : null}
             <div className="card p-6">
               <h2 className="text-base font-semibold text-ink-1">Need pricing?</h2>
               <p className="mt-2 text-sm text-ink-3">We can quote by plan set, takeoff, or material list.</p>
@@ -168,6 +156,12 @@ export default function ProductCategoryPage({ params }: { params: { slug: string
             </div>
           </aside>
         </div>
+
+        <BrandSection
+          title={`${category.name} brands we carry`}
+          lead="Open a brand for the lines we carry, spec and install documents, and quotes."
+          brands={categoryBrands}
+        />
 
         <ProductCatalog category={canonicalSlug} />
 

@@ -1,5 +1,7 @@
 ---
-name: Rollex Soffit
+name: Rollex
+aliases:
+  - 'Rollex Soffit'
 summary: Soffit and exterior aluminum products.
 description: "Aluminum soffit and exterior trim. We stock Rollex soffit and fascia, which pair with most siding systems."
 website: 'https://www.rollex.com/products'

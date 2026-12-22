@@ -1,5 +1,6 @@
 ---
 name: LP
+coveredBy: lp-smartside
 summary: 'Engineered wood siding, sheathing, and structural products.'
 description: "Engineered wood siding, sheathing, and structural products. We stock LP for both the structure and the exterior of the house."
 website: 'https://lpcorp.com/'

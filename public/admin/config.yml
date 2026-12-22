@@ -1,4 +1,4 @@
-﻿backend:
+backend:
   name: git-gateway
   branch: main
 
@@ -417,6 +417,9 @@ collections:
       - { label: "Brand Name", name: "name", widget: "string" }
       - { label: "Brand Key", name: "key", widget: "string", required: false, hint: "Short id like 'trex' or 'andersen'." }
       - { label: "Website", name: "website", widget: "string", required: false }
+      - { label: "Type", name: "kind", widget: "select", options: ["brand", "material"], default: "brand", required: false, hint: "Use material for generic products such as plywood or oak. Materials keep their page but are not shown as brands." }
+      - { label: "Other Spellings", name: "aliases", widget: "list", required: false, hint: "Other ways this brand is written, so product names link to this page." }
+      - { label: "Covered By", name: "coveredBy", widget: "string", required: false, hint: "Page slug of a brand that already covers this one. Hidden from lists that show that brand." }
 
       - label: "Product Categories"
         name: "categories"

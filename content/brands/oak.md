@@ -1,10 +1,9 @@
 ---
 name: Oak
+kind: material
 summary: 'Hardwood species widely used for flooring, trim, and millwork.'
 description: "A hardwood widely used for trim, stairs, and millwork. We stock oak trim, boards, and stair parts."
 website: ''
-heroImage: /images/resources-article.png
-logo: /images/resources-article.png
 categories:
   - millwork
 bullets:

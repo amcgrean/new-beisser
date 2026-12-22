@@ -6,7 +6,7 @@ summary: >-
 description: "Fiberglass and steel entry door systems. We stock Therma-Tru for complete entry systems built for Iowa weather."
 website: 'https://www.thermatru.com/'
 heroImage: /images/resources-article.png
-logo: /Logos/Doors/Therma-Tru.png
+logo: /images/partners/therma-tru.png
 categories:
   - doors
 bullets:

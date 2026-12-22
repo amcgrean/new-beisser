@@ -1,17 +1,17 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { productCategories } from "@/app/data/categories";
 import { PageHeader, CtaBand } from "@/app/ui/PageHeader";
-import { getBrandEntries } from "@/app/lib/brands";
+import { BrandLogo } from "@/app/ui/BrandTiles";
+import { getBrands } from "@/app/lib/brands";
 
 export const metadata: Metadata = {
-  title: "Brand Partners | Beisser Lumber",
-  description: "Explore brand partners carried by Beisser Lumber across windows, doors, siding, decking, lumber, millwork, and hardware categories.",
+  title: "Brands We Carry | Beisser Lumber",
+  description: "Brands carried by Beisser Lumber across windows, doors, siding, decking, lumber, millwork, and hardware categories.",
 };
 
 export default function BrandsPage() {
-  const brands = getBrandEntries();
+  const brands = getBrands();
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -26,7 +26,7 @@ export default function BrandsPage() {
       <PageHeader
         eyebrow="Brands"
         title="Brands We Carry"
-        lead="Beisser Lumber partners with trusted brands in windows, doors, decking, siding, millwork, framing, and hardware. Our goal is to help you spec products that perform on Iowa jobsites and fit the needs of builders and homeowners alike."
+        lead="The window, door, decking, siding, millwork, framing, and hardware brands we supply to Iowa builders and contractors. Open a brand for the lines we carry, spec and install documents, and quotes."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Brands" }]}
       />
 
@@ -37,8 +37,8 @@ export default function BrandsPage() {
           return (
             <li key={brand.slug}>
               <Link href={`/brands/${brand.slug}`} className="group card flex h-full flex-col p-5 transition hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-lift">
-                <span className="relative mb-4 block h-14 w-full">
-                  <Image src={brand.logo} alt={brand.name} fill sizes="12rem" className="object-contain object-left" />
+                <span className="mb-4 block h-14 w-full">
+                  <BrandLogo brand={brand} sizes="12rem" className={brand.logo ? "object-left" : "text-left"} />
                 </span>
                 <span className="font-semibold text-ink-1 group-hover:text-brand-500">{brand.name}</span>
                 {brand.summary && <span className="mt-1 line-clamp-3 text-sm text-ink-4">{brand.summary}</span>}

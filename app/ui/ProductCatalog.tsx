@@ -1,4 +1,6 @@
 import Image from "next/image";
+import Link from "next/link";
+import { brandSlugForName } from "@/app/lib/brands";
 import catalog from "@/app/data/pip/catalog.json";
 import { ChevronDown } from "./icons";
 
@@ -35,8 +37,19 @@ function metaLine(item: Item) {
   return [item.species, item.finish, item.size].filter((b): b is string => !!b).join(" · ");
 }
 
-function ItemCard({ item }: { item: Item }) {
+/** Stock items that carry this brand, with the category page they are listed on. */
+export function getCatalogItemsForBrand(brandSlug: string): { categorySlug: string; items: Item[] }[] {
+  return categories
+    .map((c) => ({
+      categorySlug: c.slug,
+      items: c.guides.flatMap((g) => g.sections.flatMap((s) => s.items)).filter((item) => brandSlugForName(item.brand) === brandSlug),
+    }))
+    .filter((c) => c.items.length > 0);
+}
+
+export function ItemCard({ item, linkBrand = true }: { item: Item; linkBrand?: boolean }) {
   const title = item.title;
+  const brandSlug = linkBrand ? brandSlugForName(item.brand) : null;
   return (
     <li className="card-muted flex gap-4 p-4">
       <div className="h-20 w-20 shrink-0 overflow-hidden rounded-md border border-line-soft bg-canvas">
@@ -49,7 +62,11 @@ function ItemCard({ item }: { item: Item }) {
       <div className="min-w-0">
         <h4 className="text-sm font-semibold leading-snug text-ink-1">{title}</h4>
         {metaLine(item) ? <p className="mt-1 text-xs text-ink-4">{metaLine(item)}</p> : null}
-        {item.brand ? <p className="mt-1 text-xs text-ink-4">{item.brand}</p> : null}
+        {item.brand ? (
+          <p className="mt-1 text-xs text-ink-4">
+            {brandSlug ? <Link href={`/brands/${brandSlug}`} className="text-link">{item.brand}</Link> : item.brand}
+          </p>
+        ) : null}
         {item.description ? <p className="mt-1 text-xs text-ink-3">{item.description}</p> : null}
       </div>
     </li>

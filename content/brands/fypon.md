@@ -6,6 +6,7 @@ website: 'https://fypon.com/'
 heroImage: /images/resources-article.png
 categories:
   - millwork
+  - siding
 logo: fypon-logo.jpg
 bullets:
   - Low-maintenance decorative millwork

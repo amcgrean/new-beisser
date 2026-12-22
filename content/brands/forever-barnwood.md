@@ -4,7 +4,7 @@ summary: Products that replicate the look of reclaimed barnwood.
 description: "Products with the look of reclaimed barnwood. We stock Forever Barnwood for accent walls and trim without sourcing old barn boards."
 website: 'https://foreverbarnwood.com/'
 heroImage: /images/resources-article.png
-logo: /Logos/MIllwork/Forever Barnwood Logo.jfif
+logo: '/Logos/MIllwork/Forever Barnwood Logo.jpg'
 categories:
   - millwork
 bullets:

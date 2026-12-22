@@ -1,5 +1,7 @@
 ---
 name: Woodport
+aliases:
+  - 'Wood Port'
 summary: Interior and exterior wood doors in a variety of styles.
 description: "Interior and exterior wood doors in a variety of styles. We stock Woodport for real wood doors."
 website: 'https://woodportdoors.com/'
