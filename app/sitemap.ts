@@ -12,7 +12,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/careers",
     "/contact",
     "/quote",
-    "/service-request",
     "/locations",
     "/pros",
     "/pros/commercial-multifamily",
