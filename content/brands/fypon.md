@@ -8,9 +8,6 @@ categories:
   - millwork
   - siding
 logo: fypon-logo.jpg
-bullets:
-  - Low-maintenance decorative millwork
-  - Exterior and interior trim possibilities
 completion:
   nameAdded: true
   keyAdded: false
@@ -20,5 +17,14 @@ completion:
   bodyAdded: false
 completeness: 67
 updated: '2026-01-29T19:16:26.087Z'
+stocked:
+  - name: "Decorative brackets"
+    detail: "Other sizes are special order"
+  - name: "Gable louvers"
+    detail: "Other shapes are special order"
+specialOrder:
+  - name: "Crown and fascia mouldings"
+  - name: "Rough-sawn cedar texture beams"
+  - name: "Arches and corbels"
 ---
 

@@ -8,7 +8,7 @@ import { PageHeader, CtaBand } from "@/app/ui/PageHeader";
 import { BrandLogo } from "@/app/ui/BrandTiles";
 import { ItemCard, getCatalogItemsForBrand } from "@/app/ui/ProductCatalog";
 import { ArrowRight } from "@/app/ui/icons";
-import { getBrandBySlug, getBrandEntries } from "@/app/lib/brands";
+import { getBrandBySlug, getBrandEntries, type ProductLine } from "@/app/lib/brands";
 import { getCategoryEntries } from "@/app/lib/content";
 import { docTypeLabel, getBrandLiterature, isPdf } from "@/app/lib/literature";
 import { generateBrandMetadata } from "@/app/lib/seo";
@@ -29,6 +29,23 @@ const brandNearestLocation: Record<string, string> = {
 
 const DOCS_SHOWN = 8;
 
+function ProductLines({ title, lines }: { title: string; lines: ProductLine[] }) {
+  if (!lines.length) return null;
+  return (
+    <div className="card p-5">
+      <h3 className="text-base font-semibold text-ink-1">{title}</h3>
+      <ul className="mt-2 divide-y divide-line-soft">
+        {lines.map((line) => (
+          <li key={line.name} className="py-2.5">
+            <span className="font-medium text-ink-1">{line.name}</span>
+            {line.detail ? <span className="mt-0.5 block text-sm text-ink-3">{line.detail}</span> : null}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export function generateStaticParams() {
   const all = getBrandEntries().map((b) => b.slug);
   const merged = Array.from(new Set([...all, ...waveOneSlugs]));
@@ -43,14 +60,22 @@ export default function BrandPage({ params }: { params: { slug: string } }) {
   const brand = getBrandBySlug(params.slug);
   if (!brand) return notFound();
 
+  const isMaterial = brand.kind === "material";
   const faqs: FAQ[] = [
-    { question: `What ${brand.name} products are available from Beisser Lumber?`, answer: "" },
-    { question: `Can I request current pricing for ${brand.name}?`, answer: "" },
-    { question: `Do all Beisser locations stock ${brand.name}?`, answer: "" },
-    { question: `Can your team help with ${brand.name} takeoffs and package planning?`, answer: "" },
+    ...(isMaterial
+      ? []
+      : [
+          {
+            question: `Do all Beisser locations stock ${brand.name}?`,
+            answer: brand.stocked.length
+              ? `No. Stock differs by branch, and not every branch carries every ${brand.name} line. Lines listed as special order are ordered for your job.`
+              : `No. ${brand.name} is special order, so we order it for your job.`,
+          },
+        ]),
+    { question: `How do I get ${brand.name} pricing?`, answer: `Request a quote online or call your branch. Include the sizes, quantities, and jobsite town so we can price it the first time.` },
+    { question: `Can your team help with ${brand.name} takeoffs?`, answer: `Yes. Send your plans or a material list and we will price ${brand.name} with the rest of the package.` },
   ];
 
-  const isMaterial = brand.kind === "material";
   const categories = getCategoryEntries().filter((c) => brand.categories.includes(c.slug));
   const catalogGroups = getCatalogItemsForBrand(brand.slug);
   const literature = getBrandLiterature(brand.slug);
@@ -102,24 +127,36 @@ export default function BrandPage({ params }: { params: { slug: string } }) {
       />
 
       <div className="space-y-16">
-        <section className={isMaterial ? "" : "grid gap-8 md:grid-cols-[16rem_1fr] md:items-start"}>
+        <section className={isMaterial ? "" : "grid gap-8 lg:grid-cols-[14rem_1fr] lg:items-start"}>
           {isMaterial ? null : (
             <div>
               <div className="card flex h-40 items-center justify-center p-6 text-center">
                 <BrandLogo brand={brand} sizes="16rem" className={brand.logo ? "" : "justify-center"} />
               </div>
+              <p className="mt-3 text-sm text-ink-3">{brand.summary}</p>
               {brand.website ? (
-                <a href={brand.website} target="_blank" rel="noopener noreferrer" className="text-link mt-3 inline-block text-sm">
+                <a href={brand.website} target="_blank" rel="noopener noreferrer" data-manufacturer-link className="text-link mt-2 inline-block text-xs">
                   {brand.name} website<span className="sr-only"> (opens in a new tab)</span>
                 </a>
               ) : null}
             </div>
           )}
           <div>
-            <h2 className="section-title">Products we carry</h2>
-            <ul className="bullets mt-4 text-ink-3">
-              {brand.bullets?.length ? brand.bullets.map((bullet) => <li key={bullet}>{bullet}</li>) : <li>Core {brand.name} product lines for builder and remodeler projects</li>}
-            </ul>
+            {isMaterial ? (
+              <>
+                <h2 className="section-title">Products we carry</h2>
+                <ul className="bullets mt-4 text-ink-3">{brand.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}</ul>
+              </>
+            ) : (
+              <>
+                <h2 className="section-title">Product lines</h2>
+                <p className="mt-2 text-ink-3">Ask your branch for current stock{brand.specialOrder.length ? " and special order lead times" : ""}.</p>
+                <div className={`mt-5 grid gap-5 ${brand.stocked.length && brand.specialOrder.length ? "md:grid-cols-2" : ""}`}>
+                  <ProductLines title="In stock" lines={brand.stocked} />
+                  <ProductLines title="Special order" lines={brand.specialOrder} />
+                </div>
+              </>
+            )}
             {categories.length ? (
               <div className="mt-6">
                 <h3 className="text-base font-semibold text-ink-1">Product categories</h3>
@@ -133,21 +170,9 @@ export default function BrandPage({ params }: { params: { slug: string } }) {
           </div>
         </section>
 
-        {catalogGroups.map(({ categorySlug, items }) => (
-          <section key={categorySlug} aria-labelledby={`stock-${categorySlug}`}>
-            <h2 id={`stock-${categorySlug}`} className="section-title">{brand.name} on our stock list</h2>
-            <ul className="mt-5 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-              {items.map((item) => <ItemCard key={item.catalogId} item={item} linkBrand={false} />)}
-            </ul>
-            <Link href={`/products/${categorySlug}#catalog-${categorySlug}`} className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-500 hover:text-brand-600">
-              See the full stock list <ArrowRight size={16} />
-            </Link>
-          </section>
-        ))}
-
         {literature ? (
           <section aria-labelledby="brand-literature">
-            <h2 id="brand-literature" className="section-title">{brand.name} catalogs and literature</h2>
+            <h2 id="brand-literature" className="section-title">Catalogs and literature</h2>
             <ul className="mt-4 border-t border-line-soft">
               {literature.docs.slice(0, DOCS_SHOWN).map((doc) => (
                 <li key={`${doc.title}-${doc.url}`} className="flex flex-wrap items-baseline gap-x-3 gap-y-1 border-b border-line-soft py-2">
@@ -166,6 +191,18 @@ export default function BrandPage({ params }: { params: { slug: string } }) {
             ) : null}
           </section>
         ) : null}
+
+        {catalogGroups.map(({ categorySlug, items }) => (
+          <section key={categorySlug} aria-labelledby={`stock-${categorySlug}`}>
+            <h2 id={`stock-${categorySlug}`} className="section-title">{brand.name} on our stock list</h2>
+            <ul className="mt-5 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+              {items.map((item) => <ItemCard key={item.catalogId} item={item} linkBrand={false} />)}
+            </ul>
+            <Link href={`/products/${categorySlug}#catalog-${categorySlug}`} className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-500 hover:text-brand-600">
+              See the full stock list <ArrowRight size={16} />
+            </Link>
+          </section>
+        ))}
 
         <RelatedLinks
           links={[

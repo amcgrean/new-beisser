@@ -10,9 +10,14 @@ categories:
   - siding
   - building-envelope-accessories
 logo: tyvek-logo.png
-bullets:
-  - HomeWrap and CommercialWrap options
-  - Helps protect sheathing and insulation from moisture intrusion
-  - Supports air- and moisture-management strategies beneath siding systems
 updated: '2026-03-20T00:00:00.000Z'
+stocked:
+  - name: "Tyvek HomeWrap housewrap"
+  - name: "Tyvek CommercialWrap"
+  - name: "DuPont FlexWrap flashing"
+  - name: "DuPont StraightFlash and flashing tape"
+  - name: "Tyvek seam tape and sealant"
+  - name: "Tyvek Protec roof underlayment"
+specialOrder:
+  - name: "Tyvek StuccoWrap"
 ---

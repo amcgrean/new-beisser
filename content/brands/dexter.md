@@ -8,8 +8,16 @@ website: 'https://us.allegion.com/'
 categories:
   - hardware-screws
   - doors
-bullets:
-  - 'Passage, privacy, and keyed locksets'
-  - 'Knobs, levers, and deadbolts'
 updated: '2026-12-21T00:00:00.000Z'
+stocked:
+  - name: "Stratus levers"
+    detail: "Passage, privacy, keyed, and dummy; other finishes are special order"
+  - name: "Solstice levers"
+    detail: "Passage, privacy, keyed, and dummy; other finishes are special order"
+  - name: "Seville levers"
+  - name: "Corona knobs"
+  - name: "Single-cylinder deadbolts"
+specialOrder:
+  - name: "Torino levers"
+  - name: "Dover knobs"
 ---

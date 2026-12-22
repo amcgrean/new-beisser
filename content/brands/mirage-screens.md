@@ -3,15 +3,12 @@ name: Mirage Screens
 aliases:
   - 'Mirage'
 summary: Retractable screen systems for doors and large openings.
-description: "Retractable screens for doors and large openings. We carry Mirage screens for keeping bugs out without blocking the view."
+description: "Mirage motorized and retractable screens for porches, patios, and doors, by special order. Send your opening sizes for a quote."
 website: 'https://miragescreensystems.com/'
 heroImage: /images/resources-article.png
 categories:
   - windows-patio-doors
 logo: mirage-screen-systems-logo.png
-bullets:
-  - Retractable-screeen solutions for doors and patios
-  - Helps maintain views and airflow
 completion:
   nameAdded: true
   keyAdded: false
@@ -21,5 +18,9 @@ completion:
   bodyAdded: false
 completeness: 67
 updated: '2026-01-29T19:16:26.127Z'
+specialOrder:
+  - name: "Motorized screens"
+    detail: "For porches, patios, and large openings"
+  - name: "Retractable door screens"
 ---
 

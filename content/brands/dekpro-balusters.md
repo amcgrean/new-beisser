@@ -7,11 +7,8 @@ website: http://www.dekpromfg.com/aluminum-balusters.html?utm_source=BeisserLumb
 categories:
   - decking-railing
 logo: dekpro-logo.jpg
-summary: Aluminum railing and baluster systems for decks and exteriors.
+summary: "Aluminum balusters and connectors for deck railing."
 completeness: 67
-bullets:
-  - Aluminum balusters for use with many deck systems
-  - Available in multiple colors and profiles
 updated: 2025-12-19T22:00:32.215Z
 completion:
   nameAdded: true
@@ -20,5 +17,15 @@ completion:
   logoAdded: true
   summaryAdded: true
   bodyAdded: false
-description: "Aluminum railing and baluster systems for decks. We stock DekPro balusters to pair metal railing with wood or composite decks."
+description: "DekPro aluminum balusters to pair with wood or composite deck railing. We stock the common round and face-mount styles in black and bronze."
+stocked:
+  - name: "Round aluminum balusters"
+    detail: "Black and bronze"
+  - name: "Face-mount balusters"
+    detail: "Black"
+  - name: "Baluster connectors"
+    detail: "For level and stair rail"
+specialOrder:
+  - name: "Effex deck lighting"
+  - name: "Square balusters"
 ---

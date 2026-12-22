@@ -10,10 +10,6 @@ heroImage: /images/resources-article.png
 categories:
   - windows-patio-doors
 logo: /images/partners/gerkin.png
-bullets:
-  - Iowa-based manufacturer
-  - Vinyl windows, storm windows, and patio doors
-  - Strong energy-efficiency positioning for Iowa projects
 completion:
   nameAdded: true
   keyAdded: false
@@ -23,4 +19,16 @@ completion:
   bodyAdded: false
 completeness: 67
 updated: '2026-03-19T00:00:00.000Z'
+stocked:
+  - name: "White vinyl patio doors"
+    detail: "Other sizes and colors are special order"
+  - name: "White vinyl egress sliders"
+  - name: "Patio door screens and handles"
+  - name: "Vinyl single-hung and fixed windows"
+    detail: "A few sizes; most sizes and colors are special order"
+specialOrder:
+  - name: "Vinyl casement and awning windows"
+  - name: "Vinyl double-hung windows"
+  - name: "Vinyl slider windows"
+  - name: "Storm doors"
 ---

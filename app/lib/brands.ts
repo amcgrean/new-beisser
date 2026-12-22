@@ -4,6 +4,9 @@ import matter from "gray-matter";
 import { leadBrandSlugs } from "../data/brandLists";
 import { buildBrandIndex, findBrandSlug } from "./brandNames";
 
+/** A manufacturer line a builder would ask for by name, e.g. "Transcend decking". */
+export type ProductLine = { name: string; detail?: string };
+
 export type Brand = {
   slug: string;
   name: string;
@@ -20,6 +23,11 @@ export type Brand = {
   heroImage: string;
   /** Empty when there is no usable logo: show the name instead. */
   logo: string;
+  /** Lines with at least one item in stock at a branch today. */
+  stocked: ProductLine[];
+  /** Lines we have sold or bought to order in the last two years. */
+  specialOrder: ProductLine[];
+  /** Material pages only. */
   bullets: string[];
   teamWorkflow?: Record<string, any>;
   updated?: string;
@@ -37,6 +45,11 @@ const ensurePath = (path: string) => {
   return `/uploads/${path}`;
 };
 
+const toLines = (value: unknown): ProductLine[] =>
+  Array.isArray(value)
+    ? value.filter((v) => v?.name).map((v) => ({ name: String(v.name), detail: v.detail ? String(v.detail) : undefined }))
+    : [];
+
 function normalizeBrand(data: any, slug: string): Brand {
   return {
     slug,
@@ -50,6 +63,8 @@ function normalizeBrand(data: any, slug: string): Brand {
     website: String(data.website ?? ""),
     heroImage: ensurePath(String(data.heroImage ?? HERO_PLACEHOLDER)),
     logo: ensurePath(usableLogo(String(data.logo ?? ""))),
+    stocked: toLines(data.stocked),
+    specialOrder: toLines(data.specialOrder),
     bullets: Array.isArray(data.bullets) ? data.bullets.map(String) : [],
     teamWorkflow: data.teamWorkflow ?? undefined,
     updated: data.updated ? String(data.updated) : undefined,

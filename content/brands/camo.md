@@ -8,9 +8,6 @@ categories:
   - hardware-screws
   - decking-railing
 logo: /uploads/camo-fasteners.png
-bullets:
-  - Hidden fastening systems for composite and wood decking
-  - Tools designed for precise screw placement
 completion:
   nameAdded: true
   keyAdded: false
@@ -20,5 +17,12 @@ completion:
   bodyAdded: false
 completeness: 67
 updated: '2026-01-29T19:16:26.044Z'
+stocked:
+  - name: "EDGE clips for grooved deck boards"
+  - name: "WEDGE clips for square-edge deck boards"
+  - name: "Starter clips"
+  - name: "ProTech deck screws"
+  - name: "CAMO DRIVE and Marksman tools"
+    detail: "With driver bits"
 ---
 

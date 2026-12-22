@@ -10,9 +10,6 @@ logo: /Logos/MIllwork/Ferche Millwork Logo.png
 categories:
   - millwork
   - stair-parts
-bullets:
-  - Custom and standard hardwood mouldings
-  - Stain-grade solutions for higher-end interiors
 completion:
   nameAdded: true
   keyAdded: false
@@ -22,5 +19,17 @@ completion:
   bodyAdded: false
 completeness: 67
 updated: '2025-12-19T22:00:32.265Z'
+stocked:
+  - name: "Base and base shoe"
+    detail: "Poplar, oak, maple, and hickory; other species are special order"
+  - name: "Casing"
+    detail: "Poplar, oak, maple, and hickory; other species are special order"
+  - name: "Crown and cove"
+    detail: "Other profiles and species are special order"
+  - name: "Panel, library, and corner mouldings"
+    detail: "Other profiles and species are special order"
+  - name: "Stair skirt boards"
+  - name: "Hardwood jambs"
+    detail: "Other species are special order"
 ---
 

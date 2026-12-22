@@ -9,9 +9,6 @@ categories:
 logo: /uploads/trex-tainescape-logo.png
 summary: An under-deck drainage system for dry space below decks.
 completeness: 67
-bullets:
-  - Creates dry storage or living space below decks
-  - Helps protect framing and areas beneath decking
 updated: 2026-01-29T19:16:26.175Z
 completion:
   nameAdded: true
@@ -21,4 +18,12 @@ completion:
   summaryAdded: true
   bodyAdded: false
 description: "An under-deck drainage system that keeps the space below a deck dry. We stock Trex RainEscape for turning that space into storage or living area."
+stocked:
+  - name: "RainEscape troughs and downspouts"
+    detail: "Black is special order"
+  - name: "RainEscape joint tape and butyl caulk"
+  - name: "RainEscape wall and post flashing"
+specialOrder:
+  - name: "Trex Seal ledger tape"
+  - name: "Trex Protect beam tape"
 ---

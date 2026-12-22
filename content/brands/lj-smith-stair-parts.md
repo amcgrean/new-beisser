@@ -11,9 +11,6 @@ categories:
   - stair-parts
   - millwork
 logo: lj-smith-logo.svg
-bullets:
-  - Wood and iron stair part collections
-  - 'Balusters, newels, rails, and fittings'
 completion:
   nameAdded: true
   keyAdded: false
@@ -23,5 +20,16 @@ completion:
   bodyAdded: false
 completeness: 67
 updated: '2026-01-29T19:16:26.107Z'
+stocked:
+  - name: "Wood handrail"
+    detail: "Poplar, oak, maple, and hickory; other species are special order"
+  - name: "Wood newel posts"
+    detail: "Other styles and species are special order"
+  - name: "Wood balusters"
+    detail: "Other styles and species are special order"
+  - name: "Iron balusters and shoes"
+    detail: "Black"
+specialOrder:
+  - name: "Box newels in white oak and maple"
 ---
 

@@ -1,17 +1,14 @@
 ---
 name: LP
 coveredBy: lp-smartside
-summary: 'Engineered wood siding, sheathing, and structural products.'
-description: "Engineered wood siding, sheathing, and structural products. We stock LP for both the structure and the exterior of the house."
+summary: "Engineered wood siding and fire-rated sheathing."
+description: "LP SmartSide siding, trim, and soffit from stock, and LP FlameBlock fire-rated sheathing by special order."
 website: 'https://lpcorp.com/'
 heroImage: /images/resources-article.png
 logo: /Logos/Siding/LP Logo.png
 categories:
   - siding
   - engineered-wood-products
-bullets:
-  - Engineered wood siding and trim systems
-  - Sheathing and structural panel solutions
 completion:
   nameAdded: true
   keyAdded: false
@@ -21,5 +18,10 @@ completion:
   bodyAdded: false
 completeness: 67
 updated: '2025-12-19T22:00:32.248Z'
+stocked:
+  - name: "LP SmartSide siding, trim, and soffit"
+    detail: "Other colors and profiles are special order"
+specialOrder:
+  - name: "LP FlameBlock fire-rated sheathing"
 ---
 
