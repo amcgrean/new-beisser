@@ -1,0 +1,90 @@
+{
+  "checked": "December 2026",
+  "overview": {
+    "title": "What Schlage covers on a house",
+    "paragraphs": [
+      "Schlage makes the locks and handles for a whole house: passage, privacy and keyed handles, deadbolts, front entry sets and keypad locks. Many designs and finishes run across the range, so interior doors can match the front door.",
+      "The residential F-series handles and B60 deadbolts are certified AAA under the BHMA residential grades for security, durability and finish. Most fit a standard bored door with a 2-3/8 or 2-3/4 in. backset."
+    ],
+    "sources": ["levers", "grades", "latitude", "b60"]
+  },
+  "sections": [
+    {
+      "id": "product-lines",
+      "title": "Schlage locks and handles",
+      "lines": [
+        {
+          "name": "F-series levers",
+          "summary": "Everyday levers for bedrooms, baths, closets and side doors. Latitude, Accent and Merano each come in passage, privacy and keyed versions.",
+          "facts": [
+            { "label": "Functions", "value": "F10 passage, F40 privacy, F51 keyed entry, F170 dummy" },
+            { "label": "Door thickness", "value": "1-3/8 to 1-3/4 in." },
+            { "label": "Latitude finishes", "value": "Matte Black, Satin Nickel, Aged Bronze, Satin Brass, Bright Chrome, Satin Chrome, Polished Nickel" }
+          ],
+          "sources": ["levers", "latitude", "latitudeKeyed"]
+        },
+        {
+          "name": "F-series knobs",
+          "summary": "The same four functions in a knob. Bowery and Georgian are two common shapes.",
+          "facts": [
+            { "label": "Functions", "value": "Passage, privacy, keyed entry and dummy" },
+            { "label": "Trim", "value": "Standard, or a decorative plate on some styles" }
+          ],
+          "sources": ["knobs"]
+        },
+        {
+          "name": "B60 deadbolt",
+          "summary": "Single-cylinder deadbolt with a key outside and a thumbturn inside.",
+          "facts": [
+            { "label": "Grade", "value": "ANSI/BHMA Grade 1, residential AAA" },
+            { "label": "Bolt and strike", "value": "1 in. bolt, reinforced strike with 3 in. screws" },
+            { "label": "Door thickness", "value": "1-3/8 to 1-7/8 in." }
+          ],
+          "sources": ["b60"]
+        },
+        {
+          "name": "Schlage Connect touchscreen deadbolt",
+          "summary": "Keypad deadbolt with a backup key. It holds 30 access codes, and can tie into a Z-Wave smart home or security system.",
+          "facts": [
+            { "label": "Trim styles", "value": "Century and Camelot" },
+            { "label": "Power", "value": "Four AA batteries, no wiring to the door" },
+            { "label": "Door thickness", "value": "1-3/8 to 1-3/4 in." },
+            { "label": "Remote control", "value": "Needs a Z-Wave hub, sold separately" }
+          ],
+          "sources": ["connect", "deadbolts"]
+        },
+        {
+          "name": "Front entry handlesets",
+          "summary": "An outside grip with a lever or knob inside, sold with a matching deadbolt or as a handle to pair with a keypad lock. Century and Camelot are two of the trim styles, and both match the B60 and Connect deadbolts.",
+          "facts": [
+            { "label": "Door thickness", "value": "1-1/2 to 1-7/8 in., or up to 2-1/4 in. with the thick door kit" },
+            { "label": "Inside trim", "value": "Choice of lever or knob" },
+            { "label": "Swing", "value": "Fits right and left hand doors" }
+          ],
+          "sources": ["handlesets", "century"]
+        }
+      ]
+    }
+  ],
+  "jobNotes": [
+    { "title": "Door prep", "text": "Latches adjust to a 2-3/8 or 2-3/4 in. backset, and both radius and drive-in faceplates are in the box. Check door thickness first, because the range changes by lock type.", "source": "latitudeKeyed" },
+    { "title": "Accessible openings", "text": "ADA compliance depends on the function, not just the lever style. Schlage lists this keyed Latitude lever as not compliant, so check the exact lock before you order for an accessible unit.", "source": "latitudeKeyed" },
+    { "title": "Fire-rated doors", "text": "UL listed versions are available for fire doors rated up to three hours. Say so when you order, because it is an option.", "source": "b60" },
+    { "title": "Keying", "text": "The B60 has a 5-pin C keyway cylinder and comes with two keys. A 6-pin cylinder is available.", "source": "b60" },
+    { "title": "Warranty length", "text": "Limited lifetime coverage on the mechanical parts and finish, and three years on electronics.", "source": "warranty" },
+    { "title": "What the warranty leaves out", "text": "Coverage stays with the original owner while they live in the home. It does not apply to commercial or common area use, or to locks on nonstandard door preps.", "source": "warranty" }
+  ],
+  "sources": {
+    "levers": { "title": "Schlage door levers", "url": "https://www.schlage.com/en/home/products/levers.html" },
+    "knobs": { "title": "Schlage door knobs", "url": "https://www.schlage.com/en/home/products/knobs.html" },
+    "deadbolts": { "title": "Schlage deadbolts", "url": "https://www.schlage.com/en/home/products/deadbolt.html" },
+    "handlesets": { "title": "Schlage front door handlesets", "url": "https://www.schlage.com/en/home/products/handlesets.html" },
+    "grades": { "title": "Schlage security grades", "url": "https://www.schlage.com/en/home/products/functions-grades.html" },
+    "latitude": { "title": "Latitude privacy lever", "url": "https://www.schlage.com/en/home/products/F40LATFFF.html" },
+    "latitudeKeyed": { "title": "Latitude keyed lever specifications", "url": "https://www.schlage.com/en/home/products/F51LATFFFCEN.html" },
+    "b60": { "title": "B60 deadbolt specifications", "url": "https://www.schlage.com/en/home/products/B60FFF.html" },
+    "connect": { "title": "Schlage Connect deadbolt", "url": "https://www.schlage.com/en/home/products/BE469ZPCENFFF.html" },
+    "century": { "title": "Century handleset", "url": "https://www.schlage.com/en/home/products/F60CENFFFLAT.html" },
+    "warranty": { "title": "Schlage residential warranty", "url": "https://assets.schlage.com/content/dam/us-res-mktg/support-articles/warranty/warranty-schlage-us.pdf" }
+  }
+}

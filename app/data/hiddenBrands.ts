@@ -6,6 +6,7 @@ import { normalizeBrandName } from "../lib/brandNames";
 // name that starts with one of these ("JELD-WEN Pivot Doors") is hidden too.
 export const hiddenBrands = [
   "Coffman",
+  "Dexter",
   "Everlast",
   "HyLite",
   "JELD-WEN",

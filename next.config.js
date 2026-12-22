@@ -54,6 +54,7 @@ const nextConfig = {
       },
       // Brands we no longer carry.
       { source: "/brands/coffman", destination: "/products/stair-parts", permanent: true },
+      { source: "/brands/dexter", destination: "/products/doors/door-hardware", permanent: true },
       { source: "/brands/everlast-siding", destination: "/products/siding", permanent: true },
       { source: "/brands/hylite-windows", destination: "/products/windows-patio-doors", permanent: true },
       { source: "/brands/jeld-wen", destination: "/products/doors", permanent: true },

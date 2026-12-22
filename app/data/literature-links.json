@@ -138,10 +138,6 @@
     { "category": "Door Hardware", "brand": "Schlage", "docs": [
         {"title": "Residential product catalog", "type": "catalog", "format": "pdf", "url": "https://www.allegion.com/content/dam/us-res-mktg/PDF-thumbnails/PDF-low/MR-4081.pdf"}
       ] },
-    { "category": "Door Hardware", "brand": "Dexter", "docs": [
-        {"title": "Full line catalog: locks, closers, and exits", "type": "catalog", "format": "pdf", "url": "https://us.allegion.com/content/dam/allegion-us-2/web-files/dexter/information-documents/Dexter_Full_Line_Catalog_110998.pdf"},
-        {"title": "JD Series residential deadbolts", "type": "spec_sheet", "format": "pdf", "url": "https://assets.schlage.com/content/dam/us-res-mktg/PDF-thumbnails/PDF-low/MF-0029.pdf"}
-      ] },
     { "category": "Decking & Railing", "brand": "Trex", "docs": [
         {"title": "2026 decking and railing catalog", "type": "catalog", "format": "link", "url": "https://online.flippingbook.com/view/67338745/"},
         {"title": "Decking and railing brochure", "type": "brochure", "format": "link", "url": "https://online.flippingbook.com/view/738587368/"},

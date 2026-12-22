@@ -5,6 +5,7 @@ import FAQSection, { FAQ } from "@/components/FAQSection";
 import RelatedLinks from "@/components/RelatedLinks";
 import BrandViewTracker from "@/components/BrandViewTracker";
 import { PageHeader, CtaBand } from "@/app/ui/PageHeader";
+import { BrandDetails } from "@/app/ui/BrandDetails";
 import { BrandLogo } from "@/app/ui/BrandTiles";
 import { ItemCard, getCatalogItemsForBrand } from "@/app/ui/ProductCatalog";
 import { ArrowRight } from "@/app/ui/icons";
@@ -169,6 +170,8 @@ export default function BrandPage({ params }: { params: { slug: string } }) {
             ) : null}
           </div>
         </section>
+
+        <BrandDetails slug={brand.slug} />
 
         {literature ? (
           <section aria-labelledby="brand-literature">
