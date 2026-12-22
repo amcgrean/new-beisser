@@ -4,8 +4,9 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
-import { brandPhotos, getBrandDetails, getBrandDetailSlugs, parseBrandDetails, type BrandDetails } from "../app/lib/brandDetails";
+import { brandPhotos, getBrandDetails, getBrandDetailSlugs, jobNoteCitations, parseBrandDetails, type BrandDetails } from "../app/lib/brandDetails";
 import { getBrandBySlug } from "../app/lib/brands";
+import { documentKey, getBrandLiterature } from "../app/lib/literature";
 
 const root = path.resolve(__dirname, "..");
 const photoRoot = path.join(root, "public", "images", "brands");
@@ -26,7 +27,12 @@ const slugs = getBrandDetailSlugs();
 assert.ok(slugs.length, "no brand detail files");
 for (const slug of slugs) {
   assert.ok(getBrandBySlug(slug), `${slug} has details but no brand page`);
-  const photos = brandPhotos(getBrandDetails(slug)!);
+  const details = getBrandDetails(slug)!;
+  const noteLinks = jobNoteCitations(slug, details).flatMap((c) => (c.url ? [documentKey(c.url)] : []));
+  const listLinks = (getBrandLiterature(slug)?.docs ?? []).map((d) => documentKey(d.url));
+  const links = [...noteLinks, ...listLinks];
+  assert.equal(new Set(links).size, links.length, `${slug} lists a document twice`);
+  const photos = brandPhotos(details);
   for (const photo of photos) {
     const file = path.join(root, "public", photo.src);
     assert.ok(fs.existsSync(file), `${photo.src} is missing`);

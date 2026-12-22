@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { getBrandDetails, type BrandDetails as Details, type BrandLine, type BrandPhoto } from "@/app/lib/brandDetails";
+import { getBrandDetails, jobNoteCitations, type BrandDetails as Details, type BrandLine, type BrandPhoto } from "@/app/lib/brandDetails";
 import { isPdf } from "@/app/lib/literature";
 
 function Photo({ photo, sizes, className = "" }: { photo: BrandPhoto; sizes: string; className?: string }) {
@@ -35,27 +35,33 @@ function LineCard({ line }: { line: BrandLine }) {
   );
 }
 
-function JobNotes({ details }: { details: Details }) {
+function JobNotes({ slug, details }: { slug: string; details: Details }) {
   if (!details.jobNotes.length) return null;
+  const citations = jobNoteCitations(slug, details);
   return (
     <section aria-labelledby="brand-job-notes">
       <h2 id="brand-job-notes" className="section-title">Good to know on the job</h2>
       <ul className="mt-5 grid gap-x-10 md:grid-cols-2">
-        {details.jobNotes.map((note) => {
-          const source = details.sources[note.source];
+        {details.jobNotes.map((note, i) => {
+          const { label, url } = citations[i];
           return (
             <li key={note.title} className="border-t border-line-soft py-4">
               <h3 className="text-base font-semibold text-ink-1">{note.title}</h3>
               <p className="mt-1 text-sm leading-relaxed text-ink-3">{note.text}</p>
-              <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-link mt-2 inline-block text-xs">
-                {source.title}{isPdf(source.url) ? " (PDF)" : ""}<span className="sr-only"> (opens in a new tab)</span>
-              </a>
+              <p className="mt-2 text-xs text-ink-3">
+                Source:{" "}
+                {url ? (
+                  <a href={url} target="_blank" rel="noopener noreferrer" className="text-link">
+                    {label}{isPdf(url) ? " (PDF)" : ""}<span className="sr-only"> (opens in a new tab)</span>
+                  </a>
+                ) : label}
+              </p>
             </li>
           );
         })}
       </ul>
       <p className="mt-4 text-xs text-ink-3">
-        Checked against the manufacturer&apos;s documents in {details.checked}. The instructions that come with your order and local code take priority.
+        Checked against the manufacturer&apos;s documents in {details.checked}. The instructions that come with your order and local code take priority. Each document is linked once, here or in the documents list below.
       </p>
     </section>
   );
@@ -88,7 +94,7 @@ export function BrandDetails({ slug }: { slug: string }) {
         </section>
       ))}
 
-      <JobNotes details={details} />
+      <JobNotes slug={slug} details={details} />
     </>
   );
 }

@@ -99,7 +99,7 @@ Why a snapshot and not ISR / runtime Supabase calls:
 | Surface | Reads | Notes |
 |---|---|---|
 | `app/products/[slug]/page.tsx` renders `<ProductCatalog category={slug}>` (`app/ui/ProductCatalog.tsx`) between the MDX prose and the related links | `app/data/pip/catalog.json` | Renders nothing for a category with no published guide. Each part is a collapsible card (first open); sections inside; cards show photo, title, species, finish, size, brand. No prices, no item numbers, no stock counts. |
-| `app/resources/literature/page.tsx` | `app/data/pip/literature.json` + `app/data/literature-requests.json` | The requests file lists "ask your branch" rows for brands PIP has no public document for yet; delete a brand there once PIP carries it. |
+| `app/resources/literature/page.tsx` | `app/data/pip/literature.json` + `app/data/literature-links.json`, merged by `app/lib/literature.ts` | The links file holds official manufacturer documents PIP does not carry. A document in both shows once. Brands in `app/data/hiddenBrands.ts` are left out even when PIP sends them. |
 | Category heroes (`content/categories/*.mdx` `heroImage`) | hand-picked in Phase 0 | A `web:hero` guide could drive these later; not built. |
 | Brand pages | not yet | Phase 2: `pip_vendor_product_mappings` for "Products we carry", a vendor logo/hero field for the page header. |
 
@@ -119,7 +119,7 @@ Why a snapshot and not ISR / runtime Supabase calls:
 
 - [x] **LiveEdge** (`amcgrean/liveedge#1754`): `GET /api/pip/web-export`, `verifyWebsiteExportToken`, migration `0194` (`pip_vendors.web_category`, `web_brand`; applied to prod), Website chip on `web:` guides, tests, changelog, CLAUDE.md. The guides editor LiveEdge already has (Phase 2 of the fold-in plan) is the "Website screen": name a guide `web:...`, add products, set sections, publish.
 - [x] **PIP data:** four draft `web:millwork/...` guides seeded (395 items) with the packet's sections and order; 13 vendors tagged with a `web_category`.
-- [x] **this repo:** `scripts/sync-pip.mjs`, `.github/workflows/sync-pip.yml`, `app/data/pip/{catalog,literature}.json`, `app/ui/ProductCatalog.tsx` on category pages, literature page on the synced file plus `app/data/literature-requests.json`.
+- [x] **this repo:** `scripts/sync-pip.mjs`, `.github/workflows/sync-pip.yml`, `app/data/pip/{catalog,literature}.json`, `app/ui/ProductCatalog.tsx` on category pages, literature page on the synced file (now merged with `app/data/literature-links.json`).
 - [ ] **Aaron:** set `WEBSITE_EXPORT_TOKEN` in LiveEdge's Vercel env and as a secret in this repo's GitHub Actions; review the four `web:millwork/...` guides in LiveEdge and publish them. Until then the committed `catalog.json` is the seed snapshot taken from the drafts; the first nightly sync after publishing replaces it (and would remove it if they stay drafts).
 - [x] Validation: `npm run build` offline passes (JSON is committed); `rg internal_sku app components` returns nothing.
 

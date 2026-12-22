@@ -48,7 +48,7 @@ export default function ServicesPage() {
       />
       <p className="mt-4 text-sm text-ink-4">
         Already have a Beisser product that needs attention?{" "}
-        <Link href="/service-request" className="text-link">Open a service request</Link>.
+        <Link href="https://app.beisser.cloud/service-request" className="text-link">Open a service request</Link>.
       </p>
     </div>
   );

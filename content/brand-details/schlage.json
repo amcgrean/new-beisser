@@ -28,7 +28,7 @@
           "summary": "The same four functions in a knob. Bowery and Georgian are two common shapes.",
           "facts": [
             { "label": "Functions", "value": "Passage, privacy, keyed entry and dummy" },
-            { "label": "Trim", "value": "Standard, or a decorative plate such as Addison or Plymouth" }
+            { "label": "Trim", "value": "Standard, or a decorative plate on some styles" }
           ],
           "sources": ["knobs"]
         },
@@ -68,7 +68,7 @@
   ],
   "jobNotes": [
     { "title": "Door prep", "text": "Latches adjust to a 2-3/8 or 2-3/4 in. backset, and both radius and drive-in faceplates are in the box. Check door thickness first, because the range changes by lock type.", "source": "latitudeKeyed" },
-    { "title": "Accessible openings", "text": "Schlage lists the privacy Latitude lever as ADA compliant and the keyed version as not compliant. Check the exact function before you order for an accessible unit.", "source": "latitudeKeyed" },
+    { "title": "Accessible openings", "text": "ADA compliance depends on the function, not just the lever style. Schlage lists this keyed Latitude lever as not compliant, so check the exact lock before you order for an accessible unit.", "source": "latitudeKeyed" },
     { "title": "Fire-rated doors", "text": "UL listed versions are available for fire doors rated up to three hours. Say so when you order, because it is an option.", "source": "b60" },
     { "title": "Keying", "text": "The B60 has a 5-pin C keyway cylinder and comes with two keys. A 6-pin cylinder is available.", "source": "b60" },
     { "title": "Warranty length", "text": "Limited lifetime coverage on the mechanical parts and finish, and three years on electronics.", "source": "warranty" },
@@ -85,6 +85,6 @@
     "b60": { "title": "B60 deadbolt specifications", "url": "https://www.schlage.com/en/home/products/B60FFF.html" },
     "connect": { "title": "Schlage Connect deadbolt", "url": "https://www.schlage.com/en/home/products/BE469ZPCENFFF.html" },
     "century": { "title": "Century handleset", "url": "https://www.schlage.com/en/home/products/F60CENFFFLAT.html" },
-    "warranty": { "title": "Schlage residential warranty", "url": "https://www.schlage.com/en/home/support/warranty.html" }
+    "warranty": { "title": "Schlage residential warranty", "url": "https://assets.schlage.com/content/dam/us-res-mktg/support-articles/warranty/warranty-schlage-us.pdf" }
   }
 }

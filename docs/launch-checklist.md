@@ -22,7 +22,7 @@ Owner: **Aaron** (hosting env settings). Source of truth: `ENV_SETUP.md`.
 
 None of these are in the repo (correctly: secrets don't get committed). All must land in the production hosting env before any form on the site works.
 
-- [ ] `RESEND_API_KEY`: get from Resend dashboard. Without it, quote and service-request emails don't send.
+- [ ] `RESEND_API_KEY`: get from Resend dashboard. Without it, quote emails don't send.
 - [ ] `RESEND_FROM_EMAIL`: verified sender for outbound.
 - [ ] `QUOTE_EMAIL_GRIMES`: inside sales inbox for Grimes.
 - [ ] `QUOTE_EMAIL_CORALVILLE`: inside sales inbox for Coralville.
@@ -32,7 +32,7 @@ None of these are in the repo (correctly: secrets don't get committed). All must
 - [ ] `NEXT_PUBLIC_GA_ID`: GA4 Measurement ID (format `G-XXXXXXXXXX`). Without it, launch day is blind: no traffic, conversion, or referrer data.
 - [ ] `NEXT_PUBLIC_SITE_URL`: full production URL (`https://beisserlumber.com`). Needed for absolute URLs in OG tags and sitemap.
 - [~] `CONTACT_EMAIL`: general contact form destination (optional).
-- [~] `SERVICE_REQUEST_EMAIL`: service request form destination (optional).
+- [x] Service requests: `/service-request` redirects to LiveEdge's public form (`https://app.beisser.cloud/service-request`), same as the live WordPress site; no env var needed.
 
 **Verify:** submit a test quote from each branch option in the dropdown, confirm the correct branch inbox receives it and `QUOTE_EMAIL_CC` also received. Check GA4 Realtime shows the pageview.
 
@@ -111,11 +111,11 @@ Owner: **Sales / Aaron**. Referenced in `content/pages/showroom.mdx` but not del
 
 ### 3b. Literature PDFs: DONE (public vendor docs)
 
-`/resources/literature` renders `app/data/pip/literature.json`, synced nightly from PIP through LiveEdge (`scripts/sync-pip.mjs`, see `docs/agility-sync-plan.md`): 345 public vendor documents across 17 brands (Fiberon, Lynden, Endura, ODL, Front Line, JELD-WEN, Schlage, Dexter, Kwikset, Safe Lock, Emtek, Hager, National Hardware, Metrie, Ferche, L.J. Smith) plus the "request from your branch" rows in `app/data/literature-requests.json` for brands with no public document yet.
+`/resources/literature` renders `app/data/pip/literature.json`, synced nightly from PIP through LiveEdge (`scripts/sync-pip.mjs`, see `docs/agility-sync-plan.md`): plus `app/data/literature-links.json`, official manufacturer documents PIP does not carry. The same documents show on each brand page. Every row is a link. `app/data/hiddenBrands.ts` lists brands we no longer show, one per line; the nightly sync cannot bring them back.
 
 - [x] Real links for every brand PIP has documents for.
 - [ ] `WEBSITE_EXPORT_TOKEN` set in LiveEdge (Vercel) and in this repo's GitHub Actions secrets, so the nightly sync runs (Aaron).
-- [~] Brands still request-only: Gerkin, Andersen, Sierra Pacific, Therma-Tru, Trex, TimberTech, Deckorators, James Hardie, Rollex, Weyerhaeuser, Tyvek, ZIP, Dow, Simpson, FastenMaster, Empire, Coffman. Load their documents into PIP and give the vendor a website category in LiveEdge; the sync picks them up and the row can then leave `literature-requests.json`.
+- [x] No request-only rows left. `npm run check:literature` checks the data; add `-- --live` to open every link in the links file (run it every few months, manufacturers move files). Three sites refuse scripts and need a look in a browser: Mirage Screens, TruStile, Solar Seal.
 
 ### 3c. WordPress URL audit + redirect confirmation
 

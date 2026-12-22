@@ -69,7 +69,7 @@
   "jobNotes": [
     { "title": "Joist spacing", "text": "Trex recommends joists at 16 in. on center for a stiff deck. Every board has to span at least three joists. Boards run at 45 degrees need the joists 4 in. closer.", "source": "guideSpan" },
     { "title": "Stair stringers", "text": "Maximum stringer spacing is 9 in. for Enhance and 12 in. for 1x6 Select and Transcend. A 36 in. stair needs four stringers, and wider stairs need five.", "source": "guideStairs" },
-    { "title": "Gaps", "text": "Leave 3/16 in. between boards. End gaps are 1/8 in. above 40 degrees F and 3/16 in. below. Against a wall, leave 1/4 in. above 40 degrees and 1/2 in. below.", "source": "guideGaps" },
+    { "title": "Gaps", "text": "Leave at least 3/16 in. between boards. End gaps are 1/8 in. above 40 degrees F and 3/16 in. below. Against a wall, leave 1/4 in. above 40 degrees and 1/2 in. below.", "source": "guideGaps" },
     { "title": "Fasteners", "text": "Use fasteners on the Trex approved list. Problems caused by other fasteners are not covered by the warranty.", "source": "guideFasteners" },
     { "title": "Fascia screws", "text": "Two fascia screws per location on 2x8 framing, three on 2x10 or larger. Fascia needs the same gaps as the decking.", "source": "guideFascia" },
     { "title": "Board ends and screws", "text": "Trim at least 3/16 in. off both ends of each board so they are square. Every end has to land on framing, with no more than 3/4 in. of overhang. Drive screw heads flush with the cap, not through it.", "source": "guideFraming" },
@@ -84,12 +84,12 @@
     "fascia": { "title": "Trex fascia product page", "url": "https://www.trex.com/products/decking/fascia/" },
     "care": { "title": "Trex care and cleaning", "url": "https://www.trex.com/customer-support/trex-owners/care-and-cleaning/" },
     "warranty": { "title": "Trex decking and fascia warranty", "url": "https://online.flippingbook.com/view/861215527/" },
-    "guideProfiles": { "title": "2026 Trex decking install guide, page 10", "url": "https://online.flippingbook.com/view/63974767/10/" },
-    "guideFasteners": { "title": "2026 Trex decking install guide, page 14", "url": "https://online.flippingbook.com/view/63974767/14/" },
-    "guideFascia": { "title": "2026 Trex decking install guide, page 16", "url": "https://online.flippingbook.com/view/63974767/16/" },
-    "guideFraming": { "title": "2026 Trex decking install guide, page 19", "url": "https://online.flippingbook.com/view/63974767/19/" },
-    "guideSpan": { "title": "2026 Trex decking install guide, page 22", "url": "https://online.flippingbook.com/view/63974767/22/" },
-    "guideGaps": { "title": "2026 Trex decking install guide, page 24", "url": "https://online.flippingbook.com/view/63974767/24/" },
-    "guideStairs": { "title": "2026 Trex decking install guide, page 36", "url": "https://online.flippingbook.com/view/63974767/36/" }
+    "guideProfiles": { "title": "2026 decking installation guide", "url": "https://online.flippingbook.com/view/63974767/", "page": 10 },
+    "guideFasteners": { "title": "2026 decking installation guide", "url": "https://online.flippingbook.com/view/63974767/", "page": 14 },
+    "guideFascia": { "title": "2026 decking installation guide", "url": "https://online.flippingbook.com/view/63974767/", "page": 16 },
+    "guideFraming": { "title": "2026 decking installation guide", "url": "https://online.flippingbook.com/view/63974767/", "page": 19 },
+    "guideSpan": { "title": "2026 decking installation guide", "url": "https://online.flippingbook.com/view/63974767/", "page": 22 },
+    "guideGaps": { "title": "2026 decking installation guide", "url": "https://online.flippingbook.com/view/63974767/", "page": 24 },
+    "guideStairs": { "title": "2026 decking installation guide", "url": "https://online.flippingbook.com/view/63974767/", "page": 36 }
   }
 }

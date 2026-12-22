@@ -60,7 +60,7 @@ export default function ContactPage() {
           <h2 className="text-lg font-semibold text-ink-1">Need something else?</h2>
           <ul className="mt-4 space-y-3">
             <li><Link href="/quote" className="text-link">Request a Quote</Link></li>
-            <li><Link href="/service-request" className="text-link">Submit a Service Request</Link></li>
+            <li><Link href="https://app.beisser.cloud/service-request" className="text-link">Submit a Service Request</Link></li>
             <li><a href="https://www.nuvo.credit/app/beisserlumber" target="_blank" rel="noreferrer" className="text-link">Credit Application</a></li>
             <li><a href="https://pro.beisserlumber.com" target="_blank" rel="noreferrer" className="text-link">Account / AR Portal Sign In</a></li>
           </ul>

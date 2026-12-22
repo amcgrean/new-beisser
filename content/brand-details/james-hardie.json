@@ -4,7 +4,7 @@
     "title": "What James Hardie is used for",
     "paragraphs": [
       "James Hardie makes fiber cement siding, trim and soffit. The boards are noncombustible. They come primed for field paint or with a factory-baked ColorPlus finish.",
-      "Most jobs start with HardiePlank lap siding, then use HardieTrim around openings and corners and HardieSoffit under the eaves. HardiePanel with battens and HardieShingle usually go on gables, entries and accent walls. HZ5 is the version James Hardie makes for climates with freezing temperatures, snow and ice, and it has its own install instructions."
+      "HardiePlank lap siding covers the main walls, HardieTrim finishes openings and corners, and HardieSoffit closes in the eaves. HardiePanel with battens and HardieShingle suit gables, entries and accent walls. HZ5 is the version James Hardie makes for climates with freezing temperatures, snow and ice, and it has its own install instructions."
     ],
     "sources": ["plank", "panel", "shingle", "colorplus", "bestPractice"]
   },
@@ -152,7 +152,7 @@
     "colorplus": { "title": "Statement Collection colors", "url": "https://www.jameshardie.com/statement-collection-colors/" },
     "dream": { "title": "Dream Collection colors", "url": "https://www.jameshardie.com/dream-collection-colors/" },
     "plankInstall": { "title": "HardiePlank HZ5 install instructions", "url": "https://downloads.ctfassets.net/dzi2asncd44t/4eRwZL6mpcvaP2eor4aB7L/48de279b2ae5b37fab43432d4801c080/hardieplank-hz5-us-en.pdf" },
-    "panelInstall": { "title": "HardiePanel HZ5 install instructions", "url": "https://assets.ctfassets.net/dzi2asncd44t/5Bhl2QRRzCdxkKFNTgIG4a/ad85210537ce4a3bf42461cc02bd98e5/1429-893da634ea29ca8.pdf" },
+    "panelInstall": { "title": "HardiePanel HZ5 install instructions", "url": "https://assets.ctfassets.net/dzi2asncd44t/4xmwnFuGwtSP6lJFFXiLJx/da24aee4b9a8bce61efb2fd327ab22d9/hardiepanel-hz5-us-en.pdf" },
     "bestPractice": { "title": "HZ5 Best Practice Guide", "url": "https://downloads.ctfassets.net/dzi2asncd44t/1QlIBbVJYK7IskazmHqxmH/1fb870c50bdc8f5640bca662c6d672c2/Best-Practice-Guide-HZ5-US-English.pdf" },
     "trimInstall": { "title": "HardieTrim HZ5 install instructions", "url": "https://assets.ctfassets.net/dzi2asncd44t/27maJkuCiiMQ7XyngU7wk8/0ef94ff8a8d882cfd874d3cc1a7b92eb/RS11287_TR1510_HardieTrim_HZ5_IG_091525.pdf" },
     "soffitSubmittal": { "title": "HardieSoffit submittal", "url": "https://assets.ctfassets.net/dzi2asncd44t/3bZ8ILYH6xsOMDL7WmyHl1/bd984eb2d5ff43aae8ffafc0e05b3c15/SS2004_JH_US_Insite_HardieSoffit_Panels_Submittal_Form1223.pdf" },

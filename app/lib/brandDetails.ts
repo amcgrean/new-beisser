@@ -1,12 +1,13 @@
 import fs from "node:fs";
 import path from "node:path";
+import { documentKey, getBrandLiterature } from "./literature";
 
 // Longer brand page content: content/brand-details/<brand slug>.json.
 // A brand without a file keeps the standard page. Every fact names the
 // manufacturer page it came from, and every photo carries a visible credit;
 // parseBrandDetails throws when either is missing, so the build fails.
 
-export type BrandSource = { title: string; url: string };
+export type BrandSource = { title: string; url: string; page?: number };
 
 export type BrandPhoto = {
   /** Path under /public. */
@@ -98,6 +99,26 @@ export function parseBrandDetails(slug: string, raw: unknown): BrandDetails {
 export function getBrandDetailSlugs(): string[] {
   if (!fs.existsSync(detailsDir)) return [];
   return fs.readdirSync(detailsDir).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)).sort();
+}
+
+export type JobNoteCitation = { label: string; url: string | null };
+
+/**
+ * What each job note cites. A document already in the brand's literature list is
+ * named without a link, and any other document is linked once, so the page never
+ * lists the same document twice.
+ */
+export function jobNoteCitations(slug: string, details: BrandDetails): JobNoteCitation[] {
+  const listed = new Map((getBrandLiterature(slug)?.docs ?? []).map((d) => [documentKey(d.url), d.title]));
+  const linked = new Set<string | null>();
+  return details.jobNotes.map((note) => {
+    const source = details.sources[note.source];
+    const key = documentKey(source.url);
+    const label = `${listed.get(key) ?? source.title}${source.page ? `, page ${source.page}` : ""}`;
+    const url = listed.has(key) || linked.has(key) ? null : source.url;
+    linked.add(key);
+    return { label, url };
+  });
 }
 
 export function getBrandDetails(slug: string): BrandDetails | null {
