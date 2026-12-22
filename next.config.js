@@ -54,6 +54,7 @@ const nextConfig = {
       { source: "/brands/everlast-siding", destination: "/products/siding", permanent: true },
       { source: "/brands/hylite-windows", destination: "/products/windows-patio-doors", permanent: true },
       { source: "/brands/jeld-wen", destination: "/products/doors", permanent: true },
+      { source: "/brands/masonite", destination: "/products/doors", permanent: true },
       { source: "/brands/midwest-iron-doors", destination: "/products/doors/exterior-doors", permanent: true },
       { source: "/brands/pivot-doors-jeld-wen-iwp", destination: "/products/doors/exterior-doors", permanent: true },
       { source: "/brands/plygem", destination: "/products/windows-patio-doors", permanent: true },

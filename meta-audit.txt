@@ -127,14 +127,14 @@ app/products/doors/door-hardware/page.tsx:    description: "Door hardware and lo
 app/products/doors/door-hardware/page.tsx-    url: "https://beisserlumber.com/products/doors/door-hardware",
 --
 app/products/doors/interior-doors/page.tsx:  title: "Interior Doors — Iowa Contractors & Homeowners | Beisser Lumber",
-app/products/doors/interior-doors/page.tsx:  description: "Interior doors from Beisser Lumber featuring Lynden, JELD-WEN, Masonite, Wood Port, Bayer Built, and custom door-shop support in Iowa.",
+app/products/doors/interior-doors/page.tsx:  description: "Interior doors from Beisser Lumber featuring Lynden, Wood Port, Bayer Built, and custom door-shop support in Iowa.",
 app/products/doors/interior-doors/page.tsx-};
 --
 app/products/doors/interior-doors/page.tsx:    description: "Interior door packages from Beisser Lumber for new construction and remodel projects across Iowa.",
 app/products/doors/interior-doors/page.tsx-    url: "https://beisserlumber.com/products/doors/interior-doors",
 --
 app/products/doors/exterior-doors/page.tsx:  title: "Exterior Doors — Iowa Contractors & Homeowners | Beisser Lumber",
-app/products/doors/exterior-doors/page.tsx:  description: "Exterior entry doors from Beisser Lumber featuring Therma-Tru, Masonite, Andersen, Sierra Pacific, JELD-WEN, iron doors, and specialty entry systems.",
+app/products/doors/exterior-doors/page.tsx:  description: "Exterior entry doors from Beisser Lumber featuring Therma-Tru, Andersen, Sierra Pacific, and specialty entry systems.",
 app/products/doors/exterior-doors/page.tsx-};
 --
 app/products/doors/exterior-doors/page.tsx:    description: "Exterior door packages from Beisser Lumber for Iowa homes and commercial projects.",

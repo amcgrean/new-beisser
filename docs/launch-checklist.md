@@ -111,7 +111,7 @@ Owner: **Sales / Aaron**. Referenced in `content/pages/showroom.mdx` but not del
 
 ### 3b. Literature PDFs: DONE (public vendor docs)
 
-`/resources/literature` renders `app/data/pip/literature.json`, synced nightly from PIP through LiveEdge (`scripts/sync-pip.mjs`, see `docs/agility-sync-plan.md`): 345 public vendor documents across 17 brands (Fiberon, Lynden, Endura, ODL, Front Line, JELD-WEN, Schlage, Dexter, Kwikset, Safe Lock, Emtek, Hager, National Hardware, Metrie, Ferche, L.J. Smith) plus the "request from your branch" rows in `app/data/literature-requests.json` for brands with no public document yet.
+`/resources/literature` renders `app/data/pip/literature.json`, synced nightly from PIP through LiveEdge (`scripts/sync-pip.mjs`, see `docs/agility-sync-plan.md`): public vendor documents for Fiberon, Lynden, Endura, ODL, Front Line, Schlage, Dexter, Kwikset, Safe Lock, Emtek, Hager, National Hardware, Metrie, Ferche, and L.J. Smith, plus the "request from your branch" rows in `app/data/literature-requests.json` for brands with no public document yet.
 
 - [x] Real links for every brand PIP has documents for.
 - [ ] `WEBSITE_EXPORT_TOKEN` set in LiveEdge (Vercel) and in this repo's GitHub Actions secrets, so the nightly sync runs (Aaron).
