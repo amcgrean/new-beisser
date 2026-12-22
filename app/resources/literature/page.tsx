@@ -1,27 +1,19 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { PageHeader } from "@/app/ui/PageHeader";
 import { ChevronDown } from "@/app/ui/icons";
-import literature from "@/app/data/pip/literature.json";
-import { TYPE_LABELS, docTypeLabel, isPdf, literatureAnchor as anchor } from "@/app/lib/literature";
-import requests from "@/app/data/literature-requests.json";
+import { SECTION_ORDER, TYPE_LABELS, docTypeLabel, getLiteratureGroups, isPdf, literatureAnchor as anchor, type LiteratureDoc, type LiteratureGroup } from "@/app/lib/literature";
 
 export const metadata: Metadata = {
   title: "Product Literature & Spec Sheets | Beisser Lumber",
   description: "Download product brochures, spec sheets, installation guides, CAD drawings, and warranty references for brands carried by Beisser Lumber.",
 };
 
-// app/data/pip/literature.json is what PIP publishes (scripts/sync-pip.mjs,
-// nightly): every public document of a vendor with a website category.
-// app/data/literature-requests.json lists documents the branch emails on
-// request, for brands PIP has no public document for yet.
+// Documents come from app/lib/literature.ts, which merges PIP's nightly export
+// with the hand-kept links and leaves out brands we no longer show.
 
-type Doc = { title: string; type: string; url: string; appliesTo: string | null };
-type Brand = { brand: string; docs: Doc[] };
-type Section = { category: string; brands: Brand[] };
+type Section = { category: string; brands: LiteratureGroup[] };
 
 const TYPE_ORDER = Object.keys(TYPE_LABELS);
-const SECTION_ORDER = ["Windows & Patio Doors", "Doors", "Door Hardware", "Decking & Railing", "Siding", "Lumber & Panels", "Engineered Wood Products", "Building Envelope & Accessories", "Hardware & Screws", "Millwork", "Stair Parts"];
 const COLLAPSE_OVER = 8;
 
 function typeRank(t: string) {
@@ -30,15 +22,8 @@ function typeRank(t: string) {
 }
 
 function buildSections(): Section[] {
-  const byCategory = new Map<string, Map<string, Doc[]>>();
-  const brandDocs = (category: string, brand: string) => {
-    const cat = byCategory.get(category) ?? byCategory.set(category, new Map()).get(category)!;
-    return cat.get(brand) ?? cat.set(brand, []).get(brand)!;
-  };
-  for (const v of literature.vendors) brandDocs(v.category, v.brand).push(...v.docs);
-  for (const s of requests.sections) {
-    for (const b of s.brands) brandDocs(s.category, b.brand).push(...b.docs.map((title) => ({ title, type: /brochure/i.test(title) ? "brochure" : "catalog", url: "", appliesTo: null })));
-  }
+  const byCategory = new Map<string, LiteratureGroup[]>();
+  for (const g of getLiteratureGroups()) byCategory.set(g.category, [...(byCategory.get(g.category) ?? []), g]);
   const rank = (c: string) => {
     const i = SECTION_ORDER.indexOf(c);
     return i < 0 ? SECTION_ORDER.length : i;
@@ -47,42 +32,30 @@ function buildSections(): Section[] {
     .sort(([a], [b]) => rank(a) - rank(b) || a.localeCompare(b))
     .map(([category, brands]) => ({
       category,
-      brands: [...brands.entries()]
-        .sort(([, a], [, b]) => b.filter((d) => d.url).length - a.filter((d) => d.url).length)
-        .map(([brand, docs]) => ({
-          brand,
-          docs: [...docs].sort((a, b) => Number(!a.url) - Number(!b.url) || typeRank(a.type) - typeRank(b.type) || a.title.localeCompare(b.title)),
-        })),
+      brands: brands
+        .map((g) => ({ ...g, docs: [...g.docs].sort((a, b) => typeRank(a.type) - typeRank(b.type) || a.title.localeCompare(b.title)) }))
+        .sort((a, b) => b.docs.length - a.docs.length || a.brand.localeCompare(b.brand)),
     }));
 }
 
 const sections = buildSections();
 
-function DocRow({ doc }: { doc: Doc }) {
+function DocRow({ doc }: { doc: LiteratureDoc }) {
   return (
     <li className="flex flex-wrap items-baseline gap-x-3 gap-y-1 border-b border-line-soft py-2 last:border-b-0">
       <span className="inline-flex shrink-0 rounded-sm bg-surface-2 px-2 py-0.5 text-xs font-semibold uppercase tracking-wide text-ink-3">
         {docTypeLabel(doc.type)}
       </span>
-      {doc.url ? (
-        <a href={doc.url} target="_blank" rel="noopener noreferrer" className="text-link font-medium">
-          {doc.title}
-          <span className="ml-1 text-xs font-normal text-ink-4">{isPdf(doc.url) ? "PDF" : "link"}</span>
-        </a>
-      ) : (
-        <span className="font-medium text-ink-2">
-          {doc.title}
-          <Link href="/contact" className="ml-2 text-xs font-normal text-ink-4 underline underline-offset-4 hover:text-brand-500">
-            Request from your branch
-          </Link>
-        </span>
-      )}
+      <a href={doc.url} target="_blank" rel="noopener noreferrer" className="text-link font-medium">
+        {doc.title}
+        <span className="ml-1 text-xs font-normal text-ink-4">{isPdf(doc.url) ? "PDF" : "link"}</span>
+      </a>
       {doc.appliesTo ? <span className="text-xs text-ink-4">{doc.appliesTo}</span> : null}
     </li>
   );
 }
 
-function BrandGroup({ brand }: { brand: Brand }) {
+function BrandGroup({ brand }: { brand: LiteratureGroup }) {
   const heading = (
     <span className="flex items-baseline gap-2">
       <span className="text-base font-semibold text-ink-1">{brand.brand}</span>
@@ -113,7 +86,7 @@ function BrandGroup({ brand }: { brand: Brand }) {
 }
 
 export default function LiteraturePage() {
-  const totalDocs = sections.reduce((n, s) => n + s.brands.reduce((m, b) => m + b.docs.filter((d) => d.url).length, 0), 0);
+  const totalDocs = sections.reduce((n, s) => n + s.brands.reduce((m, b) => m + b.docs.length, 0), 0);
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -132,7 +105,7 @@ export default function LiteraturePage() {
         lead={`${totalDocs} manufacturer documents for the products we carry: catalogs, spec sheets, installation guides, CAD drawings, and warranties.`}
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Resources", href: "/resources" }, { label: "Product Literature & Spec Sheets" }]}
       >
-        <p className="text-sm text-ink-4">Looking for a document that isn&apos;t listed? Call your branch: we can email any current spec sheet or brochure directly.</p>
+        <p className="text-sm text-ink-4">Every link opens the document itself or the manufacturer&apos;s page for it. Need something that isn&apos;t listed? Call your branch.</p>
       </PageHeader>
 
       <nav aria-label="Categories" className="mb-8 flex flex-wrap gap-2">
