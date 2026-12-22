@@ -8,9 +8,25 @@ website: 'https://www.strongtie.com/'
 logo: '/Logos/Fasteners, Screws, Hardware/Simpson Strong tie Logo.png'
 categories:
   - hardware-screws
-bullets:
-  - 'Joist hangers and face-mount hangers'
-  - 'Post bases, caps, and hurricane ties'
-  - 'Ledger connectors and structural screws'
 updated: '2026-12-21T00:00:00.000Z'
+stocked:
+  - name: "Joist hangers"
+    detail: "Other sizes are special order"
+  - name: "Post bases and post caps"
+    detail: "Other sizes and finishes are special order"
+  - name: "Hurricane ties and straps"
+    detail: "Other sizes are special order"
+  - name: "Hold-downs"
+    detail: "Other sizes are special order"
+  - name: "Titen HD concrete anchors"
+    detail: "Other sizes are special order"
+  - name: "Strong-Drive structural and deck screws"
+    detail: "Other sizes are special order"
+  - name: "SET-3G anchoring epoxy"
+  - name: "Threaded rod"
+    detail: "Other sizes are special order"
+specialOrder:
+  - name: "Strong-Wall shear panels"
+  - name: "Anchor tiedown systems"
+  - name: "Outdoor Accents post bases"
 ---

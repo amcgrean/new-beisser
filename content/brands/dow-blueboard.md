@@ -9,9 +9,11 @@ heroImage: /images/resources-article.png
 logo: '/Logos/Building Accesories/Dow Logo.png'
 categories:
   - building-envelope-accessories
-bullets:
-  - Closed-cell foam insulation
-  - Suitable for below-grade, wall, and roof applications
-  - Resistant to mold, mildew, and rot
 updated: '2026-03-20T00:00:00.000Z'
+stocked:
+  - name: "Blueboard foam insulation"
+    detail: "Square edge and tongue and groove"
+  - name: "Gray foam board insulation"
+specialOrder:
+  - name: "Thermax foil-faced insulation"
 ---

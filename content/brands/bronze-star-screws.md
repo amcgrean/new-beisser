@@ -10,9 +10,6 @@ categories:
 logo: btcf_logo.png
 summary: Exterior screws and fasteners designed for decking and outdoor projects.
 completeness: 67
-bullets:
-  - Exterior-grade screws for decking and more
-  - Engineered for corrosion resistance
 updated: 2025-12-19T22:00:32.351Z
 completion:
   nameAdded: true
@@ -22,4 +19,8 @@ completion:
   summaryAdded: true
   bodyAdded: false
 description: "Exterior screws and fasteners for decking and outdoor projects. We stock Bronze Star for deck crews and other exterior work."
+stocked:
+  - name: "Bronze Star exterior screws"
+    detail: "1-1/4\" to 5\" lengths, in packs and bulk"
+  - name: "Bronze Star washer-head structural screws"
 ---

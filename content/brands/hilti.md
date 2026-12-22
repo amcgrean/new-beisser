@@ -1,15 +1,12 @@
 ---
 name: Hilti
-summary: 'Tools, fasteners, and anchors for professional construction work.'
-description: "Anchors, fasteners, and tools for professional construction. We stock Hilti anchors and fasteners for concrete and masonry."
+summary: "Anchors for concrete and masonry."
+description: "Hilti anchoring epoxy and screw anchors for concrete and masonry, by special order. Send the anchor schedule or spec and we will quote it with the rest of the order."
 website: 'https://www.hilti.com/'
 heroImage: /images/resources-article.png
 categories:
   - hardware-screws
 logo: hilti.png
-bullets:
-  - Professional tools and fastening systems
-  - 'Anchors, fasteners, and firestop products'
 completion:
   nameAdded: true
   keyAdded: false
@@ -19,5 +16,8 @@ completion:
   bodyAdded: false
 completeness: 67
 updated: '2026-01-29T19:16:26.101Z'
+specialOrder:
+  - name: "HIT-RE 500 V3 epoxy anchor"
+  - name: "KWIK HUS-EZ screw anchors"
 ---
 

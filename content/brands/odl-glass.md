@@ -9,10 +9,6 @@ heroImage: /images/resources-article.png
 categories:
   - doors
 logo: odl-logo.png
-bullets:
-  - Smooth and textured fiberglass entry doors
-  - Steel entry doors
-  - 'Decorative, clear, and blinds-between-the-glass door lites'
 completion:
   nameAdded: true
   keyAdded: false
@@ -22,5 +18,18 @@ completion:
   bodyAdded: false
 completeness: 67
 updated: '2026-01-29T19:16:26.141Z'
+stocked:
+  - name: "Smooth fiberglass entry doors"
+    detail: "Panel, craftsman, flush, and glass-ready styles, with sidelites"
+  - name: "Textured fiberglass entry doors"
+  - name: "Steel entry doors"
+  - name: "Clear and Low-E door glass"
+    detail: "Other sizes are special order"
+  - name: "Door glass with grilles"
+    detail: "Other patterns are special order"
+  - name: "Blinds between the glass"
+    detail: "Other sizes are special order"
+  - name: "Decorative door glass"
+    detail: "Selected styles; others are special order"
 ---
 

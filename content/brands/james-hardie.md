@@ -10,10 +10,21 @@ heroImage: /images/resources-article.png
 logo: /images/partners/james-hardie.png
 categories:
   - siding
-bullets:
-  - Authorized James Hardie Dealer
-  - Installed on more than 10 million homes
-  - Lap siding, shake, smooth and textured panels, trim, and fascia boards
-  - Water- and fire-resistant with pre-finished color options
 updated: '2026-03-20T00:00:00.000Z'
+stocked:
+  - name: "HardiePlank lap siding"
+    detail: "Primed, textured and smooth; ColorPlus colors are special order"
+  - name: "HardiePanel vertical siding"
+    detail: "Textured, smooth, and stucco; ColorPlus colors are special order"
+  - name: "HardieTrim boards"
+    detail: "Rough-sawn and smooth; ColorPlus colors are special order"
+  - name: "HardieTrim battens"
+    detail: "ColorPlus colors are special order"
+  - name: "HardieSoffit panels"
+    detail: "Solid and vented; ColorPlus colors are special order"
+  - name: "Heritage shingle siding"
+    detail: "Staggered and straight edge"
+specialOrder:
+  - name: "HardieShingle siding in ColorPlus colors"
+  - name: "Artisan and shiplap siding"
 ---

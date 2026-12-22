@@ -1,15 +1,12 @@
 ---
 name: VELUX
-summary: 'Skylights, sun tunnels, and roof windows for natural light.'
-description: "Skylights, sun tunnels, and roof windows. We carry Velux with the right flashing kits for each roof."
+summary: "Skylights, Sun Tunnel skylights, and flashing kits."
+description: "VELUX skylights and Sun Tunnel skylights, by special order. We quote the matching flashing kit for your roof."
 website: 'https://www.veluxusa.com/'
 heroImage: /images/resources-article.png
 logo: /Logos/Windows/Velux Logo.png
 categories:
   - windows-patio-doors
-bullets:
-  - Roof windows and skylights for added daylight
-  - Sun tunnels for smaller or interior rooms
 completion:
   nameAdded: true
   keyAdded: false
@@ -19,5 +16,11 @@ completion:
   bodyAdded: false
 completeness: 67
 updated: '2025-12-19T22:00:32.160Z'
+specialOrder:
+  - name: "Fixed skylights"
+    detail: "Deck mount and curb mount"
+  - name: "Venting skylights"
+  - name: "Sun Tunnel skylights"
+  - name: "Flashing kits"
 ---
 

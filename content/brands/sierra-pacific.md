@@ -8,10 +8,12 @@ logo: /images/partners/sierra-pacific.png
 categories:
   - windows-patio-doors
   - doors
-bullets:
-  - Official Sierra Pacific retailer
-  - Aluminum-covered wood, all-wood, vinyl, and H3 composite lines
-  - Entry-door coordination for premium packages
-  - Parts and custom design support through Beisser
 updated: '2026-03-20T00:00:00.000Z'
+specialOrder:
+  - name: "Vinyl 8000 windows and patio doors"
+    detail: "Single-hung, slider, and casement"
+  - name: "Vinyl 8500 windows"
+  - name: "H3 windows"
+  - name: "Aluminum-clad wood windows and patio doors"
+  - name: "Westchester windows"
 ---

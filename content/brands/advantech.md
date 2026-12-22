@@ -7,10 +7,12 @@ description: 'We stock AdvanTech tongue-and-groove subfloor panels and AdvanTech
 website: 'https://www.huberwood.com/advantech'
 categories:
   - lumber-panels
-bullets:
-  - "4' x 8' tongue-and-groove subfloor panels"
-  - 'Moisture-resistant resin through the full panel'
-  - '500-day no-sanding guarantee from Huber, with limits'
-  - 'AdvanTech subfloor adhesive'
 updated: '2026-12-21T00:00:00.000Z'
+stocked:
+  - name: "AdvanTech subfloor panels"
+    detail: "4' x 8' tongue and groove"
+  - name: "AdvanTech subfloor adhesive"
+    detail: "With applicator guns and gun cleaner"
+specialOrder:
+  - name: "AdvanTech X-Factor subfloor panels"
 ---

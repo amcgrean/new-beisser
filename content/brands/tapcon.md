@@ -7,9 +7,6 @@ heroImage: /images/resources-article.png
 categories:
   - hardware-screws
 logo: tapcon-logo.svg
-bullets:
-  - Concrete and masonry fastening solutions
-  - Anchors designed for reliable holding strength
 completion:
   nameAdded: true
   keyAdded: false
@@ -19,5 +16,9 @@ completion:
   bodyAdded: false
 completeness: 67
 updated: '2026-01-29T19:16:26.163Z'
+stocked:
+  - name: "Tapcon hex-head concrete screws"
+  - name: "Tapcon flat-head concrete screws"
+  - name: "Tapcon drill bits"
 ---
 

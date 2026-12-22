@@ -1,15 +1,12 @@
 ---
 name: ViWinTech
 summary: Vinyl window and door products for residential projects.
-description: "Vinyl windows and doors for residential projects. We carry ViWinTech as a dependable vinyl line."
+description: "ViWinTech vinyl windows and patio doors, mostly by special order. Send your window schedule for a quote."
 website: 'https://www.viwintech.com/'
 heroImage: /images/resources-article.png
 logo: /Logos/Windows/ViWinTech Logo.png
 categories:
   - windows-patio-doors
-bullets:
-  - Vinyl windows for new construction and replacement
-  - Multiple styles and configurations available
 completion:
   nameAdded: true
   keyAdded: false
@@ -19,5 +16,13 @@ completion:
   bodyAdded: false
 completeness: 67
 updated: '2025-12-19T22:00:32.165Z'
+stocked:
+  - name: "White vinyl windows"
+    detail: "An egress casement and a single-hung; other sizes and styles are special order"
+specialOrder:
+  - name: "Double-hung and slider windows"
+  - name: "Pocket replacement windows"
+  - name: "Fixed windows"
+  - name: "Sliding patio doors"
 ---
 

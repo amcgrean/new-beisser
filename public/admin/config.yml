@@ -438,6 +438,24 @@ collections:
         required: false
         hint: "Upload a PNG/SVG. Keep it under ~500KB if possible."
 
+      - label: "Product Lines In Stock"
+        name: "stocked"
+        widget: "list"
+        required: false
+        hint: "Lines with at least one item in stock at a branch today. No item numbers, prices, or branch names."
+        fields:
+          - { label: "Line", name: "name", widget: "string", hint: "The name a builder uses, like 'Enhance Naturals decking'." }
+          - { label: "Detail", name: "detail", widget: "string", required: false, hint: "Colors, sizes, or species. Say here if other colors or sizes are special order." }
+      - label: "Product Lines By Special Order"
+        name: "specialOrder"
+        widget: "list"
+        required: false
+        hint: "Lines we really order for customers, not everything the brand makes. Every brand needs at least one line in one of these two lists."
+        fields:
+          - { label: "Line", name: "name", widget: "string" }
+          - { label: "Detail", name: "detail", widget: "string", required: false }
+      - { label: "Bullets (materials only)", name: "bullets", widget: "list", required: false }
+
       - { label: "Short Description", name: "summary", widget: "text", required: false }
       - { label: "Body", name: "body", widget: "markdown", required: false }
 

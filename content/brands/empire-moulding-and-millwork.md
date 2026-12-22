@@ -9,9 +9,6 @@ heroImage: /images/resources-article.png
 categories:
   - millwork
 logo: /uploads/empire-logo.jpg
-bullets:
-  - 'Interior trim, casings, and mouldings'
-  - Profiles in multiple species and styles
 completion:
   nameAdded: true
   keyAdded: false
@@ -21,5 +18,11 @@ completion:
   bodyAdded: false
 completeness: 67
 updated: '2026-01-29T19:16:26.064Z'
+stocked:
+  - name: "MDF base and casing"
+    detail: "Other profiles are special order"
+  - name: "Clay-coat colonial base"
+specialOrder:
+  - name: "MDF crown"
 ---
 

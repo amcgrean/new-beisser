@@ -10,9 +10,6 @@ categories:
   - hardware-screws
   - doors
 logo: trilennium-by-endura.png
-bullets:
-  - Multi-point locks for hinged entry doors
-  - Improved security and door sealing performance
 completion:
   nameAdded: true
   keyAdded: false
@@ -22,5 +19,13 @@ completion:
   bodyAdded: false
 completeness: 67
 updated: '2026-01-29T19:16:26.182Z'
+stocked:
+  - name: "Multi-point locks"
+    detail: "Left and right hand"
+  - name: "Entry and dummy handlesets"
+    detail: "Black and bronze"
+  - name: "Strike kits and key cylinders"
+specialOrder:
+  - name: "Pinnacle and Eclipse handlesets"
 ---
 

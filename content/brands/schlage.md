@@ -8,9 +8,15 @@ logo: /Logos/Door Hardware/Schalge.png
 categories:
   - hardware-screws
   - doors
-bullets:
-  - Preferred Schlage dealer
-  - Residential and commercial lockset options
-  - Lock prep and keying support through Beisser
 updated: '2026-03-20T00:00:00.000Z'
+stocked:
+  - name: "Latitude and Accent levers"
+    detail: "Common finishes; others are special order"
+  - name: "Bowery and Georgian knobs"
+    detail: "Common finishes; others are special order"
+  - name: "Deadbolts"
+    detail: "B60 single-cylinder and BE469 touchscreen; other finishes are special order"
+specialOrder:
+  - name: "Other Schlage styles and finishes"
+    detail: "Including Merano, Broadway, and Encode Wi-Fi"
 ---
