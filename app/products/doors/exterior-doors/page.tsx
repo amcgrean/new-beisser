@@ -6,7 +6,7 @@ import { exteriorDoorBrandSlugs } from "@/app/data/brandLists";
 
 export const metadata: Metadata = {
   title: "Exterior Doors for Iowa Contractors & Homeowners | Beisser Lumber",
-  description: "Exterior entry doors from Beisser Lumber featuring ODL, Therma-Tru, Masonite, Andersen, Sierra Pacific, and specialty entry systems.",
+  description: "Exterior entry doors from Beisser Lumber featuring ODL, Therma-Tru, Andersen, Sierra Pacific, and specialty entry systems.",
 };
 
 export default function ExteriorDoorsPage() {
@@ -45,7 +45,7 @@ export default function ExteriorDoorsPage() {
         <h2 className="section-title">Exterior door options</h2>
         <ul className="bullets">
           <li>ODL fiberglass and steel entry doors and door glass, built into units in our Johnston door shop.</li>
-          <li>Therma-Tru and Masonite exterior entry systems.</li>
+          <li>Therma-Tru fiberglass and steel entry systems.</li>
           <li>Andersen and Sierra Pacific entry door options to coordinate with full window packages.</li>
           <li>Decorative doorglass options for custom projects.</li>
         </ul>

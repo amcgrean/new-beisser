@@ -7,6 +7,7 @@ aliases:
 summary: 'Wood, aluminum-clad, and fiberglass windows and doors.'
 description: 'The full Marvin window and door line, by special order through all four Beisser locations and on display at our Johnston showroom. Send your plans or window schedule and our window specialists will quote the full package.'
 website: 'https://www.marvin.com/'
+logo: /uploads/marvin-logo.png
 categories:
   - windows-patio-doors
 bullets:

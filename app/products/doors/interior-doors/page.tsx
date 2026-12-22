@@ -6,7 +6,7 @@ import { interiorDoorBrandSlugs } from "@/app/data/brandLists";
 
 export const metadata: Metadata = {
   title: "Interior Doors for Iowa Contractors & Homeowners | Beisser Lumber",
-  description: "Interior doors from Beisser Lumber featuring Lynden, Masonite, Wood Port, Bayer Built, and custom door-shop support in Iowa.",
+  description: "Interior doors from Beisser Lumber featuring Lynden, Woodport, Bayer Built, and custom door-shop support in Iowa.",
 };
 
 export default function InteriorDoorsPage() {
@@ -44,8 +44,7 @@ export default function InteriorDoorsPage() {
       <section className="max-w-3xl space-y-4 text-ink-3">
         <h2 className="section-title">Interior door options</h2>
         <ul className="bullets">
-          <li>Lynden Doors for interior door programs.</li>
-          <li>Masonite for broad style, panel, and budget coverage.</li>
+          <li>Lynden Doors for everyday molded and flush doors. Most of our interior doors come from Lynden.</li>
           <li>Woodport, TruStile, and Bayer Built / True Style for upgraded interior selections.</li>
           <li>Custom machining and pre-hung package coordination through the Johnston door shop.</li>
         </ul>

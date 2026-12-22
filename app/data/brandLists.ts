@@ -23,8 +23,8 @@ export const leadBrandSlugs: Record<string, string[]> = {
 };
 
 /** The doors subpages split one category, so each lists its own brands. */
-export const interiorDoorBrandSlugs = ["lynden-doors", "masonite", "woodport", "bayer-built", "true-stile"];
+export const interiorDoorBrandSlugs = ["lynden-doors", "woodport", "bayer-built", "true-stile"];
 
-export const exteriorDoorBrandSlugs = ["odl-glass", "therma-tru", "masonite", "andersen", "sierra-pacific", "endura"];
+export const exteriorDoorBrandSlugs = ["odl-glass", "therma-tru", "andersen", "sierra-pacific", "endura"];
 
 export const doorHardwareBrandSlugs = ["schlage", "kwikset", "dexter", "emtek", "trilennium-multi-point", "national-hardware", "andersen-hardware"];
