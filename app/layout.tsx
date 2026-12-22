@@ -59,8 +59,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={montserrat.variable}>
       <body className="flex min-h-screen flex-col bg-canvas font-sans text-ink-2 antialiased">
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-ink-1 focus:shadow-lg"
+        >
+          Skip to main content
+        </a>
         <Header />
-        <main id="main" className="flex-1 pb-20 pt-8">
+        <main id="main" tabIndex={-1} className="flex-1 pb-20 pt-8 focus:outline-none">
           <div className="main-container">{children}</div>
         </main>
         <Footer />
