@@ -47,19 +47,27 @@ export default function QuoteForm({ source, initialBranch }: { source: string; i
 
   const onSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    // Keep the form element: React clears event.currentTarget once the handler awaits.
+    const form = event.currentTarget;
     setStatus("submitting");
-    const formData = new FormData(event.currentTarget);
+    const formData = new FormData(form);
     const payload = Object.fromEntries(formData.entries());
-    const res = await fetch("/api/quote", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ...payload, ...attribution, source_page: window.location.pathname }),
-    });
+    let res: Response;
+    try {
+      res = await fetch("/api/quote", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...payload, ...attribution, source_page: window.location.pathname }),
+      });
+    } catch {
+      setStatus("error");
+      return;
+    }
 
     if (res.ok) {
       trackEvent("quote_form_submit", { branch: String(payload.branch || ""), project_type: String(payload.project_type || ""), source_page: window.location.pathname });
       setStatus("success");
-      event.currentTarget.reset();
+      form.reset();
       setBranch(initialBranch in branchPhones ? initialBranch : "grimes");
       setTimeout(() => setStatus("idle"), 5000);
       return;
@@ -76,6 +84,10 @@ export default function QuoteForm({ source, initialBranch }: { source: string; i
         <input type="hidden" name="utm_medium" value={attribution.utm_medium} />
         <input type="hidden" name="referrer" value={attribution.referrer} />
         <input type="hidden" name="landing_page" value={attribution.landing_page} />
+        {/* Honeypot: hidden from people and screen readers; bots that fill it are dropped by /api/quote. */}
+        <div aria-hidden="true" style={{ position: "absolute", left: "-10000px", width: 1, height: 1, overflow: "hidden" }}>
+          <label>Website<input type="text" name="website" tabIndex={-1} autoComplete="off" defaultValue="" /></label>
+        </div>
         <div className="grid gap-3 sm:grid-cols-2">
           <label className="text-sm">Name *<input required name="name" type="text" className="field" /></label>
           <label className="text-sm">Company / Business Name<input name="company" type="text" className="field" /></label>
