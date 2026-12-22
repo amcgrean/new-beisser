@@ -1,7 +1,7 @@
 ---
 heroImage: /images/resources-article.png
 name: LP SmartSide
-website: https://lpcorp.com/products/exterior/siding-trim
+website: 'https://www.lpcorp.com/products/siding-trim'
 categories:
   - siding
 logo: lp-smartside-logo.png

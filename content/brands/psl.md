@@ -1,10 +1,9 @@
 ---
 name: PSL
+kind: material
 summary: Parallel strand lumber used as a high-strength structural component.
 description: "Parallel strand lumber for high-load beams and columns. We stock PSL for heavily loaded structural members."
 website: ''
-heroImage: /images/resources-article.png
-logo: /images/resources-article.png
 categories:
   - engineered-wood-products
 bullets:

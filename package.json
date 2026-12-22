@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "check:brands": "tsx scripts/check-brands.ts"
   },
   "dependencies": {
     "clsx": "2.1.1",

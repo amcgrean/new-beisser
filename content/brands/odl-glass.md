@@ -1,15 +1,18 @@
 ---
-name: ODL Glass
-summary: 'Decorative and clear glass for doors, sidelights, and windows.'
-description: "Decorative and clear glass for doors, sidelights, and windows. We stock ODL door glass to add privacy, style, or daylight to entry and patio doors."
+name: ODL
+aliases:
+  - 'ODL Glass'
+summary: 'Fiberglass and steel entry doors, and decorative and clear door glass.'
+description: "ODL fiberglass and steel entry doors, plus door glass for doors, sidelights, and transoms. Our Johnston door shop builds entry units with ODL doors and glass to your door schedule."
 website: 'https://www.odl.com/'
 heroImage: /images/resources-article.png
 categories:
   - doors
 logo: odl-logo.png
 bullets:
-  - Decorative doorglass for entry doors
-  - Clear and textured glass options
+  - Smooth and textured fiberglass entry doors
+  - Steel entry doors
+  - 'Decorative, clear, and blinds-between-the-glass door lites'
 completion:
   nameAdded: true
   keyAdded: false

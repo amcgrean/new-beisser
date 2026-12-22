@@ -5,7 +5,7 @@ website: https://www.weyerhaeuser.com/
 categories:
   - engineered-wood-products
   - lumber-panels
-logo: weyerhaeuser-logo.png
+logo: /images/partners/weyerhaeuser.png
 summary: Weyerhaeuser engineered wood, trusses, OSB, beams, and floor-system solutions.
 bullets:
   - Floor trusses, roof trusses, and engineered floor systems

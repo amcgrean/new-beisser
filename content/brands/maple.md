@@ -1,10 +1,9 @@
 ---
 name: Maple
+kind: material
 summary: Stain-grade hardwood used for trim and millwork.
 description: "A stain-grade hardwood for trim and millwork. We stock maple trim and boards."
 website: ''
-heroImage: /images/resources-article.png
-logo: /images/resources-article.png
 categories:
   - millwork
 bullets:

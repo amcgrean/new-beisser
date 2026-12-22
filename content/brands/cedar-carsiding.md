@@ -1,10 +1,9 @@
 ---
-heroImage: /images/resources-article.png
 name: Cedar Carsiding
+kind: material
 website: ""
 categories:
   - lumber-panels
-logo: bluelinx-logo.jpg
 summary: Tongue-and-groove cedar siding products for a classic interior or
   exterior look.
 completeness: 50

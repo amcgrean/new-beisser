@@ -15,7 +15,7 @@ export async function GET(req: Request) {
 
   for (const b of brands) {
     if (b.name.toLowerCase().includes(q)) {
-      results.push({ title: b.name, url: `/brands/${b.slug}`, image: b.logo, type: "Brand" });
+      results.push({ title: b.name, url: `/brands/${b.slug}`, image: b.logo, type: b.kind === "material" ? "Product" : "Brand" });
     }
   }
 

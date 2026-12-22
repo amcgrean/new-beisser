@@ -6,7 +6,7 @@ summary: >-
 description: "Composite decking and railing that stands up to heavy use and harsh weather with little maintenance. We stock popular Trex colors and matching railing."
 website: 'https://www.trex.com/'
 heroImage: /images/resources-article.png
-logo: /Logos/Decking & Railing/Trex Logo.jfif
+logo: /images/partners/trex.png
 categories:
   - decking-railing
 bullets:

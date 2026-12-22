@@ -1,5 +1,7 @@
 ---
 name: DuPont Tyvek
+aliases:
+  - 'Tyvek'
 summary: Industry-standard housewrap and flashing systems for managing air and moisture in wall assemblies.
 description: DuPont Tyvek products help Iowa builders protect wall assemblies from wind and exterior moisture while still allowing vapor to escape from the interior side of the assembly. Beisser supports Tyvek housewrap and accessory systems as part of complete building-envelope packages.
 website: 'https://www.dupont.com/brands/tyvek.html'
