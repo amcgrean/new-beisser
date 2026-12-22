@@ -181,7 +181,7 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Link href="/service-request" className="btn-secondary hidden px-4 py-2.5 xl:inline-flex">
+          <Link href="https://app.beisser.cloud/service-request" className="btn-secondary hidden px-4 py-2.5 xl:inline-flex">
             Service Request
           </Link>
           <Link href="/quote" className="btn-primary hidden px-4 py-2.5 sm:inline-flex">

@@ -20,7 +20,7 @@ export const serviceLinks: NavLink[] = [
   { href: "/services/estimating", label: "Estimating" },
   { href: "/services/installation", label: "Installation" },
   { href: "/services/delivery", label: "Delivery" },
-  { href: "/service-request", label: "Service Request" },
+  { href: "https://app.beisser.cloud/service-request", label: "Service Request" },
 ];
 
 export const primaryNav: NavLink[] = [

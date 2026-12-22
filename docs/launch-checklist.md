@@ -22,7 +22,7 @@ Owner: **Aaron** (hosting env settings). Source of truth: `ENV_SETUP.md`.
 
 None of these are in the repo (correctly: secrets don't get committed). All must land in the production hosting env before any form on the site works.
 
-- [ ] `RESEND_API_KEY`: get from Resend dashboard. Without it, quote and service-request emails don't send.
+- [ ] `RESEND_API_KEY`: get from Resend dashboard. Without it, quote emails don't send.
 - [ ] `RESEND_FROM_EMAIL`: verified sender for outbound.
 - [ ] `QUOTE_EMAIL_GRIMES`: inside sales inbox for Grimes.
 - [ ] `QUOTE_EMAIL_CORALVILLE`: inside sales inbox for Coralville.
@@ -32,7 +32,7 @@ None of these are in the repo (correctly: secrets don't get committed). All must
 - [ ] `NEXT_PUBLIC_GA_ID`: GA4 Measurement ID (format `G-XXXXXXXXXX`). Without it, launch day is blind: no traffic, conversion, or referrer data.
 - [ ] `NEXT_PUBLIC_SITE_URL`: full production URL (`https://beisserlumber.com`). Needed for absolute URLs in OG tags and sitemap.
 - [~] `CONTACT_EMAIL`: general contact form destination (optional).
-- [~] `SERVICE_REQUEST_EMAIL`: service request form destination (optional).
+- [x] Service requests: `/service-request` redirects to LiveEdge's public form (`https://app.beisser.cloud/service-request`), same as the live WordPress site; no env var needed.
 
 **Verify:** submit a test quote from each branch option in the dropdown, confirm the correct branch inbox receives it and `QUOTE_EMAIL_CC` also received. Check GA4 Realtime shows the pageview.
 
