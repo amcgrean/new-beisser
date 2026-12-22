@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "next lint",
     "check:brands": "tsx scripts/check-brands.ts",
+    "check:brand-details": "tsx scripts/check-brand-details.ts",
     "check:literature": "tsx scripts/check-literature.ts"
   },
   "dependencies": {
