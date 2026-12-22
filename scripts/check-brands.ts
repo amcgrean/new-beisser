@@ -11,6 +11,7 @@ import catalog from "../app/data/pip/catalog.json";
 import { buildBrandIndex, findBrandSlug, normalizeBrandName, type BrandNameEntry } from "../app/lib/brandNames";
 import { brandSlugForName, getBrandEntries, getBrands, getBrandsBySlugs, getBrandsForCategory } from "../app/lib/brands";
 import { getCategoryEntries } from "../app/lib/content";
+import { getBrandDetails, jobNoteCitations } from "../app/lib/brandDetails";
 import { getBrandLiterature, getLiteratureGroups } from "../app/lib/literature";
 
 const root = path.resolve(__dirname, "..");
@@ -66,12 +67,15 @@ function siteData() {
 
 const hostOf = (url: string) => new URL(url).hostname.replace(/^www\./, "");
 
-/** Clicking a brand opens our page. The maker's site is linked once, from that page; its documents are the only other links out. */
+/** Clicking a brand opens our page. The maker's site is linked once, from that page; its documents, and the sources cited in that brand's job notes, are the only other links out. */
 function manufacturerLinks(page: string, html: string, hosts: Map<string, string>, documents: Set<string>) {
   let own = 0;
+  const slug = page.startsWith("/brands/") ? page.slice("/brands/".length) : "";
+  const details = slug ? getBrandDetails(slug) : null;
+  const cited = new Set(details ? jobNoteCitations(slug, details).map((c) => c.url) : []);
   for (const [tag, href] of html.matchAll(/<a\b[^>]*\shref="(https?:[^"]+)"[^>]*>/g)) {
     const url = href.replace(/&amp;/g, "&");
-    if (!hosts.has(hostOf(url)) || documents.has(url)) continue;
+    if (!hosts.has(hostOf(url)) || documents.has(url) || cited.has(url)) continue;
     assert.ok(tag.includes("data-manufacturer-link") && page.startsWith("/brands/"), `${page} links straight to ${url}: link to our brand page instead`);
     own++;
   }
