@@ -33,7 +33,7 @@ export default function InstallationServicePage() {
         <FAQSection title="Installation FAQs" faqs={faqs} category="installation" />
       </div>
 
-      <CtaBand title="Need installation support or window service?" body="Use our service request form for post-sale help, or request a quote if you are still pricing a new package." primary={{ href: "/service-request", label: "Submit a Service Request" }} />
+      <CtaBand title="Need installation support or window service?" body="Use our service request form for post-sale help, or request a quote if you are still pricing a new package." primary={{ href: "https://app.beisser.cloud/service-request", label: "Submit a Service Request" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
     </div>
   );

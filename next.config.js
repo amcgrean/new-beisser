@@ -31,7 +31,10 @@ const nextConfig = {
       { source: "/company/careers/", destination: "/careers", permanent: true },
       { source: "/professionals/", destination: "/pros", permanent: true },
       { source: "/locations/", destination: "/locations", permanent: true },
-      { source: "/service-request/", destination: "/service-request", permanent: true },
+      // Service requests are taken by LiveEdge's public form (it replaced the Gravity Forms page;
+      // the live WordPress site already 301s here). Keep both spellings pointing at it.
+      { source: "/service-request", destination: "https://app.beisser.cloud/service-request", permanent: true },
+      { source: "/service-request/", destination: "https://app.beisser.cloud/service-request", permanent: true },
       { source: "/literature/", destination: "/resources/literature", permanent: true },
       { source: "/literature", destination: "/resources/literature", permanent: true },
       { source: "/privacy", destination: "/privacy-policy", permanent: true },
