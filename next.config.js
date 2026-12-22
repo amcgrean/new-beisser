@@ -49,6 +49,17 @@ const nextConfig = {
         destination: "/brands/bayer-built",
         permanent: true,
       },
+      // Brands we no longer carry.
+      { source: "/brands/coffman", destination: "/products/stair-parts", permanent: true },
+      { source: "/brands/everlast-siding", destination: "/products/siding", permanent: true },
+      { source: "/brands/hylite-windows", destination: "/products/windows-patio-doors", permanent: true },
+      { source: "/brands/jeld-wen", destination: "/products/doors", permanent: true },
+      { source: "/brands/midwest-iron-doors", destination: "/products/doors/exterior-doors", permanent: true },
+      { source: "/brands/pivot-doors-jeld-wen-iwp", destination: "/products/doors/exterior-doors", permanent: true },
+      { source: "/brands/plygem", destination: "/products/windows-patio-doors", permanent: true },
+      { source: "/brands/stallion", destination: "/products/doors", permanent: true },
+      { source: "/brands/weathershield", destination: "/products/windows-patio-doors", permanent: true },
+      { source: "/brands/wild-hog-railing", destination: "/products/decking-railing", permanent: true },
       // Hash-based anchor redirects — note: fragment is client-side only, so these
       // redirect the base path as a best-effort for old CMS anchor links.
       { source: "/professionals", destination: "/pros", permanent: true },

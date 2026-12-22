@@ -3,7 +3,7 @@ import type { FAQItem } from "./types";
 export const doorsFAQs: FAQItem[] = [
   {
     question: "What door brands does Beisser Lumber carry?",
-    answer: "We carry doors from Lynden, JELD-WEN, Masonite, ODL, Therma-Tru, Andersen, Sierra Pacific, Woodport, and Stallion, plus specialty iron doors and more. Counting interior, exterior, architectural, and door glass lines, that's well over a dozen brands.",
+    answer: "We carry doors from Lynden, Masonite, ODL, Therma-Tru, Andersen, Sierra Pacific, Woodport, TruStile, and Bayer Built. That covers interior, exterior, and architectural doors, plus door glass.",
   },
   {
     question: "Does Beisser have a custom door shop?",

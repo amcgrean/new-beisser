@@ -1,22 +1,18 @@
 ---
 name: Marvin
-summary: Premium windows and doors with extensive customization options for Iowa new construction and remodel projects.
-description: Marvin Windows and Doors is available through Beisser Lumber for Iowa contractors and homeowners. Known for broad product lines and custom capabilities, Marvin is part of Beisser's full window offering alongside Gerkin, Andersen, Sierra Pacific, and other lines, all on display at our Johnston showroom.
+aliases:
+  - 'Marvin Windows'
+  - 'Marvin Windows & Doors'
+  - 'Marvin Windows and Doors'
+summary: 'Wood, aluminum-clad, and fiberglass windows and doors.'
+description: 'The full Marvin window and door line, by special order through all four Beisser locations and on display at our Johnston showroom. Send your plans or window schedule and our window specialists will quote the full package.'
 website: 'https://www.marvin.com/'
-heroImage: /images/resources-article.png
 categories:
   - windows-patio-doors
 bullets:
-  - Full Marvin product line available by special order
-  - Custom sizes and configurations to fit any project
-  - On display at the Beisser Johnston showroom
-completion:
-  nameAdded: true
-  keyAdded: false
-  websiteAdded: true
-  logoAdded: false
-  summaryAdded: true
-  bodyAdded: false
-completeness: 50
-updated: '2026-04-14T00:00:00.000Z'
+  - 'Ultimate: wood interiors with extruded aluminum exteriors'
+  - 'Elevate: wood interiors with Ultrex fiberglass exteriors'
+  - 'Essential: Ultrex fiberglass inside and out'
+  - 'Custom sizes and configurations'
+updated: '2026-12-21T00:00:00.000Z'
 ---

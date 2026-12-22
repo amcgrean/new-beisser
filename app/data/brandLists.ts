@@ -17,9 +17,14 @@ export const featuredBrandSlugs = [
   "weyerhaeuser",
 ];
 
-/** The doors subpages split one category, so each lists its own brands. */
-export const interiorDoorBrandSlugs = ["lynden-doors", "masonite", "jeld-wen", "woodport", "bayer-built", "true-stile"];
+/** Shown first on their category page; the rest follow by name. */
+export const leadBrandSlugs: Record<string, string[]> = {
+  "windows-patio-doors": ["andersen", "gerkin", "marvin", "sierra-pacific"],
+};
 
-export const exteriorDoorBrandSlugs = ["odl-glass", "therma-tru", "masonite", "jeld-wen", "andersen", "sierra-pacific", "stallion", "midwest-iron-doors", "endura"];
+/** The doors subpages split one category, so each lists its own brands. */
+export const interiorDoorBrandSlugs = ["lynden-doors", "masonite", "woodport", "bayer-built", "true-stile"];
+
+export const exteriorDoorBrandSlugs = ["odl-glass", "therma-tru", "masonite", "andersen", "sierra-pacific", "endura"];
 
 export const doorHardwareBrandSlugs = ["schlage", "kwikset", "dexter", "emtek", "trilennium-multi-point", "national-hardware", "andersen-hardware"];

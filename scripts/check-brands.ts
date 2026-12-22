@@ -27,7 +27,7 @@ function mappingRules() {
 
 function siteData() {
   assert.equal(brandSlugForName("Ferche"), "ferche");
-  assert.equal(brandSlugForName("JELD-WEN"), "jeld-wen");
+  assert.equal(brandSlugForName("Therma-Tru"), "therma-tru");
   assert.equal(brandSlugForName("L.J. Smith"), "lj-smith-stair-parts");
   assert.equal(brandSlugForName("Plywood"), null);
   assert.equal(brandSlugForName("Not A Brand"), null);
@@ -84,13 +84,17 @@ async function liveLinks(base: string) {
     if (!res.ok || !(res.headers.get("content-type") ?? "").startsWith("image/")) brokenImages.push(`${src} on ${from}: ${res.status} ${res.headers.get("content-type")}`);
   }
   assert.deepEqual(brokenImages, []);
-  const old = await fetch(`${base}/brands/map-completion-map-nameadded-false-keyadded-false-logoadded-false-websiteadded-false-summaryadded-false-bodyadded-false-name-bayer-built`, { redirect: "manual" });
-  assert.equal(old.status, 308);
-  assert.equal(new URL(old.headers.get("location")!, base).pathname, "/brands/bayer-built");
+  const config = require("../next.config.js") as { redirects(): Promise<{ source: string; destination: string }[]> };
+  for (const { source, destination } of (await config.redirects()).filter((r) => r.source.startsWith("/brands/"))) {
+    const res = await fetch(base + source, { redirect: "manual" });
+    assert.equal(res.status, 308, `${source} -> ${res.status}`);
+    assert.equal(new URL(res.headers.get("location")!, base).pathname, destination);
+    assert.equal((await fetch(base + destination, { redirect: "manual" })).status, 200, `${source} redirects to a dead page`);
+  }
   const sitemap = await (await fetch(`${base}/sitemap.xml`)).text();
   const listed = [...sitemap.matchAll(/\/brands\/([a-z0-9-]+)</g)].map((m) => m[1]).sort();
   assert.deepEqual(listed, getBrands().map((b) => b.slug).sort());
-  console.log(`${pages.length} pages, ${internal.size} internal links and ${images.size} images resolve; redirect and sitemap match.`);
+  console.log(`${pages.length} pages, ${internal.size} internal links and ${images.size} images resolve; redirects and sitemap match.`);
 }
 
 async function main() {

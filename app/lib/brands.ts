@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
+import { leadBrandSlugs } from "../data/brandLists";
 import { buildBrandIndex, findBrandSlug } from "./brandNames";
 
 export type Brand = {
@@ -81,7 +82,9 @@ export function getBrands(): Brand[] {
 export function getBrandsForCategory(categorySlug: string): Brand[] {
   const list = getBrands().filter((b) => b.categories.includes(categorySlug));
   const slugs = new Set(list.map((b) => b.slug));
-  return list.filter((b) => !b.coveredBy || !slugs.has(b.coveredBy));
+  const lead = leadBrandSlugs[categorySlug] ?? [];
+  const rank = (b: Brand) => (lead.includes(b.slug) ? lead.indexOf(b.slug) : lead.length);
+  return list.filter((b) => !b.coveredBy || !slugs.has(b.coveredBy)).sort((a, b) => rank(a) - rank(b));
 }
 
 /** Brands in the order given. An unknown slug throws, so a renamed page fails the build. */

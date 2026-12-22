@@ -6,7 +6,7 @@ import { interiorDoorBrandSlugs } from "@/app/data/brandLists";
 
 export const metadata: Metadata = {
   title: "Interior Doors for Iowa Contractors & Homeowners | Beisser Lumber",
-  description: "Interior doors from Beisser Lumber featuring Lynden, JELD-WEN, Masonite, Wood Port, Bayer Built, and custom door-shop support in Iowa.",
+  description: "Interior doors from Beisser Lumber featuring Lynden, Masonite, Wood Port, Bayer Built, and custom door-shop support in Iowa.",
 };
 
 export default function InteriorDoorsPage() {
@@ -45,7 +45,7 @@ export default function InteriorDoorsPage() {
         <h2 className="section-title">Interior door options</h2>
         <ul className="bullets">
           <li>Lynden Doors for interior door programs.</li>
-          <li>JELD-WEN and Masonite for broad style, panel, and budget coverage.</li>
+          <li>Masonite for broad style, panel, and budget coverage.</li>
           <li>Woodport, TruStile, and Bayer Built / True Style for upgraded interior selections.</li>
           <li>Custom machining and pre-hung package coordination through the Johnston door shop.</li>
         </ul>
