@@ -27,4 +27,4 @@ export const interiorDoorBrandSlugs = ["lynden-doors", "woodport", "bayer-built"
 
 export const exteriorDoorBrandSlugs = ["odl-glass", "therma-tru", "andersen", "sierra-pacific", "endura"];
 
-export const doorHardwareBrandSlugs = ["schlage", "kwikset", "dexter", "emtek", "trilennium-multi-point", "national-hardware", "andersen-hardware"];
+export const doorHardwareBrandSlugs = ["schlage", "kwikset", "emtek", "trilennium-multi-point", "national-hardware", "andersen-hardware"];
