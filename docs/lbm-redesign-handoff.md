@@ -179,7 +179,7 @@ This is what's already in the repo. **Read these files before redesigning anythi
 ### Images (`public/images/`)
 
 - `hero-yard.png`, `careers-team.png`, `resources-article.png`.
-- Brand logos: `brand-andersen.png`, `brand-marvin.png`, `brand-masonite.png`, `brand-pella.png`, `brand-thermatru.png`, `brand-timbertech.png`, `brand-trex.png`.
+- Brand logos: `brand-andersen.png`, `brand-marvin.png`, `brand-pella.png`, `brand-thermatru.png`, `brand-timbertech.png`, `brand-trex.png`.
 - Product hero placeholders: `products-decking.png`, `products-lumber.png`, `products-windows.png`.
 - `logos/beisser-logo-full.png` — primary logo for header.
 - `public/locations/{grimes,coralville,fort-dodge,birchwood}.jpg` — branch photos (verify they exist; placeholders OK).

@@ -56,7 +56,7 @@ export default function ProductsPage() {
       <div className="mt-16 space-y-12">
         <BrandSection
           title="Brands we carry"
-          lead="Open a brand for the lines we carry, spec and install documents, and quotes."
+          lead="Open a brand for the lines we carry, catalogs, install and spec documents, and quotes."
           brands={getBrandsBySlugs(featuredBrandSlugs)}
         />
 

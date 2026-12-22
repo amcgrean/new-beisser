@@ -156,6 +156,7 @@ Owner: **Sales / Aaron**. Referenced in `content/pages/showroom.mdx` but not del
 
 - [ ] Production Netlify project created (config already in `netlify.toml`), OR alternative host chosen (Vercel / Cloudflare Pages) and configured.
 - [ ] All environment variables from §1 added to production env.
+- Deploy previews: Netlify can build the previous commit and still report success for the new one. After the last push, open the preview and look for the newest change. If it is missing, push another commit.
 - [ ] Staging / preview environment set to `noindex` (via env var or robots meta).
 - [ ] Production explicitly does NOT set noindex.
 

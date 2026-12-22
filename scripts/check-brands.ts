@@ -5,11 +5,13 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { doorHardwareBrandSlugs, exteriorDoorBrandSlugs, featuredBrandSlugs, interiorDoorBrandSlugs } from "../app/data/brandLists";
+import { isHiddenBrand } from "../app/data/hiddenBrands";
 import literature from "../app/data/pip/literature.json";
 import catalog from "../app/data/pip/catalog.json";
 import { buildBrandIndex, findBrandSlug, normalizeBrandName, type BrandNameEntry } from "../app/lib/brandNames";
 import { brandSlugForName, getBrandEntries, getBrands, getBrandsBySlugs, getBrandsForCategory } from "../app/lib/brands";
 import { getCategoryEntries } from "../app/lib/content";
+import { getBrandLiterature } from "../app/lib/literature";
 
 const root = path.resolve(__dirname, "..");
 
@@ -37,6 +39,7 @@ function siteData() {
   const slugs = new Set(all.map((b) => b.slug));
   for (const b of all) {
     assert.match(b.slug, /^[a-z0-9]+(-[a-z0-9]+){0,5}$/, `odd slug ${b.slug}`);
+    assert.ok(!isHiddenBrand(b.name), `${b.slug} is in hiddenBrands.ts but still has a page`);
     assert.ok(b.categories.length, `${b.slug} has no category`);
     for (const c of b.categories) assert.ok(categorySlugs.has(c), `${b.slug}: unknown category ${c}`);
     if (b.coveredBy) assert.ok(slugs.has(b.coveredBy), `${b.slug}: coveredBy ${b.coveredBy} has no page`);
@@ -54,7 +57,7 @@ function siteData() {
     ...literature.vendors.map((v) => v.brand),
     ...catalog.categories.flatMap((c) => c.guides.flatMap((g) => g.sections.flatMap((s) => s.items.map((i) => i.brand as string | null)))).filter((b): b is string => !!b),
   ]);
-  const unlinked = [...names].filter((n) => !brandSlugForName(n));
+  const unlinked = [...names].filter((n) => !brandSlugForName(n) && !isHiddenBrand(n));
   console.log(`${getBrands().length} brands, ${all.length - getBrands().length} materials. Published names with no page (shown unlinked): ${unlinked.join(", ") || "none"}`);
 }
 
@@ -62,10 +65,17 @@ async function liveLinks(base: string) {
   const pages = ["/", "/products", "/brands", "/products/doors/interior-doors", "/products/doors/exterior-doors", "/products/doors/door-hardware", ...getCategoryEntries().map((c) => `/products/${c.slug}`), ...getBrandEntries().map((b) => `/brands/${b.slug}`)];
   const internal = new Map<string, string>();
   const images = new Map<string, string>();
+  let withDocs = 0;
   for (const page of pages) {
     const res = await fetch(base + page, { redirect: "manual" });
     assert.equal(res.status, 200, `${page} -> ${res.status}`);
     const html = await res.text();
+    const brandSlug = page.match(/^\/brands\/(.+)$/)?.[1];
+    const firstDoc = brandSlug && getBrandLiterature(brandSlug)?.docs[0];
+    if (firstDoc) {
+      withDocs++;
+      assert.ok(html.includes(firstDoc.url.replace(/&/g, "&amp;")), `${page} does not show its documents`);
+    }
     for (const [, href] of html.matchAll(/href="(\/(?:brands|products|resources)[^"#?]*)/g)) if (!internal.has(href)) internal.set(href, page);
     for (const [, src] of html.matchAll(/<img[^>]*\ssrc="([^"]+)"/g)) {
       // Check the original file: the resized copies are slow to make and come from it.
@@ -94,7 +104,7 @@ async function liveLinks(base: string) {
   const sitemap = await (await fetch(`${base}/sitemap.xml`)).text();
   const listed = [...sitemap.matchAll(/\/brands\/([a-z0-9-]+)</g)].map((m) => m[1]).sort();
   assert.deepEqual(listed, getBrands().map((b) => b.slug).sort());
-  console.log(`${pages.length} pages, ${internal.size} internal links and ${images.size} images resolve; redirects and sitemap match.`);
+  console.log(`${pages.length} pages, ${internal.size} internal links and ${images.size} images resolve; ${withDocs} brand pages show documents; redirects and sitemap match.`);
 }
 
 async function main() {

@@ -147,7 +147,7 @@ export default function BrandPage({ params }: { params: { slug: string } }) {
 
         {literature ? (
           <section aria-labelledby="brand-literature">
-            <h2 id="brand-literature" className="section-title">{brand.name} spec and install documents</h2>
+            <h2 id="brand-literature" className="section-title">{brand.name} catalogs and literature</h2>
             <ul className="mt-4 border-t border-line-soft">
               {literature.docs.slice(0, DOCS_SHOWN).map((doc) => (
                 <li key={`${doc.title}-${doc.url}`} className="flex flex-wrap items-baseline gap-x-3 gap-y-1 border-b border-line-soft py-2">

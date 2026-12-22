@@ -26,7 +26,7 @@ export default function BrandsPage() {
       <PageHeader
         eyebrow="Brands"
         title="Brands We Carry"
-        lead="The window, door, decking, siding, millwork, framing, and hardware brands we supply to Iowa builders and contractors. Open a brand for the lines we carry, spec and install documents, and quotes."
+        lead="The window, door, decking, siding, millwork, framing, and hardware brands we supply to Iowa builders and contractors. Open a brand for the lines we carry, catalogs, install and spec documents, and quotes."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Brands" }]}
       />
 

@@ -49,7 +49,7 @@ export default function DoorHardwarePage() {
           <li>Additional options include Kwikset, Dexter, Emtek, Trilennium multi-point, and Andersen hardware packages.</li>
         </ul>
       </section>
-      <BrandSection title="Door hardware brands we carry" lead="Open a brand for the lines we carry, spec and install documents, and quotes." brands={brands} />
+      <BrandSection title="Door hardware brands we carry" lead="Open a brand for the lines we carry, catalogs, install and spec documents, and quotes." brands={brands} />
       </div>
       <CtaBand primary={{ href: "/quote?category=doors", label: "Request Door Hardware Pricing" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
