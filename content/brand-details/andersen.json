@@ -1,0 +1,129 @@
+{
+  "checked": "December 2026",
+  "overview": {
+    "title": "How the Andersen series differ",
+    "paragraphs": [
+      "Andersen sorts its windows and patio doors by series. The biggest difference is what they are made of. 100 Series is composite inside and out. 200, 400, A-Series and E-Series have wood interiors with a low-maintenance cladding outside.",
+      "Pick the series first, because it sets the sizes, colors, hardware and install instructions for the whole order."
+    ],
+    "sources": ["s100", "s200", "compare"]
+  },
+  "sections": [
+    {
+      "id": "product-lines",
+      "title": "Andersen windows and doors",
+      "lines": [
+        {
+          "name": "100 Series",
+          "summary": "Fibrex composite inside and out, with clean, simple lines. The finish does not need painting and there is no wood interior to stain.",
+          "facts": [
+            { "label": "Material", "value": "Fibrex, a blend of wood fiber and polymer that Andersen rates at twice the strength of vinyl" },
+            { "label": "Windows", "value": "Casement, awning, single-hung, double-hung, gliding, picture and specialty shapes" },
+            { "label": "Doors", "value": "Gliding patio doors" }
+          ],
+          "sources": ["s100"]
+        },
+        {
+          "name": "400 Series",
+          "summary": "Wood windows with vinyl cladding outside. More sizes, colors and hardware than the 100 and 200 Series, and an interior you can stain.",
+          "facts": [
+            { "label": "Material", "value": "Wood with Perma-Shield vinyl cladding" },
+            { "label": "Windows", "value": "Casement, awning, tilt-wash and Woodwright double-hung, gliding, bay and bow, picture and specialty shapes" },
+            { "label": "Doors", "value": "Gliding and hinged patio doors" }
+          ],
+          "sources": ["s400", "s100"]
+        },
+        {
+          "name": "200 Series",
+          "summary": "Wood core with the same style of cladding, in a shorter list of popular types and sizes. A good fit for standard patio door openings.",
+          "facts": [
+            { "label": "Doors", "value": "Narroline and Perma-Shield gliding patio doors, and hinged patio doors" },
+            { "label": "Windows", "value": "Double-hung, gliding and picture" }
+          ],
+          "sources": ["s200", "s100"]
+        },
+        {
+          "name": "A-Series",
+          "summary": "Wood interior with a fiberglass and Fibrex exterior. Andersen calls it its best-performing and most energy-efficient line. Window types share the same sightlines, which helps on mixed elevations.",
+          "facts": [
+            { "label": "Windows", "value": "Casement, awning, double-hung, picture and specialty shapes" },
+            { "label": "Doors", "value": "Gliding and hinged patio doors" },
+            { "label": "Suits", "value": "Traditional and historic designs, and jobs with strict energy targets" }
+          ],
+          "sources": ["aSeries", "s100", "compare"]
+        },
+        {
+          "name": "E-Series",
+          "summary": "Aluminum-clad wood, made to order. This is the line for custom sizes, shapes, colors and wood species.",
+          "facts": [
+            { "label": "Exterior", "value": "Extruded aluminum in 50 standard colors" },
+            { "label": "Windows", "value": "Casement, awning, double-hung, gliding, picture, bay and bow" },
+            { "label": "Doors", "value": "Gliding and hinged patio doors" }
+          ],
+          "sources": ["eSeries", "aluminum", "s100"]
+        },
+        {
+          "name": "Entry doors",
+          "summary": "Wood-core front doors built to order, from craftsman and farmhouse to modern.",
+          "facts": [
+            { "label": "Swing", "value": "Inswing or outswing" },
+            { "label": "Finish", "value": "Painted or stained, with an aluminum-clad exterior as an option" },
+            { "label": "Glass and locks", "value": "Dual-pane Low-E glass is standard on glass doors. A multi-point lock is optional" }
+          ],
+          "sources": ["entry"]
+        }
+      ]
+    },
+    {
+      "id": "hardware",
+      "title": "Andersen patio door hardware",
+      "intro": "Handle styles and finishes depend on the door series, so choose them when you order the door.",
+      "sources": ["hardware"],
+      "lines": [
+        {
+          "name": "200, 400, A-Series and E-Series doors",
+          "summary": "Handle sets for gliding and hinged patio doors, in traditional and contemporary shapes.",
+          "facts": [
+            { "label": "Black, stone and white", "value": "Albany and Tribeca" },
+            { "label": "Black, brass, bronze and nickel", "value": "Anvers and Newbury" },
+            { "label": "Distressed bronze and nickel", "value": "Encino and Yuma" },
+            { "label": "Widest finish range", "value": "Taos and Whistler" }
+          ],
+          "sources": ["hardware"]
+        },
+        {
+          "name": "100 Series gliding doors",
+          "summary": "Two handle styles are made only for this door.",
+          "facts": [
+            { "label": "Tulsa", "value": "Comes in the door colors and follows the inside and outside color you pick" },
+            { "label": "Afton", "value": "Antique brass, black, bright brass or satin nickel, the same finish on both sides" }
+          ],
+          "sources": ["hardware"]
+        }
+      ]
+    }
+  ],
+  "jobNotes": [
+    { "title": "Warranty length", "text": "On the 100 Series, standard glass is covered for 20 years and other parts for 10. The coverage transfers to the next owner. Labor to install replacement parts is not included.", "source": "warranty100" },
+    { "title": "200 and 400 Series warranty", "text": "Standard glass is covered for 20 years. Patio doors with shades or blinds in the glass are covered for 10.", "source": "warranty400" },
+    { "title": "Field mulling", "text": "Problems from units that were put together or mulled incorrectly on site are not covered. Follow Andersen's joining instructions for the series.", "source": "warranty400" },
+    { "title": "Other brands of hardware", "text": "Failures caused by adding non-Andersen locks, trim sets, hinges or closers are not covered.", "source": "warranty400" },
+    { "title": "Protective glass film", "text": "Take the film off 200 and 400 Series glass within nine months, when it is above 32 degrees F. Keep suction cups off the film seam when you carry a unit.", "source": "film" },
+    { "title": "Install instructions", "text": "Andersen's configurator builds a PDF for the exact unit, covering the rough opening, shims, fasteners and flashing. There are separate supplements for rigid insulation and insulated sheathing.", "source": "install" }
+  ],
+  "sources": {
+    "s100": { "title": "Andersen 100 Series", "url": "https://www.andersenwindows.com/windows-and-doors/series/100-series" },
+    "s200": { "title": "Andersen 200 Series", "url": "https://www.andersenwindows.com/windows-and-doors/series/200-series" },
+    "s400": { "title": "Andersen 400 Series", "url": "https://www.andersenwindows.com/windows-and-doors/series/400-series" },
+    "aSeries": { "title": "Andersen A-Series", "url": "https://www.andersenwindows.com/windows-and-doors/series/a-series" },
+    "eSeries": { "title": "Andersen E-Series", "url": "https://www.andersenwindows.com/windows-and-doors/series/e-series" },
+    "compare": { "title": "Andersen window comparison", "url": "https://www.andersenwindows.com/windows-and-doors/windows/compare" },
+    "aluminum": { "title": "Andersen aluminum-clad wood", "url": "https://www.andersenwindows.com/windows-and-doors/materials/aluminum-windows-doors" },
+    "entry": { "title": "Andersen entry doors", "url": "https://www.andersenwindows.com/windows-and-doors/doors/entry-doors" },
+    "hardware": { "title": "Andersen patio door hardware", "url": "https://www.andersenwindows.com/windows-and-doors/options-and-accessories/patio-door-hardware" },
+    "warranty100": { "title": "100 Series warranty", "url": "https://edge.sitecorecloud.io/andersencor0d3d-andersencorae0f-prod102c-dc69/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/technical-docs/warranty/warranty-windows-patiodoors-100series-9070811-june2019.pdf" },
+    "warranty400": { "title": "200 and 400 Series warranty", "url": "https://edge.sitecorecloud.io/andersencor0d3d-andersencorae0f-prod102c-dc69/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/technical-docs/warranty/warranty-windows-patiodoors--400-200series-4780500-october2023.pdf" },
+    "film": { "title": "200 and 400 Series product information", "url": "https://edge.sitecorecloud.io/andersencor0d3d-andersencorae0f-prod102c-dc69/media/Project/AndersenCorporation/AndersenWindows/AndersenWindows/files/technical-docs/installation-guide/installationguide-9011000.pdf" },
+    "install": { "title": "Andersen installation resources", "url": "https://www.andersenwindows.com/support/window-door-installation" }
+  }
+}

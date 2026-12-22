@@ -1,0 +1,164 @@
+{
+  "checked": "December 2026",
+  "overview": {
+    "title": "What James Hardie is used for",
+    "paragraphs": [
+      "James Hardie makes fiber cement siding, trim and soffit. The boards are noncombustible. They come primed for field paint or with a factory-baked ColorPlus finish.",
+      "Most jobs start with HardiePlank lap siding, then use HardieTrim around openings and corners and HardieSoffit under the eaves. HardiePanel with battens and HardieShingle usually go on gables, entries and accent walls. HZ5 is the version James Hardie makes for climates with freezing temperatures, snow and ice, and it has its own install instructions."
+    ],
+    "sources": ["plank", "panel", "shingle", "colorplus", "bestPractice"]
+  },
+  "photo": {
+    "src": "/images/brands/james-hardie/board-and-batten-iron-gray-house.webp",
+    "alt": "Two-story house with dark gray board and batten siding and wood garage doors",
+    "width": 1600,
+    "height": 1063,
+    "credit": "Photo: James Hardie",
+    "sourcePage": "https://www.jameshardie.com/statement-collection-colors/"
+  },
+  "sections": [
+    {
+      "id": "product-lines",
+      "title": "James Hardie product lines",
+      "lines": [
+        {
+          "name": "HardiePlank lap siding",
+          "summary": "Horizontal lap boards for the main walls. Select Cedarmill has a wood grain face and Smooth is flat.",
+          "facts": [
+            { "label": "Widths", "value": "5-1/4 to 12 in., in 12 ft lengths" },
+            { "label": "Exposure", "value": "1-1/4 in. less than the board width: 7 in. on an 8-1/4 in. plank" },
+            { "label": "Takeoff", "value": "14 pieces of 8-1/4 in. plank per square, before waste" }
+          ],
+          "photo": {
+            "src": "/images/brands/james-hardie/hardieplank-aged-pewter-house.webp",
+            "alt": "Gray lap siding with white trim on a two-story house with dormers and a front porch",
+            "width": 900,
+            "height": 867,
+            "credit": "Photo: James Hardie",
+            "sourcePage": "https://www.jameshardie.com/statement-collection-colors/"
+          },
+          "sources": ["plank", "plankInstall"]
+        },
+        {
+          "name": "HardiePanel and battens",
+          "summary": "Vertical sheets for board and batten walls, gables and accents. Battens cover the vertical joints and set the rhythm of the wall.",
+          "facts": [
+            { "label": "Sheets", "value": "4x8, 4x9 and 4x10" },
+            { "label": "Faces", "value": "Select Cedarmill, Smooth, Stucco and Sierra 8" },
+            { "label": "Battens", "value": "HardieTrim battens in Rustic or Smooth" }
+          ],
+          "photo": {
+            "src": "/images/brands/james-hardie/hardiepanel-batten-white-detail.webp",
+            "alt": "Close view of white vertical panel siding with battens below a window",
+            "width": 758,
+            "height": 758,
+            "credit": "Photo: James Hardie",
+            "sourcePage": "https://www.jameshardie.com/product-catalog/exterior-siding-products/hardie-panel-siding/"
+          },
+          "sources": ["panel", "batten", "bestPractice"]
+        },
+        {
+          "name": "HardieTrim boards",
+          "summary": "Fiber cement trim for corners, windows, doors, bands and fascia. It is trim only and does not carry load.",
+          "facts": [
+            { "label": "Thickness", "value": "4/4 and 5/4" },
+            { "label": "Faces", "value": "Rustic Grain, Smooth and Roughsawn" },
+            { "label": "Finish", "value": "Primed or ColorPlus" }
+          ],
+          "photo": {
+            "src": "/images/brands/james-hardie/hardietrim-arctic-white-window.webp",
+            "alt": "White trim boards around a double-hung window in green lap siding",
+            "width": 760,
+            "height": 758,
+            "credit": "Photo: James Hardie",
+            "sourcePage": "https://www.jameshardie.com/product-catalog/trim-products/hardie-trim-boards/"
+          },
+          "sources": ["trim", "trimInstall"]
+        },
+        {
+          "name": "HardieSoffit panels",
+          "summary": "Pre-cut panels for eaves and porch ceilings, with or without vent holes.",
+          "facts": [
+            { "label": "Sizes", "value": "1/4 in. thick, 12, 16, 24 and 48 in. wide, 8 and 12 ft long" },
+            { "label": "Venting", "value": "Vented panels give 5 sq in. of net free area per lineal foot" },
+            { "label": "Faces", "value": "Cedarmill and Smooth" }
+          ],
+          "photo": {
+            "src": "/images/brands/james-hardie/hardiesoffit-arctic-white-detail.webp",
+            "alt": "White vented soffit under an eave above dark blue lap siding",
+            "width": 758,
+            "height": 758,
+            "credit": "Photo: James Hardie",
+            "sourcePage": "https://www.jameshardie.com/product-catalog/soffit-products/hardie-soffit-panels/"
+          },
+          "sources": ["soffit", "soffitSubmittal", "soffitInstall"]
+        },
+        {
+          "name": "HardieShingle siding",
+          "summary": "Cedar shingle look in 48 in. panels, so gables go up in courses rather than piece by piece.",
+          "facts": [
+            { "label": "Edges", "value": "Straight or staggered" },
+            { "label": "Maximum exposure", "value": "7 in. straight edge, 6 in. staggered" },
+            { "label": "Takeoff", "value": "About 43 straight or 50 staggered panels per square at maximum exposure" }
+          ],
+          "photo": {
+            "src": "/images/brands/james-hardie/hardieshingle-red-detail.webp",
+            "alt": "Red shingle siding on the corner of a house in fall",
+            "width": 758,
+            "height": 758,
+            "credit": "Photo: James Hardie",
+            "sourcePage": "https://www.jameshardie.com/product-catalog/exterior-siding-products/hardie-shingle-siding/"
+          },
+          "sources": ["shingle", "shingleInstall"]
+        },
+        {
+          "name": "ColorPlus factory finish",
+          "summary": "Color baked on at the plant, so siding and trim arrive finished. Touch up nicks with the matching kit.",
+          "facts": [
+            { "label": "Statement Collection", "value": "The shorter list of common colors" },
+            { "label": "Dream Collection", "value": "Nearly 700 colors made to order, which can add production time" },
+            { "label": "Primed instead", "value": "Paint within 180 days of installation" }
+          ],
+          "photo": {
+            "src": "/images/brands/james-hardie/colorplus-midnight-black-house.webp",
+            "alt": "Single-story house with black siding, a full front porch and stone skirting",
+            "width": 900,
+            "height": 601,
+            "credit": "Photo: James Hardie",
+            "sourcePage": "https://www.jameshardie.com/color-of-the-year-midnight-black/"
+          },
+          "sources": ["colorplus", "dream", "plankInstall"]
+        }
+      ]
+    }
+  ],
+  "jobNotes": [
+    { "title": "Clearances", "text": "Keep HardiePlank at least 6 in. above grade and 2 in. above roofs, decks, slabs and steps. Leave 1/4 in. above horizontal flashing and do not caulk that gap.", "source": "plankInstall" },
+    { "title": "Fastening lap siding", "text": "Blind nailing is preferred, 3/4 to 1 in. down from the top edge. Studs can be up to 24 in. on center. Do not use aluminum fasteners, staples or clipped-head nails.", "source": "plankInstall" },
+    { "title": "Butt joints and cut ends", "text": "Flash behind butt joints and seal field-cut edges. Do not caulk nail heads on ColorPlus boards.", "source": "plankInstall" },
+    { "title": "Panel joints", "text": "Vertical joints land on studs. Horizontal joints need Z-flashing and a 1/4 in. gap with no caulk.", "source": "panelInstall" },
+    { "title": "Trim nailing", "text": "Use 2 in. minimum 16 gauge finish nails, at least 1/2 in. from edges and 1 in. from ends. Leave 1/8 in. between trim and siding.", "source": "trimInstall" },
+    { "title": "Cutting", "text": "Cut outdoors with dust collection. Pull planks off the stack sideways so they do not flex.", "source": "plankInstall" },
+    { "title": "Siding and trim warranty", "text": "30-year limited warranty on HZ5 plank, panel, shingle, trim and soffit. It passes to the first new owner.", "source": "warranty" },
+    { "title": "ColorPlus warranty", "text": "15-year limited warranty against peeling, cracking and chipping, prorated after the first year. Fading is not covered.", "source": "colorWarranty" }
+  ],
+  "sources": {
+    "plank": { "title": "HardiePlank product page", "url": "https://www.jameshardie.com/product-catalog/exterior-siding-products/hardie-plank-lap-siding/" },
+    "panel": { "title": "HardiePanel product page", "url": "https://www.jameshardie.com/product-catalog/exterior-siding-products/hardie-panel-siding/" },
+    "batten": { "title": "HardieTrim batten page", "url": "https://www.jameshardie.com/product-catalog/trim-products/hardie-trim-batten-boards/" },
+    "shingle": { "title": "HardieShingle product page", "url": "https://www.jameshardie.com/product-catalog/exterior-siding-products/hardie-shingle-siding/" },
+    "trim": { "title": "HardieTrim product page", "url": "https://www.jameshardie.com/product-catalog/trim-products/hardie-trim-boards/" },
+    "soffit": { "title": "HardieSoffit product page", "url": "https://www.jameshardie.com/product-catalog/soffit-products/hardie-soffit-panels/" },
+    "colorplus": { "title": "Statement Collection colors", "url": "https://www.jameshardie.com/statement-collection-colors/" },
+    "dream": { "title": "Dream Collection colors", "url": "https://www.jameshardie.com/dream-collection-colors/" },
+    "plankInstall": { "title": "HardiePlank HZ5 install instructions", "url": "https://downloads.ctfassets.net/dzi2asncd44t/4eRwZL6mpcvaP2eor4aB7L/48de279b2ae5b37fab43432d4801c080/hardieplank-hz5-us-en.pdf" },
+    "panelInstall": { "title": "HardiePanel HZ5 install instructions", "url": "https://assets.ctfassets.net/dzi2asncd44t/5Bhl2QRRzCdxkKFNTgIG4a/ad85210537ce4a3bf42461cc02bd98e5/1429-893da634ea29ca8.pdf" },
+    "bestPractice": { "title": "HZ5 Best Practice Guide", "url": "https://downloads.ctfassets.net/dzi2asncd44t/1QlIBbVJYK7IskazmHqxmH/1fb870c50bdc8f5640bca662c6d672c2/Best-Practice-Guide-HZ5-US-English.pdf" },
+    "trimInstall": { "title": "HardieTrim HZ5 install instructions", "url": "https://assets.ctfassets.net/dzi2asncd44t/27maJkuCiiMQ7XyngU7wk8/0ef94ff8a8d882cfd874d3cc1a7b92eb/RS11287_TR1510_HardieTrim_HZ5_IG_091525.pdf" },
+    "soffitSubmittal": { "title": "HardieSoffit submittal", "url": "https://assets.ctfassets.net/dzi2asncd44t/3bZ8ILYH6xsOMDL7WmyHl1/bd984eb2d5ff43aae8ffafc0e05b3c15/SS2004_JH_US_Insite_HardieSoffit_Panels_Submittal_Form1223.pdf" },
+    "soffitInstall": { "title": "HardieSoffit HZ5 install instructions", "url": "https://assets.ctfassets.net/dzi2asncd44t/2qURif5igrUejjRe4ShF9N/8226e0718e1df82d4dc079dafa35bac6/HardieSoffit-HZ5-Installation-Instructions-English-US.pdf" },
+    "shingleInstall": { "title": "HardieShingle HZ5 install instructions", "url": "https://downloads.ctfassets.net/dzi2asncd44t/6hBLQMz6CJbzTma0Fme95P/2ee6792c472ba502930da6327dd94960/RS1434-HardieShingle-HZ5-Installation-Instructions.pdf" },
+    "warranty": { "title": "HZ5 siding and trim warranty", "url": "https://assets.ctfassets.net/dzi2asncd44t/71nI4dDgNL4NzHDFWOWO1W/678a76d96686e9631630d8a5d264e0b4/HS2401_HZ5_Siding_Trim_Warranty-1026.pdf" },
+    "colorWarranty": { "title": "ColorPlus finish warranty", "url": "https://assets.ctfassets.net/dzi2asncd44t/5IykYzidIBAPrah2NIb4el/046ca5edfd618c45b31c451dbbe87f86/HS2403_ColorPlus_Finish_Warranty-1026.pdf" }
+  }
+}
