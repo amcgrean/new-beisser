@@ -6,6 +6,7 @@ aliases:
 summary: 'Vinyl and aluminum windows and patio doors made in Missouri.'
 description: 'Quaker vinyl and aluminum windows and patio doors, by special order through all four Beisser locations. Send your plans or window schedule and our window specialists will quote the full package.'
 website: 'https://www.quakerwindows.com/'
+logo: /uploads/quaker-windows-doors-logo.png
 categories:
   - windows-patio-doors
 bullets:
